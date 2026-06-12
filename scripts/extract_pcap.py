@@ -62,6 +62,7 @@ def clean_metadata_lines(text):
             stripped.startswith('ASCII , UNICODE, UTF-8') or
             stripped.startswith('.sort(), sorted(),') or
             stripped.startswith('list comprehension:') or
+            stripped.startswith('lambda as as') or
             re.search(r'\(\d+%\)', stripped) or # Match percentage anywhere in line due to wrapping
             # Wrapped objectives
             (stripped.startswith('random') and 'seed' in stripped) or
