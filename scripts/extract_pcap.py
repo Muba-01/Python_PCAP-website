@@ -51,7 +51,7 @@ def clean_metadata_lines(text):
         # Skip header lines, objectives, running headers, and footers
         if (stripped.startswith('Exam block') or
             stripped.startswith('Objectives covered') or
-            stripped == '*' or
+            stripped.startswith('*') or
             stripped.startswith('ideas:') or
             stripped.startswith('grammar vs class') or
             stripped.startswith('Platform:') or
@@ -62,8 +62,16 @@ def clean_metadata_lines(text):
             stripped.startswith('ASCII , UNICODE, UTF-8') or
             stripped.startswith('.sort(), sorted(),') or
             stripped.startswith('list comprehension:') or
-            stripped.startswith('* I/O Operations:') or
-            re.match(r'^\(\d+%\)$', stripped) or # (12%), (34%), etc.
+            re.search(r'\(\d+%\)', stripped) or # Match percentage anywhere in line due to wrapping
+            # Wrapped objectives
+            (stripped.startswith('random') and 'seed' in stripped) or
+            stripped.startswith('python_implementation') or
+            stripped == 'numbers)' or
+            stripped == 'operators' or
+            stripped == 'modes' or
+            stripped.startswith('lambda as as arguments') or
+            ('__module__' in stripped and '__bases__' in stripped) or
+            stripped == '__bases__ properties' or
             stripped == ''):
             continue
         cleaned_lines.append(line)
