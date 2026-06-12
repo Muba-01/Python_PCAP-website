@@ -2,7 +2,7 @@
   {
     "id": "q-1",
     "block": "Modules and Packages",
-    "questionText": "What is the output of the following code if spam.py is run?",
+    "questionText": "* import variants ; advanced qualifying for nested modules What is the output of the following code if spam.py is run?",
     "codeSnippet": "# spam.py\nprint( \"spam\" , end= ' ' )\nimport ham\n# ham.py\nimport eggs\nprint( \"ham\" , end= ' ' )\n# eggs.py\nprint( \"eggs\" , end= ' ' )",
     "options": [
       {
@@ -73,7 +73,7 @@
   {
     "id": "q-3",
     "block": "Modules and Packages",
-    "questionText": "Given the following package layout",
+    "questionText": "* import variants; advanced qualifying for nested modules Given the following package layout",
     "codeSnippet": "package/\nsubpackage1/\n__init__.py\nmoduleX.py\nmoduleY.py\nsubpackage2/\nmoduleZ.py\nmoduleA.py\nSelect all option(s) containing valid relative imports called from __init__.py",
     "options": [
       {
@@ -158,7 +158,7 @@
   {
     "id": "q-5",
     "block": "Modules and Packages",
-    "questionText": "Select all valid parameters to function dir()",
+    "questionText": "* dir() ; sys.path variable Select all valid parameters to function dir()",
     "codeSnippet": "",
     "options": [
       {
@@ -230,7 +230,7 @@
   {
     "id": "q-7",
     "block": "Modules and Packages",
-    "questionText": "Select all valid option(s) about sys.path",
+    "questionText": "* dir(); sys.path variable Select all valid option(s) about sys.path",
     "codeSnippet": "",
     "options": [
       {
@@ -262,7 +262,7 @@
   {
     "id": "q-8",
     "block": "Modules and Packages",
-    "questionText": "random(), seed(), choice(), sample() What is the output of the following code?",
+    "questionText": "* math: ceil() , floor(), trunc(), factorial(), hypot(), sqrt(); random: random(), seed(), choice(), sample() What is the output of the following code?",
     "codeSnippet": ">>> math.ceil( -1.1 )",
     "options": [
       {
@@ -293,7 +293,7 @@
   {
     "id": "q-9",
     "block": "Modules and Packages",
-    "questionText": "random(), seed(), choice(), sample() What is the output of the following code?",
+    "questionText": "* math: ceil(), floor() , trunc(), factorial(), hypot(), sqrt(); random: random(), seed(), choice(), sample() What is the output of the following code?",
     "codeSnippet": ">>> math.floor( -1.1 )",
     "options": [
       {
@@ -324,7 +324,7 @@
   {
     "id": "q-10",
     "block": "Modules and Packages",
-    "questionText": "random(), seed(), choice(), sample() What is the output of the following code?",
+    "questionText": "* math: ceil(), floor(), trunc(), factorial() , hypot(), sqrt(); random: random(), seed(), choice(), sample() What is the output of the following code?",
     "codeSnippet": ">>> math.factorial( 3.0 ))",
     "options": [
       {
@@ -386,7 +386,7 @@
   {
     "id": "q-12",
     "block": "Modules and Packages",
-    "questionText": "random(), seed(), choice(), sample() What is the output of the following code?",
+    "questionText": "* math: ceil(), floor(), trunc(), factorial(), hypot() , sqrt(); random: random(), seed(), choice(), sample() What is the output of the following code?",
     "codeSnippet": ">>> math.hypot( 2 )",
     "options": [
       {
@@ -417,7 +417,7 @@
   {
     "id": "q-13",
     "block": "Modules and Packages",
-    "questionText": "random(), seed(), choice(), sample() What is the output of the following code?",
+    "questionText": "* math: ceil(), floor(), trunc(), factorial(), hypot(), sqrt() ; random: random(), seed(), choice(), sample() What is the output of the following code?",
     "codeSnippet": ">>> math.sqrt( 1 )",
     "options": [
       {
@@ -448,7 +448,7 @@
   {
     "id": "q-14",
     "block": "Modules and Packages",
-    "questionText": "random() , seed(), choice(), sample() Select all option(s) which returns a random floating number between 0 and 1?",
+    "questionText": "* math: ceil(), floor(), trunc(), factorial(), hypot(), sqrt(); random: random() , seed(), choice(), sample() Select all option(s) which returns a random floating number between 0 and 1?",
     "codeSnippet": "",
     "options": [
       {
@@ -510,7 +510,7 @@
   {
     "id": "q-16",
     "block": "Modules and Packages",
-    "questionText": "random(), seed() , choice(), sample() What can be the possible output of the following code? random.seed( 10 , 2 )",
+    "questionText": "* math: ceil(), floor(), trunc(), factorial(), hypot(), sqrt(); random: random(), seed() , choice(), sample() What can be the possible output of the following code? random.seed( 10 , 2 )",
     "codeSnippet": "print(random.random())",
     "options": [
       {
@@ -541,7 +541,7 @@
   {
     "id": "q-17",
     "block": "Modules and Packages",
-    "questionText": "random(), seed(), choice() , sample() Select all option(s) to properly call the choice() and/or choices() function?",
+    "questionText": "* math: ceil(), floor(), trunc(), factorial(), hypot(), sqrt(); random: random(), seed(), choice() , sample() Select all option(s) to properly call the choice() and/or choices() function?",
     "codeSnippet": "",
     "options": [
       {
@@ -578,7 +578,7 @@
   {
     "id": "q-18",
     "block": "Modules and Packages",
-    "questionText": "random(), seed(), choice(), sample() What can be the possible output of the following code?",
+    "questionText": "* math: ceil(), floor(), trunc(), factorial(), hypot(), sqrt(); random: random(), seed(), choice(), sample() What can be the possible output of the following code?",
     "codeSnippet": ">>> random.sample([ \"spam\" , \"ham\" , \"eggs\" ], k = 1 )",
     "options": [
       {
@@ -609,7 +609,7 @@
   {
     "id": "q-19",
     "block": "Modules and Packages",
-    "questionText": "python_implementation(), python_version_tuple() Select all option(s) to properly call the platform() function?",
+    "questionText": "* platform: platform() , machine(), processor(), system(), version(), python_implementation(), python_version_tuple() Select all option(s) to properly call the platform() function?",
     "codeSnippet": "",
     "options": [
       {
@@ -645,7 +645,7 @@
   {
     "id": "q-20",
     "block": "Modules and Packages",
-    "questionText": "python_implementation(), python_version_tuple() Select all option(s) to properly call the machine() function?",
+    "questionText": "* platform: platform(), machine() , processor(), system(), version(), python_implementation(), python_version_tuple() Select all option(s) to properly call the machine() function?",
     "codeSnippet": "",
     "options": [
       {
@@ -680,7 +680,7 @@
   {
     "id": "q-21",
     "block": "Modules and Packages",
-    "questionText": "python_implementation(), python_version_tuple() Select all option(s) to properly call the processor() function?",
+    "questionText": "* platform: platform(), machine(), processor() , system(), version(), python_implementation(), python_version_tuple() Select all option(s) to properly call the processor() function?",
     "codeSnippet": "",
     "options": [
       {
@@ -715,7 +715,7 @@
   {
     "id": "q-22",
     "block": "Modules and Packages",
-    "questionText": "python_implementation(), python_version_tuple() Select all option(s) to properly call the system() function?",
+    "questionText": "* platform: platform(), machine(), processor(), system() , version(), python_implementation(), python_version_tuple() Select all option(s) to properly call the system() function?",
     "codeSnippet": "",
     "options": [
       {
@@ -782,7 +782,7 @@
   {
     "id": "q-24",
     "block": "Modules and Packages",
-    "questionText": "python_implementation(), python_version_tuple() Select all option(s) to properly call the version() function?",
+    "questionText": "* platform: platform(), machine(), processor(), system(), version() , python_implementation(), python_version_tuple() Select all option(s) to properly call the version() function?",
     "codeSnippet": "",
     "options": [
       {
@@ -848,7 +848,7 @@
   {
     "id": "q-26",
     "block": "Modules and Packages",
-    "questionText": "python_implementation() , python_version_tuple() Select all option(s) to properly call the python_implementation() function?",
+    "questionText": "* platform: platform(), machine(), processor(), system(), version(), python_implementation() , python_version_tuple() Select all option(s) to properly call the python_implementation() function?",
     "codeSnippet": "",
     "options": [
       {
@@ -915,7 +915,7 @@
   {
     "id": "q-28",
     "block": "Modules and Packages",
-    "questionText": "python_implementation(), python_version_tuple() Select all option(s) to properly call the python_version_tuple() function?",
+    "questionText": "* platform: platform(), machine(), processor(), system(), version(), python_implementation(), python_version_tuple() Select all option(s) to properly call the python_version_tuple() function?",
     "codeSnippet": "",
     "options": [
       {
@@ -950,7 +950,7 @@
   {
     "id": "q-29",
     "block": "Modules and Packages",
-    "questionText": "Which of the statements below is valid?",
+    "questionText": "* idea: __pycache__ , __name__, public variables, __init__.py Which of the statements below is valid?",
     "codeSnippet": "",
     "options": [
       {
@@ -1017,7 +1017,7 @@
   {
     "id": "q-31",
     "block": "Modules and Packages",
-    "questionText": "Select all valid option(s) about __name__",
+    "questionText": "* idea: __pycache__, __name__ , public variables, __init__.py Select all valid option(s) about __name__",
     "codeSnippet": "",
     "options": [
       {
@@ -1054,7 +1054,7 @@
   {
     "id": "q-32",
     "block": "Modules and Packages",
-    "questionText": "How should you write the variable spam to inform a module user that it should not be accessed directly?",
+    "questionText": "* idea: __pycache__, __name__, public variables , __init__.py How should you write the variable spam to inform a module user that it should not be accessed directly?",
     "codeSnippet": "",
     "options": [
       {
@@ -1086,7 +1086,7 @@
   {
     "id": "q-33",
     "block": "Modules and Packages",
-    "questionText": "Select all valid option(s) about __init__.py",
+    "questionText": "* idea: __pycache__, __name__, public variables, __init__.py Select all valid option(s) about __init__.py",
     "codeSnippet": "",
     "options": [
       {
@@ -1118,7 +1118,7 @@
   {
     "id": "q-34",
     "block": "Modules and Packages",
-    "questionText": "What directories are searched by the interpreter for spam.py given the code below?",
+    "questionText": "* searching for modules/packages ; nested packages vs directory tree What directories are searched by the interpreter for spam.py given the code below?",
     "codeSnippet": "import spam\nprint(spam.ham)\nprint(spam.eggs)",
     "options": [
       {
@@ -1161,8 +1161,8 @@
   {
     "id": "q-35",
     "block": "Exceptions",
-    "questionText": "What is the output of the following code? try : abcd efgh except : pass",
-    "codeSnippet": "",
+    "questionText": "* except , except:-except; except:-else:, except (e1,e2) What is the output of the following code?",
+    "codeSnippet": "try :\nabcd\nefgh\nexcept :\npass",
     "options": [
       {
         "id": "A",
@@ -1223,8 +1223,8 @@
   {
     "id": "q-37",
     "block": "Exceptions",
-    "questionText": "What is the output of the following code? try : raise ValueError except TypeError, ValueError: raise",
-    "codeSnippet": "",
+    "questionText": "What is the output of the following code?",
+    "codeSnippet": "try :\nraise ValueError\nexcept TypeError, ValueError:\nraise",
     "options": [
       {
         "id": "A",
@@ -1254,7 +1254,7 @@
   {
     "id": "q-38",
     "block": "Exceptions",
-    "questionText": "What will happen if spam.py is run?",
+    "questionText": "* except, except:-except ; except:-else:, except (e1,e2) What will happen if spam.py is run?",
     "codeSnippet": "# spam.py\ntry :\nprint(x)\nexcept :\nprint( \"An exception occurred\" )",
     "options": [
       {
@@ -1316,8 +1316,8 @@
   {
     "id": "q-40",
     "block": "Exceptions",
-    "questionText": "Which option(s) will print ELSE given the following code? try : <<< INSERT CODE HERE >>> except ZeroDivisionError:",
-    "codeSnippet": "print( 'ZeroDivisionError' )\nexcept TypeError:\nprint( 'TypeError' )\nelse :\nprint( 'ELSE' )",
+    "questionText": "* except, except:-except; except:-else: , except (e1,e2) Which option(s) will print ELSE given the following code?",
+    "codeSnippet": "try :\n<<< INSERT CODE HERE >>>\nexcept ZeroDivisionError:\nprint( 'ZeroDivisionError' )\nexcept TypeError:\nprint( 'TypeError' )\nelse :\nprint( 'ELSE' )",
     "options": [
       {
         "id": "A",
@@ -1355,8 +1355,8 @@
   {
     "id": "q-41",
     "block": "Exceptions",
-    "questionText": "What is the output of the following code? try :",
-    "codeSnippet": "print( \"1\" , end= '' )\nraise Exception\nprint( \"2\" , end= '' )\nexcept BaseException:\nprint( \"3\" , end= '' )\nelse :\nprint( \"4\" , end= '' )\nfinally :\nprint( \"5\" )",
+    "questionText": "What is the output of the following code?",
+    "codeSnippet": "try :\nprint( \"1\" , end= '' )\nraise Exception\nprint( \"2\" , end= '' )\nexcept BaseException:\nprint( \"3\" , end= '' )\nelse :\nprint( \"4\" , end= '' )\nfinally :\nprint( \"5\" )",
     "options": [
       {
         "id": "A",
@@ -1421,8 +1421,8 @@
   {
     "id": "q-43",
     "block": "Exceptions",
-    "questionText": "What is the output of the following code? try : raise Exception except :",
-    "codeSnippet": "print( \"Spam\" , end= '' )\nexcept BaseException:\nprint( \"Ham\" , end= '' )\nexcept Exception:\nprint( \"Eggs\" )",
+    "questionText": "* except, except:-except; except:-else:, except (e1,e2) What is the output of the following code?",
+    "codeSnippet": "try :\nraise Exception\nexcept :\nprint( \"Spam\" , end= '' )\nexcept BaseException:\nprint( \"Ham\" , end= '' )\nexcept Exception:\nprint( \"Eggs\" )",
     "options": [
       {
         "id": "A",
@@ -1484,7 +1484,7 @@
   {
     "id": "q-45",
     "block": "Exceptions",
-    "questionText": "Which of the statements below is valid?",
+    "questionText": "* the hierarchy of exceptions Which of the statements below is valid?",
     "codeSnippet": "",
     "options": [
       {
@@ -1597,7 +1597,7 @@
   {
     "id": "q-48",
     "block": "Exceptions",
-    "questionText": "What is the output of the following code if spam.txt does not exist?",
+    "questionText": "* raise , raise ex, assert What is the output of the following code if spam.txt does not exist?",
     "codeSnippet": "import sys\ntry :\nf = open( 'spam.txt' )\ns = f.readline()\nexcept :\nraise",
     "options": [
       {
@@ -1628,7 +1628,7 @@
   {
     "id": "q-49",
     "block": "Exceptions",
-    "questionText": "Select which option will call the __init__ method of Exception based on the code below.",
+    "questionText": "* raise, raise ex , assert Select which option will call the __init__ method of Exception based on the code below.",
     "codeSnippet": "class SpamException (Exception):\ndef __init__ (self, message):\n<<< INSERT CODE HERE >>>\nself.message = message\nraise SpamException( \"Spam\" )",
     "options": [
       {
@@ -1660,8 +1660,8 @@
   {
     "id": "q-50",
     "block": "Exceptions",
-    "questionText": "What is the output of the following code? try : raise UndefinedException except : pass",
-    "codeSnippet": "",
+    "questionText": "What is the output of the following code?",
+    "codeSnippet": "try :\nraise UndefinedException\nexcept :\npass",
     "options": [
       {
         "id": "A",
@@ -1691,8 +1691,8 @@
   {
     "id": "q-51",
     "block": "Exceptions",
-    "questionText": "What is the output of the following code? try : raise UndefinedException except NameError:",
-    "codeSnippet": "print( 'NameError' )\nexcept UndefinedException:\nprint( 'UndefinedException' )\nexcept :\npass",
+    "questionText": "What is the output of the following code?",
+    "codeSnippet": "try :\nraise UndefinedException\nexcept NameError:\nprint( 'NameError' )\nexcept UndefinedException:\nprint( 'UndefinedException' )\nexcept :\npass",
     "options": [
       {
         "id": "A",
@@ -1722,8 +1722,8 @@
   {
     "id": "q-52",
     "block": "Exceptions",
-    "questionText": "What is the output of the following code? try : raise IOError except IOError: raise RuntimeError from None",
-    "codeSnippet": "",
+    "questionText": "What is the output of the following code?",
+    "codeSnippet": "try :\nraise IOError\nexcept IOError:\nraise RuntimeError from None",
     "options": [
       {
         "id": "A",
@@ -1753,8 +1753,8 @@
   {
     "id": "q-53",
     "block": "Exceptions",
-    "questionText": "What is the output of the following code? try : raise IOError except IOError as e: raise RuntimeError from e",
-    "codeSnippet": "",
+    "questionText": "What is the output of the following code?",
+    "codeSnippet": "try :\nraise IOError\nexcept IOError as e:\nraise RuntimeError from e",
     "options": [
       {
         "id": "A",
@@ -1784,7 +1784,7 @@
   {
     "id": "q-54",
     "block": "Exceptions",
-    "questionText": "Which of the statements below is valid?",
+    "questionText": "* raise, raise ex, assert Which of the statements below is valid?",
     "codeSnippet": "spam = 0\nassert spam == 0",
     "options": [
       {
@@ -1847,7 +1847,7 @@
   {
     "id": "q-56",
     "block": "Exceptions",
-    "questionText": "Which option(s) are valid except clause for ZeroDivisionError to be accessed as variable e?",
+    "questionText": "* event classes , except E as e, arg property * event classes, except E as e , arg property Which option(s) are valid except clause for ZeroDivisionError to be accessed as variable e?",
     "codeSnippet": "",
     "options": [
       {
@@ -1883,8 +1883,8 @@
   {
     "id": "q-57",
     "block": "Exceptions",
-    "questionText": "What is the output of the following code? try : a = 1 / '0' except (ZeroDivisionError, TypeError) as e:",
-    "codeSnippet": "print(type(e))",
+    "questionText": "What is the output of the following code?",
+    "codeSnippet": "try :\na = 1 / '0'\nexcept (ZeroDivisionError, TypeError) as e:\nprint(type(e))",
     "options": [
       {
         "id": "A",
@@ -1914,8 +1914,8 @@
   {
     "id": "q-58",
     "block": "Exceptions",
-    "questionText": "Which option will print ('spam', 'eggs') based on the following code? try : raise Exception( 'spam' , 'eggs' ) except Exception as exception: <<< INSERT CODE HERE >>>",
-    "codeSnippet": "",
+    "questionText": "* event classes, except E as e, arg property Which option will print ('spam', 'eggs') based on the following code?",
+    "codeSnippet": "try :\nraise Exception( 'spam' , 'eggs' )\nexcept Exception as exception:\n<<< INSERT CODE HERE >>>",
     "options": [
       {
         "id": "A",
@@ -2008,7 +2008,7 @@
   {
     "id": "q-61",
     "block": "Exceptions",
-    "questionText": "What is the output of the following code?",
+    "questionText": "* self-defined exceptions , defining and using What is the output of the following code?",
     "codeSnippet": "class AgeException (Exception):\ndef __init__ (self, age):\nsuper(AgeException, self).__init__( \"AgeException\" )\ntry :\nraise AgeException(16)\nexcept AgeException as e:\nprint(e)",
     "options": [
       {
@@ -2039,7 +2039,7 @@
   {
     "id": "q-62",
     "block": "Exceptions",
-    "questionText": "What is the output of the following code?",
+    "questionText": "* self-defined exceptions, defining and using What is the output of the following code?",
     "codeSnippet": "class MyException (Exception):\npass\ntry :\nraise MyException( \"spam\" , \"ham\" , \"eggs\" )\nexcept MyException as s:\nprint(s)",
     "options": [
       {
@@ -2070,7 +2070,7 @@
   {
     "id": "q-63",
     "block": "Strings",
-    "questionText": "Select all valid option(s) below about string",
+    "questionText": "* ASCII , UNICODE, UTF-8, codepoints, escape sequences Select all valid option(s) below about string",
     "codeSnippet": "",
     "options": [
       {
@@ -2107,7 +2107,7 @@
   {
     "id": "q-64",
     "block": "Strings",
-    "questionText": "What is the output of the following code?",
+    "questionText": "* ASCII, UNICODE , UTF-8, codepoints, escape sequences * ASCII, UNICODE, UTF-8 , codepoints, escape sequences * ASCII, UNICODE, UTF-8, codepoints , escape sequences * ASCII, UNICODE, UTF-8, codepoints, escape sequences What is the output of the following code?",
     "codeSnippet": "print( \"\\\\\\\\\" )",
     "options": [
       {
@@ -2278,7 +2278,7 @@
   {
     "id": "q-69",
     "block": "Strings",
-    "questionText": "What is the output of the following code?",
+    "questionText": "* ord(), chr() , literals What is the output of the following code?",
     "codeSnippet": "spam = chr( 'a' )\nham = ord(spam)\nprint(spam, ham)",
     "options": [
       {
@@ -2313,7 +2313,7 @@
   {
     "id": "q-70",
     "block": "Strings",
-    "questionText": "What is the output of the following code? \"spam\" \"ham\" \"eggs\"",
+    "questionText": "* ord(), chr(), literals What is the output of the following code? \"spam\" \"ham\" \"eggs\"",
     "codeSnippet": "print( \"Hello World\" )",
     "options": [
       {
@@ -2381,8 +2381,8 @@
   {
     "id": "q-72",
     "block": "Strings",
-    "questionText": "Which option will return a different result given the code below? s = 'Python'",
-    "codeSnippet": "",
+    "questionText": "* indexing , slicing, immutability Which option will return a different result given the code below?",
+    "codeSnippet": "s = 'Python'",
     "options": [
       {
         "id": "A",
@@ -2412,7 +2412,7 @@
   {
     "id": "q-73",
     "block": "Strings",
-    "questionText": "Which option will return True given the following code?",
+    "questionText": "* indexing, slicing , immutability Which option will return True given the following code?",
     "codeSnippet": "spam = 'FuBar'\nham = spam[:]",
     "options": [
       {
@@ -2487,7 +2487,7 @@
   {
     "id": "q-75",
     "block": "Strings",
-    "questionText": "What is the output of the following code?",
+    "questionText": "* indexing, slicing, immutability What is the output of the following code?",
     "codeSnippet": "spam = 'spam'\nprint(spam[ 0 ], end= ' ' )\nspam[ 0 ]= 'x'\nprint(spam)",
     "options": [
       {
@@ -2549,8 +2549,8 @@
   {
     "id": "q-77",
     "block": "Strings",
-    "questionText": "What is the output of the following code? s = '0123456789'",
-    "codeSnippet": "print(s[:: 2 ], s[: -2 : 2 ], s[ 2 :: 2 ])",
+    "questionText": "* iterating through , What is the output of the following code?",
+    "codeSnippet": "s = '0123456789'\nprint(s[:: 2 ], s[: -2 : 2 ], s[ 2 :: 2 ])",
     "options": [
       {
         "id": "A",
@@ -2584,8 +2584,8 @@
   {
     "id": "q-78",
     "block": "Strings",
-    "questionText": "numbers) What is the output of the following code if the user enters 1 on the first prompt and 2 on the second prompt? a = input( \"Enter first number:\" ) b = input( \"Enter second number:\" )",
-    "codeSnippet": "print(a + b)",
+    "questionText": "* concatenating , multiplying, comparing (against strings and numbers) What is the output of the following code if the user enters 1 on the first prompt and 2 on the second prompt?",
+    "codeSnippet": "a = input( \"Enter first number:\" )\nb = input( \"Enter second number:\" )\nprint(a + b)",
     "options": [
       {
         "id": "A",
@@ -2615,8 +2615,8 @@
   {
     "id": "q-79",
     "block": "Strings",
-    "questionText": "What is the output of the following code? foo = [ 'Spam' , 'Ham' 'Eggs' ]",
-    "codeSnippet": "print(foo)",
+    "questionText": "What is the output of the following code?",
+    "codeSnippet": "foo = [\n'Spam' ,\n'Ham'\n'Eggs'\n]\nprint(foo)",
     "options": [
       {
         "id": "A",
@@ -2646,7 +2646,7 @@
   {
     "id": "q-80",
     "block": "Strings",
-    "questionText": "numbers) What is the output of the following code?",
+    "questionText": "* concatenating, multiplying , comparing (against strings and numbers) What is the output of the following code?",
     "codeSnippet": ">>> None * 2",
     "options": [
       {
@@ -2774,7 +2774,7 @@
   {
     "id": "q-84",
     "block": "Strings",
-    "questionText": "numbers) What is the output of the following code?",
+    "questionText": "* concatenating, multiplying, comparing (against strings and numbers) What is the output of the following code?",
     "codeSnippet": ">>> sorted([ 5 , \"1\" , 100 , \"34\" ])",
     "options": [
       {
@@ -2840,8 +2840,8 @@
   {
     "id": "q-86",
     "block": "Strings",
-    "questionText": "What is the output of the following code? spam.txt spam ham eggs spam.py f = open( 'spam.txt' , 'r' ) if 'eggs' in f:",
-    "codeSnippet": "print( 'Eggs found' )\nelse :\nprint( 'Eggs not found' )",
+    "questionText": "* in , not in What is the output of the following code? spam.txt spam ham eggs spam.py",
+    "codeSnippet": "f = open( 'spam.txt' , 'r' )\nif 'eggs' in f:\nprint( 'Eggs found' )\nelse :\nprint( 'Eggs not found' )",
     "options": [
       {
         "id": "A",
@@ -2871,7 +2871,7 @@
   {
     "id": "q-87",
     "block": "Strings",
-    "questionText": "Which of the option(s) below are valid given the following code?",
+    "questionText": "* in, not in Which of the option(s) below are valid given the following code?",
     "codeSnippet": ">>> '' not in 'spam'",
     "options": [
       {
@@ -2903,7 +2903,7 @@
   {
     "id": "q-88",
     "block": "Strings",
-    "questionText": "Which of the calls below are valid String function calls and will return True?",
+    "questionText": "* .isxxx() , .join(), .split() Which of the calls below are valid String function calls and will return True?",
     "codeSnippet": "",
     "options": [
       {
@@ -2946,7 +2946,7 @@
   {
     "id": "q-89",
     "block": "Strings",
-    "questionText": "What is the output of the following code?",
+    "questionText": "* .isxxx(), .join() , .split() What is the output of the following code?",
     "codeSnippet": ">>> \"/\" .join({ \"Month\" : \"12\" , \"Day\" : \"25\" , \"Year\" : \"2021\" })",
     "options": [
       {
@@ -3012,7 +3012,7 @@
   {
     "id": "q-91",
     "block": "Strings",
-    "questionText": "What is the output of the following code?",
+    "questionText": "* .isxxx(), .join(), .split() What is the output of the following code?",
     "codeSnippet": ">>> \"/spam/ham/eggs/\" .split( \"/\" )",
     "options": [
       {
@@ -3043,7 +3043,7 @@
   {
     "id": "q-92",
     "block": "Strings",
-    "questionText": "What is the output of the following code?",
+    "questionText": "* .sort() , sorted(), .index(), .find(), .rfind() What is the output of the following code?",
     "codeSnippet": ">>> spam = [ 4 *( 3 + 5 ), 4 * 3 + 5 , 4 + 3 * 5 , ( 4 + 3 )* 5 ]\n>>> spam.sort(reverse= True )\n>>> spam",
     "options": [
       {
@@ -3078,8 +3078,8 @@
   {
     "id": "q-93",
     "block": "Strings",
-    "questionText": "What is the output of the following code? d = { 'zero' : 0 , 'one' : 1 , 'three' : 3 , 'two' : 2 } for k in sorted(d.keys()):",
-    "codeSnippet": "print(d[k], end= ' ' )",
+    "questionText": "* .sort(), sorted() , .index(), .find(), .rfind() What is the output of the following code?",
+    "codeSnippet": "d = { 'zero' : 0 , 'one' : 1 , 'three' : 3 , 'two' : 2 }\nfor k in sorted(d.keys()):\nprint(d[k], end= ' ' )",
     "options": [
       {
         "id": "A",
@@ -3206,7 +3206,7 @@
   {
     "id": "q-97",
     "block": "Strings",
-    "questionText": "What is the output of the following code?",
+    "questionText": "* .sort(), sorted(), .index() , .find(), .rfind() What is the output of the following code?",
     "codeSnippet": ">>> \"Spam Ham Eggs\" .index( 'Spam' , 1 )",
     "options": [
       {
@@ -3241,8 +3241,8 @@
   {
     "id": "q-98",
     "block": "Strings",
-    "questionText": "What is the output of the following code? t = \"Spam Ham\"",
-    "codeSnippet": "print(t.find( \"Ham\" , 0 ) == t.index( \"Ham\" , 0 ))\nprint(t.find( \"Eggs\" , 0 ) == t.index( \"Eggs\" , 0 ))",
+    "questionText": "* .sort(), sorted(), .index(), .find() , .rfind() What is the output of the following code?",
+    "codeSnippet": "t = \"Spam Ham\"\nprint(t.find( \"Ham\" , 0 ) == t.index( \"Ham\" , 0 ))\nprint(t.find( \"Eggs\" , 0 ) == t.index( \"Eggs\" , 0 ))",
     "options": [
       {
         "id": "A",
@@ -3272,8 +3272,8 @@
   {
     "id": "q-99",
     "block": "Strings",
-    "questionText": "What is the output of the following code? t = \"Spam Ham\"",
-    "codeSnippet": "print(t.rfind( \"am\" ) == t.find( \"am\" ))\nprint(t.rfind( \"am\" , 3 ) == t.find( \"am\" , 3 ))\nprint(t.rfind( \"am\" , -3 ) == t.find( \"am\" , -3 ))",
+    "questionText": "* .sort(), sorted(), .index(), .find(), .rfind() What is the output of the following code?",
+    "codeSnippet": "t = \"Spam Ham\"\nprint(t.rfind( \"am\" ) == t.find( \"am\" ))\nprint(t.rfind( \"am\" , 3 ) == t.find( \"am\" , 3 ))\nprint(t.rfind( \"am\" , -3 ) == t.find( \"am\" , -3 ))",
     "options": [
       {
         "id": "A",
@@ -3303,7 +3303,7 @@
   {
     "id": "q-100",
     "block": "Object-Oriented Programming",
-    "questionText": "Programming (34%) Objectives covered by the block (12 items) * ideas: class , object, property, method, encapsulation, inheritance, grammar vs class, superclass, subclass Which of the option(s) is valid given the code below?",
+    "questionText": "Programming (34%) * ideas: class , object, property, method, encapsulation, inheritance, Which of the option(s) is valid given the code below?",
     "codeSnippet": "class Spam :\n''' This is class Spam '''\npass",
     "options": [
       {
@@ -3399,7 +3399,7 @@
   {
     "id": "q-103",
     "block": "Object-Oriented Programming",
-    "questionText": "grammar vs class, superclass, subclass What is the output of the following code?",
+    "questionText": "* ideas: class, object , property, method, encapsulation, inheritance, What is the output of the following code?",
     "codeSnippet": "class Foo :\nbar = 'spam'\nf1 = Foo()\nf2 = Foo()\nf2.bar = 'ham'\nFoo.bar = 'eggs'\nprint(f1.bar, f2.bar, Foo.bar)",
     "options": [
       {
@@ -3431,7 +3431,7 @@
   {
     "id": "q-104",
     "block": "Object-Oriented Programming",
-    "questionText": "grammar vs class, superclass, subclass What is the output of the following code?",
+    "questionText": "* ideas: class, object, property , method, encapsulation, inheritance, What is the output of the following code?",
     "codeSnippet": "class Spam :\nHAM = 1\ndef __init__ (self, v= 2 ):\nself.v = v + Spam.HAM\nSpam.HAM += 1\na = Spam()\nb = Spam( 3 )\nprint(a.v, b.v)",
     "options": [
       {
@@ -3495,7 +3495,7 @@
   {
     "id": "q-106",
     "block": "Object-Oriented Programming",
-    "questionText": "grammar vs class, superclass, subclass What is the output of the following code?",
+    "questionText": "* ideas: class, object, property, method , encapsulation, inheritance, What is the output of the following code?",
     "codeSnippet": "class Ham :\nv = 1\ndef v0 (self):\nreturn self.v\nclass Spam (Ham):\nv = 2\ns = Spam()\nh = Ham()\nprint(s.v0(), h.v0())",
     "options": [
       {
@@ -3559,8 +3559,8 @@
   {
     "id": "q-108",
     "block": "Object-Oriented Programming",
-    "questionText": "grammar vs class, superclass, subclass What is the output of the following code? 1 class Spam : 2 def __init__ (self, v): 3 self.ham = v 4 self.__ ham = self. ham + 1 5 s = Spam( 100 ) 6 print(s.ham ,s.__ham)",
-    "codeSnippet": "",
+    "questionText": "* ideas: class, object, property, method, encapsulation , inheritance, What is the output of the following code?",
+    "codeSnippet": "1 class Spam :\n2 def __init__ (self, v):\n3 self.ham = v\n4 self.__ ham = self. ham + 1\n5 s = Spam( 100 )\n6 print(s.ham ,s.__ham)",
     "options": [
       {
         "id": "A",
@@ -3595,7 +3595,7 @@
   {
     "id": "q-109",
     "block": "Object-Oriented Programming",
-    "questionText": "grammar vs class, superclass, subclass What is the output of the following code?",
+    "questionText": "* ideas: class, object, property, method, encapsulation, inheritance , What is the output of the following code?",
     "codeSnippet": "class A :\ndef spam (self):\nreturn 'A.spam'\ndef ham (self):\nreturn self.spam()\nclass B :\ndef spam (self):\nreturn 'B.spam'\nclass C (B, A):\npass\nc = C()\nprint(c.spam(), c.ham())",
     "options": [
       {
@@ -3627,7 +3627,7 @@
   {
     "id": "q-110",
     "block": "Object-Oriented Programming",
-    "questionText": "grammar vs class , superclass, subclass * ideas: class, object, property, method, encapsulation, inheritance, grammar vs class, superclass , subclass What is the output of the following code?",
+    "questionText": "* ideas: class, object, property, method, encapsulation, inheritance, * ideas: class, object, property, method, encapsulation, inheritance, What is the output of the following code?",
     "codeSnippet": "class Spam :\ndef foo (self):\nprint( 'Super Spam' )\nclass Ham :\ndef foo (self):\nprint( 'Super Ham' )\nclass Eggs (Spam, Ham):\ndef foo (self):\nsuper().foo()\ne = Eggs()\ne.foo()",
     "options": [
       {
@@ -3696,7 +3696,7 @@
   {
     "id": "q-112",
     "block": "Object-Oriented Programming",
-    "questionText": "grammar vs class, superclass, subclass Select the choices which will return TRUE?",
+    "questionText": "* ideas: class, object, property, method, encapsulation, inheritance, Select the choices which will return TRUE?",
     "codeSnippet": "class X :\npass\nclass Y :\npass\nclass Z (X, Y):\npass",
     "options": [
       {
@@ -3761,7 +3761,7 @@
   {
     "id": "q-114",
     "block": "Object-Oriented Programming",
-    "questionText": "What is the output of the following code?",
+    "questionText": "* instance vs class variables: declaring , initializing What is the output of the following code?",
     "codeSnippet": "class MyClass :\nFOO = 100\ndef __init__ (self):\nself.bar = []\ndef add (self, p):\nself.bar.append(p)\nd, e = MyClass(), MyClass()\nd.add( 'spam' )\ne.add( 'ham' )\ne.FOO = 200\nMyClass.FOO = 300\nprint(d.bar, d.FOO, e.bar, e.FOO)",
     "options": [
       {
@@ -3793,8 +3793,8 @@
   {
     "id": "q-115",
     "block": "Object-Oriented Programming",
-    "questionText": "Which of the following option(s) is valid given the code below? 1 class Spam : 2 HAM = 100 3 def __init__ (self): 4 self.eggs = [] 5 def add (self, p): 6 self.eggs.append(p)",
-    "codeSnippet": "",
+    "questionText": "Which of the following option(s) is valid given the code below?",
+    "codeSnippet": "1 class Spam :\n2 HAM = 100\n3 def __init__ (self):\n4 self.eggs = []\n5 def add (self, p):\n6 self.eggs.append(p)",
     "options": [
       {
         "id": "A",
@@ -3830,8 +3830,8 @@
   {
     "id": "q-116",
     "block": "Object-Oriented Programming",
-    "questionText": "What is the output of the following code? 1 class Spam : 2 ham = 0 3 def __init__ (self): 4 ham = 100 5 6 s, t = Spam(), Spam() 7 s.ham, t.ham = 200 , 300 8 Spam.ham = 500 9 print(s.ham, t.ham)",
-    "codeSnippet": "",
+    "questionText": "* instance vs class variables: declaring, initializing What is the output of the following code?",
+    "codeSnippet": "1 class Spam :\n2 ham = 0\n3 def __init__ (self):\n4 ham = 100\n5\n6 s, t = Spam(), Spam()\n7 s.ham, t.ham = 200 , 300\n8 Spam.ham = 500\n9 print(s.ham, t.ham)",
     "options": [
       {
         "id": "A",
@@ -3866,7 +3866,7 @@
   {
     "id": "q-117",
     "block": "Object-Oriented Programming",
-    "questionText": "Select the option(s) which will return the dictionary or other mapping object used to store an object's (writable) attributes of the following code",
+    "questionText": "* __dict__ property (objects vs classes) Select the option(s) which will return the dictionary or other mapping object used to store an object's (writable) attributes of the following code",
     "codeSnippet": "class Person :\nname = \"John\"\nage = 36\ncountry = \"USA\"\np = Person()",
     "options": [
       {
@@ -3899,7 +3899,7 @@
   {
     "id": "q-118",
     "block": "Object-Oriented Programming",
-    "questionText": "What is the output of the following code?",
+    "questionText": "* private components (instance vs classes) , name mangling What is the output of the following code?",
     "codeSnippet": "class Ham :\ndef __init__ (self):\nprint(type(self).__name__ + '.__init__()' , end= ' ' )\nself.__update()\ndef update (self):\nprint(type(self).__name__ + '.update()' )\n__update = update\nHam()",
     "options": [
       {
@@ -3931,7 +3931,7 @@
   {
     "id": "q-119",
     "block": "Object-Oriented Programming",
-    "questionText": "Which of the option(s) below are valid calls given the code below?",
+    "questionText": "* private components (instance vs classes), name mangling Which of the option(s) below are valid calls given the code below?",
     "codeSnippet": ">>> class Spam :\n... __ham = 0\n... def __eggs (self):\n... __ham = 100\n... return __ham\n... eggs = __eggs\n>>> s = Spam()\n<<< INSERT CODE HERE >>>",
     "options": [
       {
@@ -3969,7 +3969,7 @@
   {
     "id": "q-120",
     "block": "Object-Oriented Programming",
-    "questionText": "What is the output of the following code?",
+    "questionText": "* methods: declaring , using, self parameter What is the output of the following code?",
     "codeSnippet": "class Ham :\ndef __init__ (self):\nprint(type(self).__name__ + '.__init__()' , end= ' ' )\nself.update()\ndef update (self):\nprint(type(self).__name__ + '.update()' , end= ' ' )\ndef update (self, param):\nprint(type(self).__name__ + '.update(param)' , end= ' ' )\nHam()",
     "options": [
       {
@@ -4001,7 +4001,7 @@
   {
     "id": "q-121",
     "block": "Object-Oriented Programming",
-    "questionText": "What is the output of the following code?",
+    "questionText": "* methods: declaring, using , self parameter What is the output of the following code?",
     "codeSnippet": "class Ham :\ndef __init__ (self):\nprint(type(self).__name__ + '.__init__()' , end= ' ' )\nself.__update()\ndef update (self):\nprint(type(self).__name__ + '.update()' , end= ' ' )\n__update = update\nclass Spam (Ham):\ndef update (self, param):\nprint(type(self).__name__ + '.update(param)' , end= ' ' )\nHam()\nSpam()",
     "options": [
       {
@@ -4065,7 +4065,7 @@
   {
     "id": "q-123",
     "block": "Object-Oriented Programming",
-    "questionText": "Which of the statements below is valid?",
+    "questionText": "* methods: declaring, using, self parameter Which of the statements below is valid?",
     "codeSnippet": "class A :\ndef __init__ (self):\npass\ndef spam (self):\npass\ndef ham (self):\nreturn <CALL spam>\na = A()\n<CALL ham>",
     "options": [
       {
@@ -4098,7 +4098,7 @@
   {
     "id": "q-124",
     "block": "Object-Oriented Programming",
-    "questionText": "__module__, __bases__ properties What is the output of the following code?",
+    "questionText": "* introspection: hasattr() (objects vs classes) , __name__, __module__, __bases__ properties What is the output of the following code?",
     "codeSnippet": ">>> class Spam : pass\n>>> hasattr(Spam(), 'ham' )",
     "options": [
       {
@@ -4171,7 +4171,7 @@
   {
     "id": "q-126",
     "block": "Object-Oriented Programming",
-    "questionText": "__bases__ properties Which of the option(s) below is/are valid given the following code?",
+    "questionText": "* introspection: hasattr() (objects vs classes), __name__ , __module__, __bases__ properties Which of the option(s) below is/are valid given the following code?",
     "codeSnippet": "class Spam :\n__ham, ham = '__ham' , 'ham'\ndef __eggs (self):\npass\neggs = __eggs\ns = Spam()\n<<< INSERT CODE HERE >>>",
     "options": [
       {
@@ -4213,7 +4213,7 @@
   {
     "id": "q-127",
     "block": "Object-Oriented Programming",
-    "questionText": "__bases__ properties Which of the option(s) below are valid given the following code?",
+    "questionText": "* introspection: hasattr() (objects vs classes), __name__, __module__ __bases__ properties Which of the option(s) below are valid given the following code?",
     "codeSnippet": "class Spam :\n__ham, ham = '__ham' , 'ham'\ndef __eggs (self):\npass\neggs = __eggs\ns = Spam()\n<<< INSERT CODE HERE >>>",
     "options": [
       {
@@ -4256,7 +4256,7 @@
   {
     "id": "q-128",
     "block": "Object-Oriented Programming",
-    "questionText": "__bases__ properties Which of the option(s) below are valid given the following code?",
+    "questionText": "* introspection: hasattr() (objects vs classes), __name__, __module__, __bases__ properties Which of the option(s) below are valid given the following code?",
     "codeSnippet": "class Spam :\n__ham, ham = '__ham' , 'ham'\ndef __eggs (self):\npass\neggs = __eggs\ns = Spam()\n<<< INSERT CODE HERE >>>",
     "options": [
       {
@@ -4298,7 +4298,7 @@
   {
     "id": "q-129",
     "block": "Object-Oriented Programming",
-    "questionText": "operators What is the output of the following code?",
+    "questionText": "* inheritance: single , multiple, isinstance(), overriding, not is and is operators What is the output of the following code?",
     "codeSnippet": "class Eggs :\ndef __init__ (self):\nprint( 'Eggs' , end= ' ' )\nclass Ham (Eggs):\ndef __init__ (self):\nprint( 'Ham' , end= ' ' )\nclass Spam (Ham):\npass\ns = Spam()",
     "options": [
       {
@@ -4334,7 +4334,7 @@
   {
     "id": "q-130",
     "block": "Object-Oriented Programming",
-    "questionText": "operators What is the output of the following code?",
+    "questionText": "* inheritance: single, multiple , isinstance(), overriding, not is and is operators What is the output of the following code?",
     "codeSnippet": "class Ham :\ndef __init__ (self):\nprint( 'Ham' , end= ' ' )\nclass Eggs :\ndef __init__ (self, end= ' ' ):\nprint( 'Eggs' )\nclass Spam (Ham, Eggs):\npass",
     "options": [
       {
@@ -4370,7 +4370,7 @@
   {
     "id": "q-131",
     "block": "Object-Oriented Programming",
-    "questionText": "operators Select the choices which will return TRUE?",
+    "questionText": "* inheritance: single, multiple, isinstance() , overriding, not is and is operators Select the choices which will return TRUE?",
     "codeSnippet": ">>> class X : pass\n>>> class Y : pass\n>>> class Z (X, Y): pass\n>>> x, y, z = X(), Y(), Z()",
     "options": [
       {
@@ -4446,7 +4446,7 @@
   {
     "id": "q-133",
     "block": "Object-Oriented Programming",
-    "questionText": "operators Select which option contains the correct function name for the following generator?",
+    "questionText": "* inheritance: single, multiple, isinstance(), overriding , not is and is operators Select which option contains the correct function name for the following generator?",
     "codeSnippet": "class Spam :\ndef << Replace 1>>(self, p= \"\" ):\nself.s = p\nself.i = 0\ndef << Replace 2>>(self):\nreturn self\ndef << Replace 3>>(self):\nif self.i == len(self.s):\nraise StopIteration\nv = self.s[self.i]\nself.i += 1\nreturn v",
     "options": [
       {
@@ -4482,7 +4482,7 @@
   {
     "id": "q-134",
     "block": "Object-Oriented Programming",
-    "questionText": "operators * constructors: declaring and invoking Select the choices to invoke the constructor of Spam and assign the instance to s",
+    "questionText": "* inheritance: single, multiple, isinstance(), overriding, not is and is operators * constructors: declaring and invoking Select the choices to invoke the constructor of Spam and assign the instance to s",
     "codeSnippet": "class Spam :\ndef __init__ (self, v= 0 ):\nself.ham = v + 1",
     "options": [
       {
@@ -4519,7 +4519,7 @@
   {
     "id": "q-135",
     "block": "Object-Oriented Programming",
-    "questionText": "How do you instantiate class Spam of the code below?",
+    "questionText": "* constructors: declaring and invoking How do you instantiate class Spam of the code below?",
     "codeSnippet": "class Spam :\ndef __init__ (self):\nself.bar = 0",
     "options": [
       {
@@ -4583,8 +4583,8 @@
   {
     "id": "q-137",
     "block": "Object-Oriented Programming",
-    "questionText": "Select the line number from the options(s) which will print Spam 1 class Spam : 2 def v0 (self): 3 print(__name__) 4 print(__name__) 5 s = Spam() 6 s.v0() 7 print(s.__class__.__name__) 8 print(Spam.__name__) 9 print(s.__name__)",
-    "codeSnippet": "",
+    "questionText": "* polymorphism * __name__ , __module__, __bases__ properties, __str__() method Select the line number from the options(s) which will print Spam",
+    "codeSnippet": "1 class Spam :\n2 def v0 (self):\n3 print(__name__)\n4 print(__name__)\n5 s = Spam()\n6 s.v0()\n7 print(s.__class__.__name__)\n8 print(Spam.__name__)\n9 print(s.__name__)",
     "options": [
       {
         "id": "A",
@@ -4652,7 +4652,7 @@
   {
     "id": "q-139",
     "block": "Object-Oriented Programming",
-    "questionText": "What is the output of the following code? F=type( 'Food' ,(),{ 'remember2buy' : 'spam' }) E=type( 'Eggs' ,(F,),{ 'remember2buy' : 'eggs' }) G=type( 'GoodFood' ,(E,F),{})",
+    "questionText": "* __name__, __module__ , __bases__ properties, __str__() method What is the output of the following code? F=type( 'Food' ,(),{ 'remember2buy' : 'spam' }) E=type( 'Eggs' ,(F,),{ 'remember2buy' : 'eggs' }) G=type( 'GoodFood' ,(E,F),{})",
     "codeSnippet": "print(F.__name__, E.__name__, G.__name__)",
     "options": [
       {
@@ -4688,7 +4688,7 @@
   {
     "id": "q-140",
     "block": "Object-Oriented Programming",
-    "questionText": "What is the output of the following code?",
+    "questionText": "* __name__, __module__, __bases__ properties, __str__() method * __name__, __module__, __bases__ properties , __str__() method * __name__, __module__, __bases__ properties, __str__() method What is the output of the following code?",
     "codeSnippet": "class Ham :\ndef __str__ (self): return \"Ham\"\nclass Spam (Ham): pass\nprint(Spam())",
     "options": [
       {
@@ -4757,7 +4757,7 @@
   {
     "id": "q-142",
     "block": "Object-Oriented Programming",
-    "questionText": "What is the output of the following code? F=type( 'Food' ,(),{ 'remember2buy' : 'spam' }) E=type( 'Eggs' ,(F,),{ 'remember2buy' : 'eggs' }) G=type( 'GoodFood' ,(E,F),{})",
+    "questionText": "* multiple inheritance , diamonds What is the output of the following code? F=type( 'Food' ,(),{ 'remember2buy' : 'spam' }) E=type( 'Eggs' ,(F,),{ 'remember2buy' : 'eggs' }) G=type( 'GoodFood' ,(E,F),{})",
     "codeSnippet": "print(F.remember2buy, E.remember2buy, G.remember2buy)",
     "options": [
       {
@@ -4793,8 +4793,8 @@
   {
     "id": "q-143",
     "block": "Object-Oriented Programming",
-    "questionText": "Which of the option(s) below are valid given the following code? O = object",
-    "codeSnippet": "class X (O): pass\nclass Y (O): pass\nclass A (X,Y): pass\nclass B (Y,X): pass\n<<< INSERT CODE HERE >>>",
+    "questionText": "* multiple inheritance, diamonds Which of the option(s) below are valid given the following code?",
+    "codeSnippet": "O = object\nclass X (O): pass\nclass Y (O): pass\nclass A (X,Y): pass\nclass B (Y,X): pass\n<<< INSERT CODE HERE >>>",
     "options": [
       {
         "id": "A",
@@ -4834,8 +4834,8 @@
   {
     "id": "q-144",
     "block": "Object-Oriented Programming",
-    "questionText": "Which of the option(s) below are valid given the following code? O = object",
-    "codeSnippet": "class F (O): pass\nclass E (O): pass\nclass D (O): pass\nclass C (D,F): pass\nclass B (D,E): pass\nclass A (B,C): pass\n<<< INSERT CODE HERE >>>",
+    "questionText": "Which of the option(s) below are valid given the following code?",
+    "codeSnippet": "O = object\nclass F (O): pass\nclass E (O): pass\nclass D (O): pass\nclass C (D,F): pass\nclass B (D,E): pass\nclass A (B,C): pass\n<<< INSERT CODE HERE >>>",
     "options": [
       {
         "id": "A",
@@ -4931,7 +4931,7 @@
   {
     "id": "q-146",
     "block": "Miscellaneous",
-    "questionText": "Comprehensions, Lambdas, Closures, and I/O Operations) (22%) Objectives covered by the block (9 items) * list comprehension: if operator , using list comprehensions What is the output of the following code?",
+    "questionText": "Comprehensions, Lambdas, Closures, and I/O Operations) (22%) * list comprehension: if operator , using list comprehensions What is the output of the following code?",
     "codeSnippet": ">>> [[c for c in range(r)] for r in range( 3 ) if r != 0 ]",
     "options": [
       {
@@ -5001,7 +5001,7 @@
   {
     "id": "q-148",
     "block": "Miscellaneous",
-    "questionText": "What is the output of the following code?",
+    "questionText": "* list comprehension: if operator, using list comprehensions What is the output of the following code?",
     "codeSnippet": ">>> [ False for i in range( 3 )]",
     "options": [
       {
@@ -5301,8 +5301,8 @@
   {
     "id": "q-157",
     "block": "Miscellaneous",
-    "questionText": "How many stars will the following code print? l = [[i for i in range( 2 )] for i in range( 2 )] for i in range( 2 ): if l[ 0 ][i] % l[ 1 ][i] == 0 :",
-    "codeSnippet": "print( '*' )",
+    "questionText": "How many stars will the following code print?",
+    "codeSnippet": "l = [[i for i in range( 2 )] for i in range( 2 )]\nfor i in range( 2 ):\nif l[ 0 ][i] % l[ 1 ][i] == 0 :\nprint( '*' )",
     "options": [
       {
         "id": "A",
@@ -5332,8 +5332,8 @@
   {
     "id": "q-158",
     "block": "Miscellaneous",
-    "questionText": "lambda as as arguments; map(), filter(); Which option is a valid definition of a lambda assigned to f that adds the parameter x and y?",
-    "codeSnippet": "",
+    "questionText": "* lambdas: defining and using lambdas , self-defined functions taking",
+    "codeSnippet": "lambda as as arguments; map(), filter();\nWhich option is a valid definition of a lambda assigned to f that adds the\nparameter x and y?",
     "options": [
       {
         "id": "A",
@@ -5364,8 +5364,8 @@
   {
     "id": "q-159",
     "block": "Miscellaneous",
-    "questionText": "What is the output of the following code? f = lambda x: 10",
-    "codeSnippet": "print(f( 20 ))",
+    "questionText": "What is the output of the following code?",
+    "codeSnippet": "f = lambda x: 10\nprint(f( 20 ))",
     "options": [
       {
         "id": "A",
@@ -5395,8 +5395,8 @@
   {
     "id": "q-160",
     "block": "Miscellaneous",
-    "questionText": "What is the output of the following code? func = lambda x: return x",
-    "codeSnippet": "print(func( 10 ))",
+    "questionText": "What is the output of the following code?",
+    "codeSnippet": "func = lambda x: return x\nprint(func( 10 ))",
     "options": [
       {
         "id": "A",
@@ -5488,8 +5488,8 @@
   {
     "id": "q-163",
     "block": "Miscellaneous",
-    "questionText": "lambda as as arguments ; map(), filter(); What is the output of the following code?",
-    "codeSnippet": "spam = lambda x, f: x + f(x)\nprint(spam( 2 , lambda x: x * x), end= ' ' )\nprint(spam( 2 , lambda x: x + 3 ))",
+    "questionText": "* lambdas: defining and using lambdas, self-defined functions taking",
+    "codeSnippet": "lambda as as arguments ; map(), filter();\nWhat is the output of the following code?\nspam = lambda x, f: x + f(x)\nprint(spam( 2 , lambda x: x * x), end= ' ' )\nprint(spam( 2 , lambda x: x + 3 ))",
     "options": [
       {
         "id": "A",
@@ -5519,8 +5519,8 @@
   {
     "id": "q-164",
     "block": "Miscellaneous",
-    "questionText": "lambda as as arguments; map() , filter(); What is the output of the following code?",
-    "codeSnippet": ">>> list(map( lambda x: x* 2 , range( 3 )))",
+    "questionText": "* lambdas: defining and using lambdas, self-defined functions taking",
+    "codeSnippet": "lambda as as arguments; map() , filter();\nWhat is the output of the following code?\n>>> list(map( lambda x: x* 2 , range( 3 )))",
     "options": [
       {
         "id": "A",
@@ -5589,8 +5589,8 @@
   {
     "id": "q-166",
     "block": "Miscellaneous",
-    "questionText": "lambda as as arguments; map(), filter() What is the output of the following code?",
-    "codeSnippet": ">>> list(filter( lambda x: x% 2 , [ 1 , 2 , 3 , 4 , 5 , 6 , 7 , 8 , 9 ]))",
+    "questionText": "* lambdas: defining and using lambdas, self-defined functions taking",
+    "codeSnippet": "lambda as as arguments; map(), filter()\nWhat is the output of the following code?\n>>> list(filter( lambda x: x% 2 , [ 1 , 2 , 3 , 4 , 5 , 6 , 7 , 8 , 9 ]))",
     "options": [
       {
         "id": "A",
@@ -5624,7 +5624,7 @@
   {
     "id": "q-167",
     "block": "Miscellaneous",
-    "questionText": "Which option is True about closures?",
+    "questionText": "* closures: meaning , defining, and using closures Which option is True about closures?",
     "codeSnippet": "",
     "options": [
       {
@@ -5670,7 +5670,7 @@
   {
     "id": "q-168",
     "block": "Miscellaneous",
-    "questionText": "What is the output of the following code?",
+    "questionText": "* closures: meaning, defining , and using closures What is the output of the following code?",
     "codeSnippet": "x = 'x'\ndef main ():\ny = 'y'\ndef spam ():\nprint(x, y, z)\nreturn\nspam()\nz = 'z'\nif __name__ == \"__main__\" :\nmain()",
     "options": [
       {
@@ -5701,7 +5701,7 @@
   {
     "id": "q-169",
     "block": "Miscellaneous",
-    "questionText": "What is the output of the following code?",
+    "questionText": "* closures: meaning, defining, and using closures What is the output of the following code?",
     "codeSnippet": "def spam (x):\ndef ham (y):\nreturn x * y\nreturn ham\nf = spam( 2 )\nprint(f( 3 ))",
     "options": [
       {
@@ -5837,8 +5837,8 @@
   {
     "id": "q-173",
     "block": "Miscellaneous",
-    "questionText": "modes open(), errno and its values; close() .read(), .write(), .readline(); readlines() (along with bytearray()) Select the choice(s) which is TRUE? 1 import sys 2 temp = sys.stdout 3 sys.stdout = open( 'spam.txt' , 'w' ) 4 print( \"Hello World\" ) 5 sys.stdout.close() 6 sys.stdout = temp 7 print( \"Good Bye\" )",
-    "codeSnippet": "",
+    "questionText": "modes open(), errno and its values; close() .read(), .write(), .readline(); readlines() (along with bytearray()) Select the choice(s) which is TRUE?",
+    "codeSnippet": "1 import sys\n2 temp = sys.stdout\n3 sys.stdout = open( 'spam.txt' , 'w' )\n4 print( \"Hello World\" )\n5 sys.stdout.close()\n6 sys.stdout = temp\n7 print( \"Good Bye\" )",
     "options": [
       {
         "id": "A",
@@ -6017,8 +6017,8 @@
   {
     "id": "q-178",
     "block": "Miscellaneous",
-    "questionText": "modes open(), errno and its values; close() .read(), .write(), .readline(); readlines() (along with bytearray()) * I/O Operations: I/O modes, predefined streams, handles; text/binary modes open() , errno and its values; close() .read(), .write(), .readline(); readlines() (along with bytearray()) What is the output of the code? for spam in open( 'spam.txt' , 'rt' ):",
-    "codeSnippet": "print(spam, end= '' )\ngiven spam.txt\nThis is LINE 1\nThis is LINE 2",
+    "questionText": "modes open(), errno and its values; close() .read(), .write(), .readline(); readlines() (along with bytearray()) modes open() , errno and its values; close() .read(), .write(), .readline(); readlines() (along with bytearray()) What is the output of the code?",
+    "codeSnippet": "for spam in open( 'spam.txt' , 'rt' ):\nprint(spam, end= '' )\ngiven spam.txt\nThis is LINE 1\nThis is LINE 2",
     "options": [
       {
         "id": "A",
@@ -6220,8 +6220,8 @@
   {
     "id": "q-183",
     "block": "Miscellaneous",
-    "questionText": "modes open(), errno and its values; close() .read(), .write(), .readline(); readlines() (along with bytearray()) Which of the option(s) below are valid calls given the code below? file = open( 'spam.txt' , 'r+' ) file.close() <<< INSERT CODE HERE >>>",
-    "codeSnippet": "",
+    "questionText": "modes open(), errno and its values; close() .read(), .write(), .readline(); readlines() (along with bytearray()) Which of the option(s) below are valid calls given the code below?",
+    "codeSnippet": "file = open( 'spam.txt' , 'r+' )\nfile.close()\n<<< INSERT CODE HERE >>>",
     "options": [
       {
         "id": "A",
@@ -6327,8 +6327,8 @@
   {
     "id": "q-186",
     "block": "Miscellaneous",
-    "questionText": "What is the result of the following code? with open( 'spam.txt' , 'r+' ) as file: line = file.read() file.write(line) given spam.txt 12345",
-    "codeSnippet": "",
+    "questionText": "What is the result of the following code? with open( 'spam.txt' , 'r+' ) as file:",
+    "codeSnippet": "line = file.read()\nfile.write(line)\ngiven spam.txt\n12345",
     "options": [
       {
         "id": "A",
@@ -7011,8 +7011,8 @@
   {
     "id": "q-205",
     "block": "Bonus questions",
-    "questionText": "What is the output of the following code? t = True f = not t t = t or f f = t and f t, f = f, t",
-    "codeSnippet": "print(t, f)",
+    "questionText": "What is the output of the following code?",
+    "codeSnippet": "t = True\nf = not t\nt = t or f\nf = t and f\nt, f = f, t\nprint(t, f)",
     "options": [
       {
         "id": "A",
@@ -7114,8 +7114,8 @@
   {
     "id": "q-208",
     "block": "Bonus questions",
-    "questionText": "What is the output of the following code? a = 10 b = 20 c = b < a > 0 or a > b and b > a or a < b",
-    "codeSnippet": "print(c)",
+    "questionText": "What is the output of the following code?",
+    "codeSnippet": "a = 10\nb = 20\nc = b < a > 0 or a > b and b > a or a < b\nprint(c)",
     "options": [
       {
         "id": "A",
@@ -7187,8 +7187,8 @@
   {
     "id": "q-210",
     "block": "Bonus questions",
-    "questionText": "What is the output of the following code? 1 print(int( 10.10 ), end= \" \" ) 2 print(int( \"10\" , 10 ), end= \" \" ) 3 print(int( \"10\" , base= 10 ), end= \" \" ) 4 print(int( 0o12 ), end= \" \" ) 5 print(int( 10 ))",
-    "codeSnippet": "",
+    "questionText": "What is the output of the following code?",
+    "codeSnippet": "1 print(int( 10.10 ), end= \" \" )\n2 print(int( \"10\" , 10 ), end= \" \" )\n3 print(int( \"10\" , base= 10 ), end= \" \" )\n4 print(int( 0o12 ), end= \" \" )\n5 print(int( 10 ))",
     "options": [
       {
         "id": "A",
@@ -7218,8 +7218,8 @@
   {
     "id": "q-211",
     "block": "Bonus questions",
-    "questionText": "What is the output of the code? 1 print(float( '+1.23' ), end= \" \" ) 2 print(float( ' -12345\\n' ), end= \" \" ) 3 print(float( '1e-003' ), end= \" \" ) 4 print(float( '+1E6' ), end= \" \" ) 5 print(float( '-Infinity' ))",
-    "codeSnippet": "",
+    "questionText": "What is the output of the code?",
+    "codeSnippet": "1 print(float( '+1.23' ), end= \" \" )\n2 print(float( ' -12345\\n' ), end= \" \" )\n3 print(float( '1e-003' ), end= \" \" )\n4 print(float( '+1E6' ), end= \" \" )\n5 print(float( '-Infinity' ))",
     "options": [
       {
         "id": "A",
@@ -7257,8 +7257,8 @@
   {
     "id": "q-212",
     "block": "Bonus questions",
-    "questionText": "What will call to output x/y/z*? x, y, z = \"x\" , \"y\" , \"z\" s = [x, y, z] t = x, y, z",
-    "codeSnippet": "",
+    "questionText": "What will call to output x/y/z*?",
+    "codeSnippet": "x, y, z = \"x\" , \"y\" , \"z\"\ns = [x, y, z]\nt = x, y, z",
     "options": [
       {
         "id": "A",
@@ -7355,8 +7355,8 @@
   {
     "id": "q-215",
     "block": "Bonus questions",
-    "questionText": "What is the output of the following code? total = 0 for i in range( 1 , 4 ) : i += 2 total += i else : total += 100",
-    "codeSnippet": "print(total)",
+    "questionText": "What is the output of the following code?",
+    "codeSnippet": "total = 0\nfor i in range( 1 , 4 ) :\ni += 2\ntotal += i\nelse :\ntotal += 100\nprint(total)",
     "options": [
       {
         "id": "A",
@@ -7390,8 +7390,8 @@
   {
     "id": "q-216",
     "block": "Bonus questions",
-    "questionText": "What is the output of the following code? for i in range( 1 , 4 , 2 ):",
-    "codeSnippet": "print(i, end= ' ' )",
+    "questionText": "What is the output of the following code?",
+    "codeSnippet": "for i in range( 1 , 4 , 2 ):\nprint(i, end= ' ' )",
     "options": [
       {
         "id": "A",
@@ -7452,8 +7452,8 @@
   {
     "id": "q-218",
     "block": "Bonus questions",
-    "questionText": "What is the output of the following code? i = 0 total = 0 while i < 4 : i += 2 total += i else : total += 100",
-    "codeSnippet": "print(total)",
+    "questionText": "What is the output of the following code?",
+    "codeSnippet": "i = 0\ntotal = 0\nwhile i < 4 :\ni += 2\ntotal += i\nelse :\ntotal += 100\nprint(total)",
     "options": [
       {
         "id": "A",
@@ -7588,8 +7588,8 @@
   {
     "id": "q-222",
     "block": "Bonus questions",
-    "questionText": "Which option will result in the output [1, 2, 3] [1, 2, 3] False ? ham = [ 1 , 2 , 3 ] <<< INSERT CODE HERE >>>",
-    "codeSnippet": "print(spam, ham, id(spam)==id(ham))",
+    "questionText": "Which option will result in the output [1, 2, 3] [1, 2, 3] False ?",
+    "codeSnippet": "ham = [ 1 , 2 , 3 ]\n<<< INSERT CODE HERE >>>\nprint(spam, ham, id(spam)==id(ham))",
     "options": [
       {
         "id": "A",
@@ -7791,8 +7791,8 @@
   {
     "id": "q-228",
     "block": "Bonus questions",
-    "questionText": "What is the output of the following code? 1 spam = ( '0' , 1 , 2 , 3 , 4 , 5 , 6 , 7 , 8 , 9 ) 2 spam[ 0 ] = 0 3 print(spam)",
-    "codeSnippet": "",
+    "questionText": "What is the output of the following code?",
+    "codeSnippet": "1 spam = ( '0' , 1 , 2 , 3 , 4 , 5 , 6 , 7 , 8 , 9 )\n2 spam[ 0 ] = 0\n3 print(spam)",
     "options": [
       {
         "id": "A",
@@ -8309,8 +8309,8 @@
   {
     "id": "q-243",
     "block": "Bonus questions",
-    "questionText": "Which of the option(s) is valid based on the following code? 1 def spam (a, b, c= 3 ): 2 print(a, b, c) 3 spam( 1 , 2 , c= 3 ,)",
-    "codeSnippet": "",
+    "questionText": "Which of the option(s) is valid based on the following code?",
+    "codeSnippet": "1 def spam (a, b, c= 3 ):\n2 print(a, b, c)\n3 spam( 1 , 2 , c= 3 ,)",
     "options": [
       {
         "id": "A",
@@ -8446,8 +8446,8 @@
   {
     "id": "q-247",
     "block": "Bonus questions",
-    "questionText": "What is the output of the following code? i = 10 while len(str(i)) > 5 : i-= 1",
-    "codeSnippet": "print(i, end= '' )\nelse :\ni+= 1\nprint(i, end= '' )",
+    "questionText": "What is the output of the following code?",
+    "codeSnippet": "i = 10\nwhile len(str(i)) > 5 :\ni-= 1\nprint(i, end= '' )\nelse :\ni+= 1\nprint(i, end= '' )",
     "options": [
       {
         "id": "A",
@@ -8508,8 +8508,8 @@
   {
     "id": "q-249",
     "block": "Bonus questions",
-    "questionText": "What is the output of the following code? i = 30 while i > 0 : i -= 10",
-    "codeSnippet": "print( 'loop' , end= ' ' )\nif i <= 10 :\nprint( 'break' , end= ' ' )\nbreak\nelse :\nprint( \"else\" , end= ' ' )",
+    "questionText": "What is the output of the following code?",
+    "codeSnippet": "i = 30\nwhile i > 0 :\ni -= 10\nprint( 'loop' , end= ' ' )\nif i <= 10 :\nprint( 'break' , end= ' ' )\nbreak\nelse :\nprint( \"else\" , end= ' ' )",
     "options": [
       {
         "id": "A",
@@ -8570,8 +8570,8 @@
   {
     "id": "q-251",
     "block": "Bonus questions",
-    "questionText": "Which option(s) will result in the output 0 1 2 Given the following code c, b, a = 2 , 1 , 0 a, c = c, b b = b - c <<< INSERT CODE HERE >>>",
-    "codeSnippet": "print(a, b, c)",
+    "questionText": "Which option(s) will result in the output 0 1 2 Given the following code",
+    "codeSnippet": "c, b, a = 2 , 1 , 0\na, c = c, b\nb = b - c\n<<< INSERT CODE HERE >>>\nprint(a, b, c)",
     "options": [
       {
         "id": "A",
@@ -8663,18 +8663,6 @@
       "D"
     ],
     "explanation": ">>> def dofunc(text, b): ... def lowcase(): return text.lower() ... def upcase(): return text.upper() ... return upcase if b else lowcase >>> dofunc('Hello World', True) <function dofunc.<locals>.upcase at 0x0000029E6351A700> >>> dofunc('Hello World', True)() 'HELLO WORLD' >>> dofunc('Hello World', (True))() 'HELLO WORLD' >>> dofunc('Hello World', (False,))() 'HELLO WORLD'",
-    "tags": [
-      "Bonus questions"
-    ]
-  },
-  {
-    "id": "q-254",
-    "block": "Bonus questions",
-    "questionText": "",
-    "codeSnippet": "",
-    "options": [],
-    "correctAnswerIds": [],
-    "explanation": "",
     "tags": [
       "Bonus questions"
     ]

@@ -3,6 +3,72 @@ import re
 import json
 import os
 
+def is_code_start(line, block_name):
+    stripped = line.strip()
+    if not stripped:
+        return False
+        
+    # Remove leading line numbers if present, e.g. "1 class Spam:" -> "class Spam:"
+    # or "1 | class Spam:" -> "class Spam:"
+    cleaned = re.sub(r'^\d+\s*\|?\s*', '', stripped).strip()
+    
+    # Common Python keywords that start a line of code
+    code_start_keywords = [
+        'def ', 'class ', 'import ', 'from ', 'try', 'except', 'finally', 
+        'for ', 'while ', 'if ', 'print', 'raise ', 'return ', 'pass', 
+        'assert ', 'global ', 'nonlocal ', 'del ', 'lambda '
+    ]
+    
+    for kw in code_start_keywords:
+        if cleaned.startswith(kw):
+            return True
+            
+    # REPL style
+    if cleaned.startswith('>>>') or cleaned.startswith('...'):
+        return True
+        
+    # Comments
+    if cleaned.startswith('#'):
+        return True
+        
+    # Variable assignment, e.g. "x = 1" or "a, b = 1, 2"
+    # But avoid matching things like "Objectives covered by the block (6 items)"
+    # or tags/headers
+    if ' = ' in cleaned and not any(kw in cleaned for kw in ['Objectives', 'Exam block', 'Platform', 'python_implementation']):
+        return True
+        
+    # Modules and Packages layout specific
+    if block_name == "Modules and Packages" and (cleaned.startswith('package/') or cleaned.startswith('subpackage') or cleaned.startswith('module')):
+        return True
+        
+    return False
+
+def clean_metadata_lines(text):
+    lines = text.split('\n')
+    cleaned_lines = []
+    for line in lines:
+        stripped = line.strip()
+        # Skip header lines, objectives, running headers, and footers
+        if (stripped.startswith('Exam block') or
+            stripped.startswith('Objectives covered') or
+            stripped == '*' or
+            stripped.startswith('ideas:') or
+            stripped.startswith('grammar vs class') or
+            stripped.startswith('Platform:') or
+            stripped.startswith('platform:') or
+            stripped.startswith('searching for modules') or
+            stripped.startswith('except , except:-except') or
+            stripped.startswith('self-defined exceptions') or
+            stripped.startswith('ASCII , UNICODE, UTF-8') or
+            stripped.startswith('.sort(), sorted(),') or
+            stripped.startswith('list comprehension:') or
+            stripped.startswith('* I/O Operations:') or
+            re.match(r'^\(\d+%\)$', stripped) or # (12%), (34%), etc.
+            stripped == ''):
+            continue
+        cleaned_lines.append(line)
+    return "\n".join(cleaned_lines)
+
 def extract_questions():
     pdf_path = 'PCAP_QNS.pdf'
     if not os.path.exists(pdf_path):
@@ -25,14 +91,6 @@ def extract_questions():
     print(f"Total splits found: {len(splits)}")
 
     # We map start index to blocks
-    # Split index map based on when the block headers appear
-    # From our earlier find_blocks run:
-    # Split 0 -> Block 1
-    # Split 34 -> Block 2
-    # Split 62 -> Block 3
-    # Split 99 -> Block 4
-    # Split 145 -> Block 5
-    # Split 189 -> Block 6
     blocks_meta = [
         {"name": "Modules and Packages", "start": 0},
         {"name": "Exceptions", "start": 34},
@@ -52,6 +110,10 @@ def extract_questions():
     questions = []
 
     for idx, split_text in enumerate(splits):
+        # We skip split 253 if it's empty (the trailing newline)
+        if idx == len(splits) - 1 and len(split_text.strip()) <= 1:
+            continue
+            
         block_name = get_block_name(idx)
         
         # 1. Separate Explanation
@@ -59,11 +121,11 @@ def extract_questions():
         main_part = exp_parts[0]
         explanation = exp_parts[1].strip() if len(exp_parts) > 1 else ""
         
-        # Clean lines
-        lines = [line.rstrip() for line in main_part.split('\n')]
+        # Clean metadata lines from main part
+        main_part_cleaned = clean_metadata_lines(main_part)
+        lines = [line.rstrip() for line in main_part_cleaned.split('\n')]
         
         # 2. Extract Options
-        # Options start with ( ), (X), [ ], [X]
         option_lines_indices = []
         for i, line in enumerate(lines):
             stripped = line.strip()
@@ -71,103 +133,44 @@ def extract_questions():
                 option_lines_indices.append(i)
         
         options = []
-        question_lines = []
-        code_lines = []
+        qc_lines = []
         
         if option_lines_indices:
-            # Lines before the first option are the question + code snippet
             first_opt_idx = option_lines_indices[0]
             qc_lines = lines[:first_opt_idx]
             
-            # Parse the options
             for i in range(len(option_lines_indices)):
                 curr_idx = option_lines_indices[i]
                 next_idx = option_lines_indices[i+1] if i+1 < len(option_lines_indices) else len(lines)
                 
                 opt_line = lines[curr_idx].strip()
-                # Correct option check
                 is_correct = opt_line.startswith('(X)') or opt_line.startswith('[X]')
-                
-                # Get option text (strip marker)
                 opt_text = opt_line[3:].strip()
-                # Append any continuation lines before the next option
+                
                 continuation = []
                 for j in range(curr_idx + 1, next_idx):
                     continuation.append(lines[j].strip())
                 if continuation:
                     opt_text += " " + " ".join(continuation)
                 
-                # Double clean spaces
                 opt_text = re.sub(r'\s+', ' ', opt_text).strip()
                 
                 options.append({
-                    "id": chr(65 + len(options)), # A, B, C...
+                    "id": chr(65 + len(options)),
                     "text": opt_text,
                     "isCorrect": is_correct
                 })
         else:
-            # No options found? (Should not happen normally, but fallback)
             qc_lines = lines
 
-        # 3. Parse Question + Code from qc_lines
-        # Strip Exam Block headers
-        cleaned_qc_lines = []
-        skip_header = True
-        for line in qc_lines:
-            stripped = line.strip()
-            # If we are skipping header, look for when the question text actually starts
-            if skip_header:
-                # Headers usually contain metadata:
-                # - Exam block #X: ...
-                # - Objectives covered...
-                # - *
-                # - ideas: ...
-                # We skip these lines
-                if (stripped.startswith('Exam block') or
-                    stripped.startswith('(12%)') or
-                    stripped.startswith('(14%)') or
-                    stripped.startswith('(18%)') or
-                    stripped.startswith('(34%)') or
-                    stripped.startswith('(22%)') or
-                    stripped.startswith('Objectives') or
-                    stripped.startswith('*') or
-                    stripped.startswith('ideas:') or
-                    stripped == ''):
-                    continue
-                else:
-                    skip_header = False
-            cleaned_qc_lines.append(line)
-            
-        # Separate question title and code snippet
-        qc_joined = "\n".join(cleaned_qc_lines)
-        
-        # Code block starts if we see standard code syntax
-        # Let's split by lines and search for first code line
+        # 3. Separate question title and code snippet
         in_code = False
         final_q_lines = []
         final_c_lines = []
         
-        for line in cleaned_qc_lines:
-            stripped = line.strip()
+        for line in qc_lines:
             if not in_code:
-                # Trigger code detection
-                if (stripped.startswith('#') or 
-                    stripped.startswith('class ') or 
-                    stripped.startswith('def ') or 
-                    stripped.startswith('try:') or 
-                    stripped.startswith('import ') or 
-                    stripped.startswith('from ') or
-                    stripped.startswith('print(') or
-                    stripped.startswith('x = ') or
-                    stripped.startswith('y = ') or
-                    stripped.startswith('a, b = ') or
-                    stripped.startswith('spam = ') or
-                    stripped.startswith('tel = ') or
-                    stripped.startswith('my_list = ') or
-                    re.match(r'^\d+\s*\|', stripped) or
-                    stripped.startswith('>>>') or
-                    (stripped.startswith('package/') and block_name == "Modules and Packages") or
-                    (len(final_q_lines) > 0 and stripped.startswith('    ') and (final_q_lines[-1].strip().endswith(':') or final_q_lines[-1].strip().endswith('?')))):
+                if is_code_start(line, block_name):
                     in_code = True
             
             if in_code:
@@ -175,21 +178,16 @@ def extract_questions():
             else:
                 final_q_lines.append(line)
                 
-        # Clean question text
         question_text = " ".join([l.strip() for l in final_q_lines if l.strip()])
         question_text = re.sub(r'\s+', ' ', question_text).strip()
         
-        # Clean code snippet
-        # If code snippet lines all start with spaces or line numbers, we can keep the formatting
+        # If the code snippet starts with line numbers, keep them
         code_snippet = "\n".join(final_c_lines).strip()
         
         # Clean explanation
         explanation_cleaned = re.sub(r'\s+', ' ', explanation).strip()
-        
-        # Collect correct answer IDs
         correct_answer_ids = [opt["id"] for opt in options if opt["isCorrect"]]
         
-        # Construct JSON Question
         questions.append({
             "id": f"q-{idx+1}",
             "block": block_name,
