@@ -90,7 +90,7 @@ export default function SyntaxHighlighter({ code }) {
   };
 
   return (
-    <pre className="p-4 bg-zinc-950 border border-zinc-800 rounded-lg font-mono text-xs sm:text-sm overflow-x-auto leading-relaxed text-zinc-300 shadow-inner">
+    <pre className="p-4 bg-zinc-950 border-2 border-zinc-900 dark:border-zinc-300 rounded-none font-mono text-xs sm:text-sm overflow-x-auto leading-relaxed text-zinc-300 shadow-[3px_3px_0px_0px_rgba(24,24,27,1)] dark:shadow-[3px_3px_0px_0px_rgba(255,255,255,1)]">
       <code>
         {lines.map((line, lineIdx) => {
           // Check if the line has line numbering (e.g. "1 | class Spam:")
