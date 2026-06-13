@@ -170,7 +170,9 @@ def extract_all_snippets():
                 
         code_snippet = ""
         if final_c_lines:
-            valid_x0s = [line["x0"] for line in final_c_lines if line["text"].strip()]
+            valid_x0s = [line["x0"] for line in final_c_lines if line["text"].strip() and not line["text"].strip().startswith("#")]
+            if not valid_x0s:
+                valid_x0s = [line["x0"] for line in final_c_lines if line["text"].strip()]
             if valid_x0s:
                 baseline = min(valid_x0s)
                 new_c_lines = []

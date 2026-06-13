@@ -3,7 +3,7 @@
     "id": "q-1",
     "block": "Modules and Packages",
     "questionText": "What is the output of the following code if spam.py is run?",
-    "codeSnippet": "# spam.py\n  print( \"spam\" , end= ' ' )\n  import ham\n# ham.py\n  import eggs\n  print( \"ham\" , end= ' ' )\n# eggs.py\n  print( \"eggs\" , end= ' ' )",
+    "codeSnippet": "# spam.py\nprint( \"spam\" , end= ' ' )\nimport ham\n# ham.py\nimport eggs\nprint( \"ham\" , end= ' ' )\n# eggs.py\nprint( \"eggs\" , end= ' ' )",
     "options": [
       {
         "id": "A",
@@ -1255,7 +1255,7 @@
     "id": "q-38",
     "block": "Exceptions",
     "questionText": "What will happen if spam.py is run?",
-    "codeSnippet": "# spam.py\n  try :\n      print(x)\n  except :\n      print( \"An exception occurred\" )",
+    "codeSnippet": "# spam.py\ntry :\n    print(x)\nexcept :\n    print( \"An exception occurred\" )",
     "options": [
       {
         "id": "A",
