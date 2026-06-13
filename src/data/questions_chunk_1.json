@@ -3,7 +3,7 @@
     "id": "q-1",
     "block": "Modules and Packages",
     "questionText": "What is the output of the following code if spam.py is run?",
-    "codeSnippet": "# spam.py\nprint( \"spam\" , end= ' ' )\nimport ham\n# ham.py\nimport eggs\nprint( \"ham\" , end= ' ' )\n# eggs.py\nprint( \"eggs\" , end= ' ' )",
+    "codeSnippet": "# spam.py\n  print( \"spam\" , end= ' ' )\n  import ham\n# ham.py\n  import eggs\n  print( \"ham\" , end= ' ' )\n# eggs.py\n  print( \"eggs\" , end= ' ' )",
     "options": [
       {
         "id": "A",
@@ -38,7 +38,7 @@
     "id": "q-2",
     "block": "Modules and Packages",
     "questionText": "How do you call the function ham() saved as spam.py below?",
-    "codeSnippet": "def ham ():\nprint( \"Hello World\" )",
+    "codeSnippet": "def ham ():\n    print( \"Hello World\" )",
     "options": [
       {
         "id": "A",
@@ -74,7 +74,7 @@
     "id": "q-3",
     "block": "Modules and Packages",
     "questionText": "Given the following package layout",
-    "codeSnippet": "package/\nsubpackage1/\n__init__.py\nmoduleX.py\nmoduleY.py\nsubpackage2/\nmoduleZ.py\nmoduleA.py\nSelect all option(s) containing valid relative imports called from __init__.py",
+    "codeSnippet": "  package/\n      subpackage1/\n          __init__.py\n          moduleX.py\n          moduleY.py\n      subpackage2/\n          moduleZ.py\n      moduleA.py\nSelect all option(s) containing valid relative imports called from __init__.py",
     "options": [
       {
         "id": "A",
@@ -1162,7 +1162,7 @@
     "id": "q-35",
     "block": "Exceptions",
     "questionText": "What is the output of the following code?",
-    "codeSnippet": "try :\nabcd\nefgh\nexcept :\npass",
+    "codeSnippet": "try :\n    abcd\n    efgh\nexcept :\n    pass",
     "options": [
       {
         "id": "A",
@@ -1193,7 +1193,7 @@
     "id": "q-36",
     "block": "Exceptions",
     "questionText": "What is the output of the following code?",
-    "codeSnippet": ">>> try :\n... raise OSError\n... finally :\n... pass",
+    "codeSnippet": ">>> try :\n... raise OSError\n... finally :\n    ... pass",
     "options": [
       {
         "id": "A",
@@ -1224,7 +1224,7 @@
     "id": "q-37",
     "block": "Exceptions",
     "questionText": "What is the output of the following code?",
-    "codeSnippet": "try :\nraise ValueError\nexcept TypeError, ValueError:\nraise",
+    "codeSnippet": "try :\n    raise ValueError\nexcept TypeError, ValueError:\n    raise",
     "options": [
       {
         "id": "A",
@@ -1255,7 +1255,7 @@
     "id": "q-38",
     "block": "Exceptions",
     "questionText": "What will happen if spam.py is run?",
-    "codeSnippet": "# spam.py\ntry :\nprint(x)\nexcept :\nprint( \"An exception occurred\" )",
+    "codeSnippet": "# spam.py\n  try :\n      print(x)\n  except :\n      print( \"An exception occurred\" )",
     "options": [
       {
         "id": "A",
@@ -1286,7 +1286,7 @@
     "id": "q-39",
     "block": "Exceptions",
     "questionText": "What is the output of the following code?",
-    "codeSnippet": ">>> def this_fails ():\n... x = 1 / 0\n>>> try :\n... this_fails()\n... except ZeroDivisionError:\n... pass",
+    "codeSnippet": ">>> def this_fails ():\n... x = 1 / 0\n>>> try :\n... this_fails()\n... except ZeroDivisionError:\n    ... pass",
     "options": [
       {
         "id": "A",
@@ -1317,7 +1317,7 @@
     "id": "q-40",
     "block": "Exceptions",
     "questionText": "Which option(s) will print ELSE given the following code?",
-    "codeSnippet": "try :\n<<< INSERT CODE HERE >>>\nexcept ZeroDivisionError:\nprint( 'ZeroDivisionError' )\nexcept TypeError:\nprint( 'TypeError' )\nelse :\nprint( 'ELSE' )",
+    "codeSnippet": "try :\n    <<< INSERT CODE HERE >>>\nexcept ZeroDivisionError:\n    print( 'ZeroDivisionError' )\nexcept TypeError:\n    print( 'TypeError' )\nelse :\n    print( 'ELSE' )",
     "options": [
       {
         "id": "A",
@@ -1356,7 +1356,7 @@
     "id": "q-41",
     "block": "Exceptions",
     "questionText": "What is the output of the following code?",
-    "codeSnippet": "try :\nprint( \"1\" , end= '' )\nraise Exception\nprint( \"2\" , end= '' )\nexcept BaseException:\nprint( \"3\" , end= '' )\nelse :\nprint( \"4\" , end= '' )\nfinally :\nprint( \"5\" )",
+    "codeSnippet": " try :\n     print( \"1\" , end= '' )\nraise Exception\n     print( \"2\" , end= '' )\n except BaseException:\n     print( \"3\" , end= '' )\n else :\n     print( \"4\" , end= '' )\n finally :\n     print( \"5\" )",
     "options": [
       {
         "id": "A",
@@ -1391,7 +1391,7 @@
     "id": "q-42",
     "block": "Exceptions",
     "questionText": "What is the output of the following code?",
-    "codeSnippet": "class E (Exception):\ndef __init__ (self, message):\nself.message = message\ndef __str__ (self):\nreturn \"Surprise\"\ntry :\nraise Exception( \"Stop\" )\nexcept E as e:\nprint(e)\nelse :\nprint( \"Goodbye\" )",
+    "codeSnippet": "class E (Exception):\n    def __init__ (self, message):\n        self.message = message\n    def __str__ (self):\n        return \"Surprise\"\ntry :\n    raise Exception( \"Stop\" )\nexcept E as e:\n    print(e)\nelse :\n    print( \"Goodbye\" )",
     "options": [
       {
         "id": "A",
@@ -1422,7 +1422,7 @@
     "id": "q-43",
     "block": "Exceptions",
     "questionText": "What is the output of the following code?",
-    "codeSnippet": "try :\nraise Exception\nexcept :\nprint( \"Spam\" , end= '' )\nexcept BaseException:\nprint( \"Ham\" , end= '' )\nexcept Exception:\nprint( \"Eggs\" )",
+    "codeSnippet": " try :\nraise Exception\n except :\n     print( \"Spam\" , end= '' )\n except BaseException:\n     print( \"Ham\" , end= '' )\n except Exception:\n     print( \"Eggs\" )",
     "options": [
       {
         "id": "A",
@@ -1521,7 +1521,7 @@
     "id": "q-46",
     "block": "Exceptions",
     "questionText": "What is the output of the following code?",
-    "codeSnippet": "class Spam (Exception):\npass\nclass Ham (Spam):\npass\nfor cls in [Spam, Ham]:\ntry :\nraise cls()\nexcept Spam:\nprint( \"Spam\" , end= \" \" )\nexcept Ham:\nprint( \"Ham\" , end= \" \" )",
+    "codeSnippet": "class Spam (Exception):\n    pass\nclass Ham (Spam):\n    pass\nfor cls in [Spam, Ham]:\ntry :\n        raise cls()\n    except Spam:\n    print( \"Spam\" , end= \" \" )\n    except Ham:\n    print( \"Ham\" , end= \" \" )",
     "options": [
       {
         "id": "A",
@@ -1552,7 +1552,7 @@
     "id": "q-47",
     "block": "Exceptions",
     "questionText": "Which option are valid replacements for the marker in the given code?",
-    "codeSnippet": ">>> try :\n... x = 1 / 0\n... <<< INSERT CODE HERE >>>\n... pass",
+    "codeSnippet": ">>> try :\n... x = 1 / 0\n    ... <<< INSERT CODE HERE >>>\n    ... pass",
     "options": [
       {
         "id": "A",
@@ -1598,7 +1598,7 @@
     "id": "q-48",
     "block": "Exceptions",
     "questionText": "What is the output of the following code if spam.txt does not exist?",
-    "codeSnippet": "import sys\ntry :\nf = open( 'spam.txt' )\ns = f.readline()\nexcept :\nraise",
+    "codeSnippet": "import sys\ntry :\n    f = open( 'spam.txt' )\n    s = f.readline()\nexcept :\n    raise",
     "options": [
       {
         "id": "A",
@@ -1629,7 +1629,7 @@
     "id": "q-49",
     "block": "Exceptions",
     "questionText": "Select which option will call the __init__ method of Exception based on the code below.",
-    "codeSnippet": "class SpamException (Exception):\ndef __init__ (self, message):\n<<< INSERT CODE HERE >>>\nself.message = message\nraise SpamException( \"Spam\" )",
+    "codeSnippet": "class SpamException (Exception):\n    def __init__ (self, message):\n    <<< INSERT CODE HERE >>>\n        self.message = message\nraise SpamException( \"Spam\" )",
     "options": [
       {
         "id": "A",
@@ -1661,7 +1661,7 @@
     "id": "q-50",
     "block": "Exceptions",
     "questionText": "What is the output of the following code?",
-    "codeSnippet": "try :\nraise UndefinedException\nexcept :\npass",
+    "codeSnippet": "try :\n    raise UndefinedException\nexcept :\n    pass",
     "options": [
       {
         "id": "A",
@@ -1692,7 +1692,7 @@
     "id": "q-51",
     "block": "Exceptions",
     "questionText": "What is the output of the following code?",
-    "codeSnippet": "try :\nraise UndefinedException\nexcept NameError:\nprint( 'NameError' )\nexcept UndefinedException:\nprint( 'UndefinedException' )\nexcept :\npass",
+    "codeSnippet": "try :\n    raise UndefinedException\nexcept NameError:\n    print( 'NameError' )\nexcept UndefinedException:\n    print( 'UndefinedException' )\nexcept :\n    pass",
     "options": [
       {
         "id": "A",
@@ -1723,7 +1723,7 @@
     "id": "q-52",
     "block": "Exceptions",
     "questionText": "What is the output of the following code?",
-    "codeSnippet": "try :\nraise IOError\nexcept IOError:\nraise RuntimeError from None",
+    "codeSnippet": "try :\n    raise IOError\nexcept IOError:\n    raise RuntimeError from None",
     "options": [
       {
         "id": "A",
@@ -1754,7 +1754,7 @@
     "id": "q-53",
     "block": "Exceptions",
     "questionText": "What is the output of the following code?",
-    "codeSnippet": "try :\nraise IOError\nexcept IOError as e:\nraise RuntimeError from e",
+    "codeSnippet": "try :\n    raise IOError\nexcept IOError as e:\n    raise RuntimeError from e",
     "options": [
       {
         "id": "A",
@@ -1884,7 +1884,7 @@
     "id": "q-57",
     "block": "Exceptions",
     "questionText": "What is the output of the following code?",
-    "codeSnippet": "try :\na = 1 / '0'\nexcept (ZeroDivisionError, TypeError) as e:\nprint(type(e))",
+    "codeSnippet": "try :\n    a = 1 / '0'\nexcept (ZeroDivisionError, TypeError) as e:\n    print(type(e))",
     "options": [
       {
         "id": "A",
@@ -1915,7 +1915,7 @@
     "id": "q-58",
     "block": "Exceptions",
     "questionText": "Which option will print ('spam', 'eggs') based on the following code?",
-    "codeSnippet": "try :\nraise Exception( 'spam' , 'eggs' )\nexcept Exception as exception:\n<<< INSERT CODE HERE >>>",
+    "codeSnippet": "try :\n    raise Exception( 'spam' , 'eggs' )\nexcept Exception as exception:\n    <<< INSERT CODE HERE >>>",
     "options": [
       {
         "id": "A",
@@ -1978,7 +1978,7 @@
     "id": "q-60",
     "block": "Exceptions",
     "questionText": "What is the output of the following code?",
-    "codeSnippet": ">>> try :\n... raise Exception( 'spam' , 'eggs' )\n... except Exception as inst:\n... x, y = inst.args\n>>> x, y",
+    "codeSnippet": ">>> try :\n    ... raise Exception( 'spam' , 'eggs' )\n... except Exception as inst:\n... x, y = inst.args\n>>> x, y",
     "options": [
       {
         "id": "A",
@@ -2009,7 +2009,7 @@
     "id": "q-61",
     "block": "Exceptions",
     "questionText": "What is the output of the following code?",
-    "codeSnippet": "class AgeException (Exception):\ndef __init__ (self, age):\nsuper(AgeException, self).__init__( \"AgeException\" )\ntry :\nraise AgeException(16)\nexcept AgeException as e:\nprint(e)",
+    "codeSnippet": "class AgeException (Exception):\n    def __init__ (self, age):\n        super(AgeException, self).__init__( \"AgeException\" )\ntry :\n    raise AgeException(16)\nexcept AgeException as e:\n    print(e)",
     "options": [
       {
         "id": "A",
@@ -2040,7 +2040,7 @@
     "id": "q-62",
     "block": "Exceptions",
     "questionText": "What is the output of the following code?",
-    "codeSnippet": "class MyException (Exception):\npass\ntry :\nraise MyException( \"spam\" , \"ham\" , \"eggs\" )\nexcept MyException as s:\nprint(s)",
+    "codeSnippet": "class MyException (Exception):\n    pass\ntry :\n    raise MyException( \"spam\" , \"ham\" , \"eggs\" )\nexcept MyException as s:\n    print(s)",
     "options": [
       {
         "id": "A",
