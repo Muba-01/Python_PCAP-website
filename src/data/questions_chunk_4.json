@@ -323,7 +323,7 @@
     "id": "q-202",
     "block": "Bonus questions",
     "questionText": "What is the output of the following code?",
-    "codeSnippet": "x = 3\nwhile x > 0 :\nprint(x, end= '' )\nx //= 2",
+    "codeSnippet": "x = 3\nwhile x > 0 :\n    print(x, end= '' )\n    x //= 2",
     "options": [
       {
         "id": "A",
@@ -741,7 +741,7 @@
     "id": "q-214",
     "block": "Bonus questions",
     "questionText": "What is the output of the following code?",
-    "codeSnippet": ">>> for i in range( 10 ):\n... pass\n>>> i",
+    "codeSnippet": ">>> for i in range( 10 ):\n...     pass\n>>> i",
     "options": [
       {
         "id": "A",
@@ -772,7 +772,7 @@
     "id": "q-215",
     "block": "Bonus questions",
     "questionText": "What is the output of the following code?",
-    "codeSnippet": "total = 0\nfor i in range( 1 , 4 ) :\ni += 2\ntotal += i\nelse :\ntotal += 100\nprint(total)",
+    "codeSnippet": "total = 0\nfor i in range( 1 , 4 ) :\n    i += 2\n    total += i\nelse :\n    total += 100\nprint(total)",
     "options": [
       {
         "id": "A",
@@ -807,7 +807,7 @@
     "id": "q-216",
     "block": "Bonus questions",
     "questionText": "What is the output of the following code?",
-    "codeSnippet": "for i in range( 1 , 4 , 2 ):\nprint(i, end= ' ' )",
+    "codeSnippet": "for i in range( 1 , 4 , 2 ):\n    print(i, end= ' ' )",
     "options": [
       {
         "id": "A",
@@ -838,7 +838,7 @@
     "id": "q-217",
     "block": "Bonus questions",
     "questionText": "What is the output of the following code?",
-    "codeSnippet": "x = { 'x' : 1 , 'y' : 2 }\nfor e in x:\nprint(e, type(e), end= ' ' )",
+    "codeSnippet": "x = { 'x' : 1 , 'y' : 2 }\nfor e in x:\n    print(e, type(e), end= ' ' )",
     "options": [
       {
         "id": "A",
@@ -869,7 +869,7 @@
     "id": "q-218",
     "block": "Bonus questions",
     "questionText": "What is the output of the following code?",
-    "codeSnippet": "i = 0\ntotal = 0\nwhile i < 4 :\ni += 2\ntotal += i\nelse :\ntotal += 100\nprint(total)",
+    "codeSnippet": "i = 0\ntotal = 0\nwhile i < 4 :\n    i += 2\n    total += i\nelse :\n    total += 100\nprint(total)",
     "options": [
       {
         "id": "A",
@@ -904,7 +904,7 @@
     "id": "q-219",
     "block": "Bonus questions",
     "questionText": "What is the output of the following code?",
-    "codeSnippet": "spam = [ 1 , 2 ]\nfor i in range( 2 ):\nspam.insert( -1 , spam[i])\nprint(spam, end= ' ' )",
+    "codeSnippet": "spam = [ 1 , 2 ]\nfor i in range( 2 ):\n    spam.insert( -1 , spam[i])\n    print(spam, end= ' ' )",
     "options": [
       {
         "id": "A",
@@ -1305,7 +1305,7 @@
     "id": "q-231",
     "block": "Bonus questions",
     "questionText": "What is the output of the following code?",
-    "codeSnippet": "spam = { 'z' : 'x' , 'x' : 'y' , 'y' : 'z' }\nham = 'x'\nfor x in range(len(spam)):\nham = spam[ham]\nprint(ham, end= \"\" )",
+    "codeSnippet": "spam = { 'z' : 'x' , 'x' : 'y' , 'y' : 'z' }\nham = 'x'\nfor x in range(len(spam)):\n    ham = spam[ham]\n    print(ham, end= \"\" )",
     "options": [
       {
         "id": "A",
@@ -1376,7 +1376,7 @@
     "id": "q-233",
     "block": "Bonus questions",
     "questionText": "What is the output of the following code?",
-    "codeSnippet": "spam = {}\nspam[ 'f1' ] = { 'b1' : 11 , 'b2' : 12 }\nspam[ 'f2' ] = { 'b1' : 21 , 'b2' : 22 }\nfor ham in spam.keys():\nprint(ham, end= ' ' )",
+    "codeSnippet": "spam = {}\nspam[ 'f1' ] = { 'b1' : 11 , 'b2' : 12 }\nspam[ 'f2' ] = { 'b1' : 21 , 'b2' : 22 }\nfor ham in spam.keys():\n    print(ham, end= ' ' )",
     "options": [
       {
         "id": "A",
@@ -1490,7 +1490,7 @@
     "id": "q-236",
     "block": "Bonus questions",
     "questionText": "How will you call the functions spam(), ham(), and eggs() so you will output spam ham eggs ?",
-    "codeSnippet": "def spam ():\nprint( \"spam\" , end= \" \" )\ndef ham ():\nprint( \"ham\" , end= \" \" )\ndef eggs ():\nprint( \"eggs\" )\nreturn None\nreturn eggs\nreturn ham",
+    "codeSnippet": "def spam ():\n    print( \"spam\" , end= \" \" )\n    def ham ():\n        print( \"ham\" , end= \" \" )\n        def eggs ():\n            print( \"eggs\" )\n            return None\n        return eggs\n    return ham",
     "options": [
       {
         "id": "A",
@@ -1526,7 +1526,7 @@
     "id": "q-237",
     "block": "Bonus questions",
     "questionText": "How many 'b's will be printed based on the output of the following code?",
-    "codeSnippet": "def spam (n):\nresult = 'b'\nfor i in range(n):\nresult += result\nyield result\nfor s in spam( 2 ):\nprint(s, end= \"\" )",
+    "codeSnippet": "def spam (n):\n    result = 'b'\n    for i in range(n):\n        result += result\n        yield result\nfor s in spam( 2 ):\n    print(s, end= \"\" )",
     "options": [
       {
         "id": "A",
@@ -1561,7 +1561,7 @@
     "id": "q-238",
     "block": "Bonus questions",
     "questionText": "What is the output of the following code?",
-    "codeSnippet": "def foo ():\nfor x in range( 5 ):\nyield x*x\nfor x in foo():\nprint(x, end= \" \" )",
+    "codeSnippet": "def foo ():\n    for x in range( 5 ):\n        yield x*x\nfor x in foo():\n    print(x, end= \" \" )",
     "options": [
       {
         "id": "A",
@@ -1592,7 +1592,7 @@
     "id": "q-239",
     "block": "Bonus questions",
     "questionText": "What is the output of the following code?",
-    "codeSnippet": "def spam (d, k, v):\nd[k]=v\nprint(d, end= ' ' )\nprint(spam({}, '0' , 'value' ))",
+    "codeSnippet": "def spam (d, k, v):\n    d[k]=v\n    print(d, end= ' ' )\nprint(spam({}, '0' , 'value' ))",
     "options": [
       {
         "id": "A",
@@ -1627,7 +1627,7 @@
     "id": "q-240",
     "block": "Bonus questions",
     "questionText": "What is the output of the following code?",
-    "codeSnippet": "def spam (x, sum):\nreturn sum if x == 0 else sum + spam(x -1 , sum)\nprint(spam( 3 , 0 ))",
+    "codeSnippet": "def spam (x, sum):\n    return sum if x == 0 else sum + spam(x -1 , sum)\nprint(spam( 3 , 0 ))",
     "options": [
       {
         "id": "A",
@@ -1689,7 +1689,7 @@
     "id": "q-242",
     "block": "Bonus questions",
     "questionText": "How will you call the code below if you want to print 1, 2, 3?",
-    "codeSnippet": "def spam (a, b, c= 3 ):\nprint(a, b, c)",
+    "codeSnippet": "def spam (a, b, c= 3 ):\n    print(a, b, c)",
     "options": [
       {
         "id": "A",
@@ -1726,7 +1726,7 @@
     "id": "q-243",
     "block": "Bonus questions",
     "questionText": "Which of the option(s) is valid based on the following code?",
-    "codeSnippet": "1 def spam (a, b, c= 3 ):\n2 print(a, b, c)\n3 spam( 1 , 2 , c= 3 ,)",
+    "codeSnippet": "1 def spam (a, b, c= 3 ):\n2     print(a, b, c)\n3 spam( 1 , 2 , c= 3 ,)",
     "options": [
       {
         "id": "A",
@@ -1863,7 +1863,7 @@
     "id": "q-247",
     "block": "Bonus questions",
     "questionText": "What is the output of the following code?",
-    "codeSnippet": "i = 10\nwhile len(str(i)) > 5 :\ni-= 1\nprint(i, end= '' )\nelse :\ni+= 1\nprint(i, end= '' )",
+    "codeSnippet": "i = 10\nwhile len(str(i)) > 5 :\n    i-= 1\n    print(i, end= '' )\nelse :\n    i+= 1\n    print(i, end= '' )",
     "options": [
       {
         "id": "A",
@@ -1925,7 +1925,7 @@
     "id": "q-249",
     "block": "Bonus questions",
     "questionText": "What is the output of the following code?",
-    "codeSnippet": "i = 30\nwhile i > 0 :\ni -= 10\nprint( 'loop' , end= ' ' )\nif i <= 10 :\nprint( 'break' , end= ' ' )\nbreak\nelse :\nprint( \"else\" , end= ' ' )",
+    "codeSnippet": "i = 30\nwhile i > 0 :\n    i -= 10\n    print( 'loop' , end= ' ' )\n    if i <= 10 :\n        print( 'break' , end= ' ' )\n        break\nelse :\n    print( \"else\" , end= ' ' )",
     "options": [
       {
         "id": "A",
@@ -2019,7 +2019,7 @@
     "id": "q-252",
     "block": "Bonus questions",
     "questionText": "What is the output of the following code?",
-    "codeSnippet": ">>> def upcase (text): return text.upper()\n>>> x = upcase\n>>> f = [str.lower, x, str.capitalize]\n>>> def dofunc (f):\n... message = f( 'Hello' )\n... print(message)\n>>> dofunc(x)",
+    "codeSnippet": ">>> def upcase (text): return text.upper()\n>>> x = upcase\n>>> f = [str.lower, x, str.capitalize]\n>>> def dofunc (f):\n...     message = f( 'Hello' )\n...     print(message)\n>>> dofunc(x)",
     "options": [
       {
         "id": "A",
@@ -2054,7 +2054,7 @@
     "id": "q-253",
     "block": "Bonus questions",
     "questionText": "Which option prints HELLO WORLD given the following code?",
-    "codeSnippet": ">>> def dofunc (text, b):\n... def lowcase (): return text.lower()\n... def upcase (): return text.upper()\n... return upcase if b else lowcase",
+    "codeSnippet": ">>> def dofunc (text, b):\n...     def lowcase (): return text.lower()\n...     def upcase (): return text.upper()\n...     return upcase if b else lowcase",
     "options": [
       {
         "id": "A",

@@ -379,7 +379,7 @@
     "id": "q-76",
     "block": "Strings",
     "questionText": "What is the output of the following code?",
-    "codeSnippet": ">>> s = 'Hello World'\n>>> for i in len(s):\n... s[i] = s[i].upper()\n>>> s",
+    "codeSnippet": ">>> s = 'Hello World'\n>>> for i in len(s):\n...     s[i] = s[i].upper()\n>>> s",
     "options": [
       {
         "id": "A",
@@ -476,7 +476,7 @@
     "id": "q-79",
     "block": "Strings",
     "questionText": "What is the output of the following code?",
-    "codeSnippet": "foo = [\n'Spam' ,\n'Ham'\n'Eggs'\n]\nprint(foo)",
+    "codeSnippet": "foo = [\n    'Spam' ,\n    'Ham'\n    'Eggs'\n]\nprint(foo)",
     "options": [
       {
         "id": "A",
@@ -701,7 +701,7 @@
     "id": "q-86",
     "block": "Strings",
     "questionText": "What is the output of the following code? spam.txt spam ham eggs spam.py",
-    "codeSnippet": "f = open( 'spam.txt' , 'r' )\nif 'eggs' in f:\nprint( 'Eggs found' )\nelse :\nprint( 'Eggs not found' )",
+    "codeSnippet": "f = open( 'spam.txt' , 'r' )\nif 'eggs' in f:\n    print( 'Eggs found' )\nelse :\n    print( 'Eggs not found' )",
     "options": [
       {
         "id": "A",
@@ -939,7 +939,7 @@
     "id": "q-93",
     "block": "Strings",
     "questionText": "What is the output of the following code?",
-    "codeSnippet": "d = { 'zero' : 0 , 'one' : 1 , 'three' : 3 , 'two' : 2 }\nfor k in sorted(d.keys()):\nprint(d[k], end= ' ' )",
+    "codeSnippet": "d = { 'zero' : 0 , 'one' : 1 , 'three' : 3 , 'two' : 2 }\nfor k in sorted(d.keys()):\n    print(d[k], end= ' ' )",
     "options": [
       {
         "id": "A",
@@ -974,7 +974,7 @@
     "id": "q-94",
     "block": "Strings",
     "questionText": "What is the output of the following code?",
-    "codeSnippet": ">>> sorted([ 'banana' , 'pear' , 'grapes' , 'apple' ], key= lambda x: x[::",
+    "codeSnippet": ">>> sorted([ 'banana' , 'pear' , 'grapes' , 'apple' ], key= lambda x: x[::-1])",
     "options": [
       {
         "id": "A",
@@ -1005,7 +1005,7 @@
     "id": "q-95",
     "block": "Strings",
     "questionText": "What is the output of the following code?",
-    "codeSnippet": "def reverse (word):\nreturn word[:: -1 ]\nprint(sorted([ 'banana' , 'pear' , 'grapes' , 'apple' ], key=reverse))",
+    "codeSnippet": "def reverse (word):\n    return word[:: -1 ]\nprint(sorted([ 'banana' , 'pear' , 'grapes' , 'apple' ], key=reverse))",
     "options": [
       {
         "id": "A",
@@ -1036,7 +1036,7 @@
     "id": "q-96",
     "block": "Strings",
     "questionText": "What is the output of the following code?",
-    "codeSnippet": "def reverse (word):\nreturn word[:: -1 ]\nprint(sorted([ 'banana' , 'pear' , 'grapes' , 'apple' ],\nkey=reverse, reverse= True ))",
+    "codeSnippet": "def reverse (word):\n    return word[:: -1 ]\nprint(sorted([ 'banana' , 'pear' , 'grapes' , 'apple' ],\nkey=reverse, reverse= True ))",
     "options": [
       {
         "id": "A",
@@ -1164,7 +1164,7 @@
     "id": "q-100",
     "block": "Object-Oriented Programming",
     "questionText": "Which of the option(s) is valid given the code below?",
-    "codeSnippet": "class Spam :\n''' This is class Spam '''\npass",
+    "codeSnippet": "class Spam :\n    ''' This is class Spam '''\n    pass",
     "options": [
       {
         "id": "A",
@@ -1196,7 +1196,7 @@
     "id": "q-101",
     "block": "Object-Oriented Programming",
     "questionText": "What is the output of the following code?",
-    "codeSnippet": "def spam ():\nclass Ham :\ndef eggs (self):\nprint( 'Hello World' )\nreturn Ham()\nspam().eggs()",
+    "codeSnippet": "def spam ():\n    class Ham :\n        def eggs (self):\n            print( 'Hello World' )\n    return Ham()\nspam().eggs()",
     "options": [
       {
         "id": "A",
@@ -1228,7 +1228,7 @@
     "id": "q-102",
     "block": "Object-Oriented Programming",
     "questionText": "What is the output of the following code?",
-    "codeSnippet": "def spam ():\nh = Ham()\nh.eggs()\nclass Ham :\ndef eggs (self):\nprint( 'Hello World' )\nreturn\nspam()",
+    "codeSnippet": "def spam ():\n    h = Ham()\n    h.eggs()\n    class Ham :\n        def eggs (self):\n            print( 'Hello World' )\n    return\nspam()",
     "options": [
       {
         "id": "A",
@@ -1260,7 +1260,7 @@
     "id": "q-103",
     "block": "Object-Oriented Programming",
     "questionText": "What is the output of the following code?",
-    "codeSnippet": "class Foo :\nbar = 'spam'\nf1 = Foo()\nf2 = Foo()\nf2.bar = 'ham'\nFoo.bar = 'eggs'\nprint(f1.bar, f2.bar, Foo.bar)",
+    "codeSnippet": "class Foo :\n    bar = 'spam'\nf1 = Foo()\nf2 = Foo()\nf2.bar = 'ham'\nFoo.bar = 'eggs'\nprint(f1.bar, f2.bar, Foo.bar)",
     "options": [
       {
         "id": "A",
@@ -1292,7 +1292,7 @@
     "id": "q-104",
     "block": "Object-Oriented Programming",
     "questionText": "What is the output of the following code?",
-    "codeSnippet": "class Spam :\nHAM = 1\ndef __init__ (self, v= 2 ):\nself.v = v + Spam.HAM\nSpam.HAM += 1\na = Spam()\nb = Spam( 3 )\nprint(a.v, b.v)",
+    "codeSnippet": "class Spam :\n    HAM = 1\n    def __init__ (self, v= 2 ):\n        self.v = v + Spam.HAM\n        Spam.HAM += 1\na = Spam()\nb = Spam( 3 )\nprint(a.v, b.v)",
     "options": [
       {
         "id": "A",
@@ -1324,7 +1324,7 @@
     "id": "q-105",
     "block": "Object-Oriented Programming",
     "questionText": "What is the output of the following code?",
-    "codeSnippet": "class Ham :\ndef __init__ (self):\nself.v1 = 1\nclass Spam (Ham):\ndef __init__ (self):\nself.v2 = 2\ns = Spam()\nprint(s.v1,s.v2)",
+    "codeSnippet": "class Ham :\n    def __init__ (self):\n        self.v1 = 1\nclass Spam (Ham):\n    def __init__ (self):\n        self.v2 = 2\ns = Spam()\nprint(s.v1,s.v2)",
     "options": [
       {
         "id": "A",
@@ -1356,7 +1356,7 @@
     "id": "q-106",
     "block": "Object-Oriented Programming",
     "questionText": "What is the output of the following code?",
-    "codeSnippet": "class Ham :\nv = 1\ndef v0 (self):\nreturn self.v\nclass Spam (Ham):\nv = 2\ns = Spam()\nh = Ham()\nprint(s.v0(), h.v0())",
+    "codeSnippet": "class Ham :\n    v = 1\n    def v0 (self):\n        return self.v\nclass Spam (Ham):\n    v = 2\ns = Spam()\nh = Ham()\nprint(s.v0(), h.v0())",
     "options": [
       {
         "id": "A",
@@ -1388,7 +1388,7 @@
     "id": "q-107",
     "block": "Object-Oriented Programming",
     "questionText": "What is the output of the following code?",
-    "codeSnippet": ">>> def foo (self, p):\n... print( 'Hello' ,p)\n>>> class Spam :\n... bar = foo\n>>> s = Spam()\n>>> s.bar( 'World' )",
+    "codeSnippet": ">>> def foo (self, p):\n...     print( 'Hello' ,p)\n>>> class Spam :\n...     bar = foo\n>>> s = Spam()\n>>> s.bar( 'World' )",
     "options": [
       {
         "id": "A",
@@ -1420,7 +1420,7 @@
     "id": "q-108",
     "block": "Object-Oriented Programming",
     "questionText": "What is the output of the following code?",
-    "codeSnippet": "1 class Spam :\n2 def __init__ (self, v):\n3 self.ham = v\n4 self.__ ham = self. ham + 1\n5 s = Spam( 100 )\n6 print(s.ham ,s.__ham)",
+    "codeSnippet": "1 class Spam :\n2     def __init__ (self, v):\n3         self.ham = v\n4         self.__ham = self.ham + 1\n5 s = Spam( 100 )\n6 print(s.ham ,s.__ham)",
     "options": [
       {
         "id": "A",
@@ -1456,7 +1456,7 @@
     "id": "q-109",
     "block": "Object-Oriented Programming",
     "questionText": "What is the output of the following code?",
-    "codeSnippet": "class A :\ndef spam (self):\nreturn 'A.spam'\ndef ham (self):\nreturn self.spam()\nclass B :\ndef spam (self):\nreturn 'B.spam'\nclass C (B, A):\npass\nc = C()\nprint(c.spam(), c.ham())",
+    "codeSnippet": "class A :\n    def spam (self):\n        return 'A.spam'\n    def ham (self):\n        return self.spam()\nclass B :\n    def spam (self):\n        return 'B.spam'\nclass C (B, A):\n    pass\nc = C()\nprint(c.spam(), c.ham())",
     "options": [
       {
         "id": "A",
@@ -1488,7 +1488,7 @@
     "id": "q-110",
     "block": "Object-Oriented Programming",
     "questionText": "What is the output of the following code?",
-    "codeSnippet": "class Spam :\ndef foo (self):\nprint( 'Super Spam' )\nclass Ham :\ndef foo (self):\nprint( 'Super Ham' )\nclass Eggs (Spam, Ham):\ndef foo (self):\nsuper().foo()\ne = Eggs()\ne.foo()",
+    "codeSnippet": "class Spam :\n    def foo (self):\n        print( 'Super Spam' )\nclass Ham :\n    def foo (self):\n        print( 'Super Ham' )\nclass Eggs (Spam, Ham):\n    def foo (self):\n        super().foo()\ne = Eggs()\ne.foo()",
     "options": [
       {
         "id": "A",
@@ -1524,7 +1524,7 @@
     "id": "q-111",
     "block": "Object-Oriented Programming",
     "questionText": "Which option(s) are valid replacements for the marked section below.",
-    "codeSnippet": "class Bar :\ndef __init__ (self):\nself.x = 1\nclass Foo (Bar):\ndef __init__ (self):\n<<< INSERT CODE HERE >>>\nself.y = 2\nf = Foo()\nprint(f.x,f.y)",
+    "codeSnippet": "class Bar :\n    def __init__ (self):\n        self.x = 1\nclass Foo (Bar):\n    def __init__ (self):\n        <<< INSERT CODE HERE >>>\n        self.y = 2\nf = Foo()\nprint(f.x,f.y)",
     "options": [
       {
         "id": "A",
@@ -1557,7 +1557,7 @@
     "id": "q-112",
     "block": "Object-Oriented Programming",
     "questionText": "Select the choices which will return TRUE?",
-    "codeSnippet": "class X :\npass\nclass Y :\npass\nclass Z (X, Y):\npass",
+    "codeSnippet": "class X :\n    pass\nclass Y :\n    pass\nclass Z (X, Y):\n    pass",
     "options": [
       {
         "id": "A",
@@ -1622,7 +1622,7 @@
     "id": "q-114",
     "block": "Object-Oriented Programming",
     "questionText": "What is the output of the following code?",
-    "codeSnippet": "class MyClass :\nFOO = 100\ndef __init__ (self):\nself.bar = []\ndef add (self, p):\nself.bar.append(p)\nd, e = MyClass(), MyClass()\nd.add( 'spam' )\ne.add( 'ham' )\ne.FOO = 200\nMyClass.FOO = 300\nprint(d.bar, d.FOO, e.bar, e.FOO)",
+    "codeSnippet": "class MyClass :\n    FOO = 100\n    def __init__ (self):\n        self.bar = []\n    def add (self, p):\n        self.bar.append(p)\nd, e = MyClass(), MyClass()\nd.add( 'spam' )\ne.add( 'ham' )\ne.FOO = 200\nMyClass.FOO = 300\nprint(d.bar, d.FOO, e.bar, e.FOO)",
     "options": [
       {
         "id": "A",
@@ -1654,7 +1654,7 @@
     "id": "q-115",
     "block": "Object-Oriented Programming",
     "questionText": "Which of the following option(s) is valid given the code below?",
-    "codeSnippet": "1 class Spam :\n2 HAM = 100\n3 def __init__ (self):\n4 self.eggs = []\n5 def add (self, p):\n6 self.eggs.append(p)",
+    "codeSnippet": "1 class Spam :\n2     HAM = 100\n3     def __init__ (self):\n4         self.eggs = []\n5     def add (self, p):\n6         self.eggs.append(p)",
     "options": [
       {
         "id": "A",
@@ -1691,7 +1691,7 @@
     "id": "q-116",
     "block": "Object-Oriented Programming",
     "questionText": "What is the output of the following code?",
-    "codeSnippet": "1 class Spam :\n2 ham = 0\n3 def __init__ (self):\n4 ham = 100\n5\n6 s, t = Spam(), Spam()\n7 s.ham, t.ham = 200 , 300\n8 Spam.ham = 500\n9 print(s.ham, t.ham)",
+    "codeSnippet": "1 class Spam :\n2     ham = 0\n3     def __init__ (self):\n4         ham = 100\n5\n6 s, t = Spam(), Spam()\n7 s.ham, t.ham = 200 , 300\n8 Spam.ham = 500\n9 print(s.ham, t.ham)",
     "options": [
       {
         "id": "A",
@@ -1727,7 +1727,7 @@
     "id": "q-117",
     "block": "Object-Oriented Programming",
     "questionText": "Select the option(s) which will return the dictionary or other mapping object used to store an object's (writable) attributes of the following code",
-    "codeSnippet": "class Person :\nname = \"John\"\nage = 36\ncountry = \"USA\"\np = Person()",
+    "codeSnippet": "class Person :\n    name = \"John\"\n    age = 36\n    country = \"USA\"\np = Person()",
     "options": [
       {
         "id": "A",
@@ -1760,7 +1760,7 @@
     "id": "q-118",
     "block": "Object-Oriented Programming",
     "questionText": "What is the output of the following code?",
-    "codeSnippet": "class Ham :\ndef __init__ (self):\nprint(type(self).__name__ + '.__init__()' , end= ' ' )\nself.__update()\ndef update (self):\nprint(type(self).__name__ + '.update()' )\n__update = update\nHam()",
+    "codeSnippet": "class Ham :\n    def __init__ (self):\n        print(type(self).__name__ + '.__init__()' , end= ' ' )\n        self.__update()\n    def update (self):\n        print(type(self).__name__ + '.update()' )\n    __update = update\nHam()",
     "options": [
       {
         "id": "A",
@@ -1792,7 +1792,7 @@
     "id": "q-119",
     "block": "Object-Oriented Programming",
     "questionText": "Which of the option(s) below are valid calls given the code below?",
-    "codeSnippet": ">>> class Spam :\n... __ham = 0\n... def __eggs (self):\n... __ham = 100\n... return __ham\n... eggs = __eggs\n>>> s = Spam()\n<<< INSERT CODE HERE >>>",
+    "codeSnippet": ">>> class Spam :\n...     __ham = 0\n...     def __eggs (self):\n...         __ham = 100\n...         return __ham\n...     eggs = __eggs\n>>> s = Spam()\n<<< INSERT CODE HERE >>>",
     "options": [
       {
         "id": "A",
@@ -1830,7 +1830,7 @@
     "id": "q-120",
     "block": "Object-Oriented Programming",
     "questionText": "What is the output of the following code?",
-    "codeSnippet": "class Ham :\ndef __init__ (self):\nprint(type(self).__name__ + '.__init__()' , end= ' ' )\nself.update()\ndef update (self):\nprint(type(self).__name__ + '.update()' , end= ' ' )\ndef update (self, param):\nprint(type(self).__name__ + '.update(param)' , end= ' ' )\nHam()",
+    "codeSnippet": "class Ham :\n    def __init__ (self):\n        print(type(self).__name__ + '.__init__()' , end= ' ' )\n        self.update()\n    def update (self):\n        print(type(self).__name__ + '.update()' , end= ' ' )\n    def update (self, param):\n        print(type(self).__name__ + '.update(param)' , end= ' ' )\nHam()",
     "options": [
       {
         "id": "A",
@@ -1862,7 +1862,7 @@
     "id": "q-121",
     "block": "Object-Oriented Programming",
     "questionText": "What is the output of the following code?",
-    "codeSnippet": "class Ham :\ndef __init__ (self):\nprint(type(self).__name__ + '.__init__()' , end= ' ' )\nself.__update()\ndef update (self):\nprint(type(self).__name__ + '.update()' , end= ' ' )\n__update = update\nclass Spam (Ham):\ndef update (self, param):\nprint(type(self).__name__ + '.update(param)' , end= ' ' )\nHam()\nSpam()",
+    "codeSnippet": "class Ham :\n    def __init__ (self):\n        print(type(self).__name__ + '.__init__()' , end= ' ' )\n        self.__update()\n    def update (self):\n        print(type(self).__name__ + '.update()' , end= ' ' )\n    __update = update\nclass Spam (Ham):\n    def update (self, param):\n        print(type(self).__name__ + '.update(param)' , end= ' ' )\nHam()\nSpam()",
     "options": [
       {
         "id": "A",
@@ -1894,7 +1894,7 @@
     "id": "q-122",
     "block": "Object-Oriented Programming",
     "questionText": "What is the output of the following code?",
-    "codeSnippet": "class Ham :\ndef __init__ (self):\nprint(type(self).__name__ + '.__init__()' , end= ' ' )\nself.update()\ndef update (self):\nprint(type(self).__name__ + '.update()' , end= ' ' )\nclass Spam (Ham):\ndef update (self, param):\nprint(type(self).__name__ + '.update(param)' , end= ' ' )\nHam()\nSpam()",
+    "codeSnippet": "class Ham :\n    def __init__ (self):\n        print(type(self).__name__ + '.__init__()' , end= ' ' )\n        self.update()\n    def update (self):\n        print(type(self).__name__ + '.update()' , end= ' ' )\nclass Spam (Ham):\n    def update (self, param):\n        print(type(self).__name__ + '.update(param)' , end= ' ' )\nHam()\nSpam()",
     "options": [
       {
         "id": "A",
@@ -1926,7 +1926,7 @@
     "id": "q-123",
     "block": "Object-Oriented Programming",
     "questionText": "Which of the statements below is valid?",
-    "codeSnippet": "class A :\ndef __init__ (self):\npass\ndef spam (self):\npass\ndef ham (self):\nreturn <CALL spam>\na = A()\n<CALL ham>",
+    "codeSnippet": "class A :\n    def __init__ (self):\n        pass\n    def spam (self):\n        pass\n    def ham (self):\n        return <CALL spam>\na = A()\n<CALL ham>",
     "options": [
       {
         "id": "A",
@@ -1995,7 +1995,7 @@
     "id": "q-125",
     "block": "Object-Oriented Programming",
     "questionText": "Select the choices which will return TRUE?",
-    "codeSnippet": "class Spam :\nham = 36\nspam = Spam()",
+    "codeSnippet": "class Spam :\n    ham = 36\nspam = Spam()",
     "options": [
       {
         "id": "A",
@@ -2032,7 +2032,7 @@
     "id": "q-126",
     "block": "Object-Oriented Programming",
     "questionText": "Which of the option(s) below is/are valid given the following code?",
-    "codeSnippet": "class Spam :\n__ham, ham = '__ham' , 'ham'\ndef __eggs (self):\npass\neggs = __eggs\ns = Spam()\n<<< INSERT CODE HERE >>>",
+    "codeSnippet": "class Spam :\n    __ham, ham = '__ham' , 'ham'\n    def __eggs (self):\n        pass\n    eggs = __eggs\ns = Spam()\n<<< INSERT CODE HERE >>>",
     "options": [
       {
         "id": "A",
@@ -2074,7 +2074,7 @@
     "id": "q-127",
     "block": "Object-Oriented Programming",
     "questionText": "Which of the option(s) below are valid given the following code?",
-    "codeSnippet": "class Spam :\n__ham, ham = '__ham' , 'ham'\ndef __eggs (self):\npass\neggs = __eggs\ns = Spam()\n<<< INSERT CODE HERE >>>",
+    "codeSnippet": "class Spam :\n    __ham, ham = '__ham' , 'ham'\n    def __eggs (self):\n        pass\n    eggs = __eggs\ns = Spam()\n<<< INSERT CODE HERE >>>",
     "options": [
       {
         "id": "A",
@@ -2117,7 +2117,7 @@
     "id": "q-128",
     "block": "Object-Oriented Programming",
     "questionText": "Which of the option(s) below are valid given the following code?",
-    "codeSnippet": "class Spam :\n__ham, ham = '__ham' , 'ham'\ndef __eggs (self):\npass\neggs = __eggs\ns = Spam()\n<<< INSERT CODE HERE >>>",
+    "codeSnippet": "class Spam :\n    __ham, ham = '__ham' , 'ham'\n    def __eggs (self):\n        pass\n    eggs = __eggs\ns = Spam()\n<<< INSERT CODE HERE >>>",
     "options": [
       {
         "id": "A",
