@@ -1,0 +1,2158 @@
+[
+  {
+    "id": "q-65",
+    "block": "Strings",
+    "questionText": "What is the output of the following code?",
+    "codeSnippet": "print( \"\\\\\\\\\\\")",
+    "options": [
+      {
+        "id": "A",
+        "text": "Syntax Error"
+      },
+      {
+        "id": "B",
+        "text": "\\\\\\\\\\"
+      },
+      {
+        "id": "C",
+        "text": "\\\\\\\\"
+      },
+      {
+        "id": "D",
+        "text": "\\\\\\"
+      },
+      {
+        "id": "E",
+        "text": "\\\\"
+      },
+      {
+        "id": "F",
+        "text": "\\"
+      }
+    ],
+    "correctAnswerIds": [
+      "A"
+    ],
+    "explanation": "\"\\\\\" is 1 literal backslash and should come in pairs. e.g. \"\\\\\\\\\\\" have an excess backslash which do not have a matching pair",
+    "tags": [
+      "Strings"
+    ]
+  },
+  {
+    "id": "q-66",
+    "block": "Strings",
+    "questionText": "What is the output of the following code?",
+    "codeSnippet": "print( \"C:\\Program Files\\Microsoft\\Windows NT\" , end= \"\" )\nprint( \"\\\")",
+    "options": [
+      {
+        "id": "A",
+        "text": "Syntax Error"
+      },
+      {
+        "id": "B",
+        "text": "C:\\Program Files\\Microsoft\\Windows NT\\"
+      },
+      {
+        "id": "C",
+        "text": "Replace escaped characters with \"?\" e.g. C:?rogram Files?icrosoft?indows NT?"
+      },
+      {
+        "id": "D",
+        "text": "Ignore escaped characters e.g. C: rogram Filesicrosoftindows NT"
+      }
+    ],
+    "correctAnswerIds": [
+      "A"
+    ],
+    "explanation": "The character \"\\\" inside a string is used to escape special characters. The literal backslash should be represented as \"\\\\\"",
+    "tags": [
+      "Strings"
+    ]
+  },
+  {
+    "id": "q-67",
+    "block": "Strings",
+    "questionText": "What is the output of the following code?",
+    "codeSnippet": "print( \"\\\\//\\\\//\" , len( \"\\\\//\\\\//\" ))",
+    "options": [
+      {
+        "id": "A",
+        "text": "\\\\//\\\\// 8"
+      },
+      {
+        "id": "B",
+        "text": "\\//\\// 8"
+      },
+      {
+        "id": "C",
+        "text": "\\//\\// 6"
+      },
+      {
+        "id": "D",
+        "text": "//// 4"
+      },
+      {
+        "id": "E",
+        "text": "Syntax Error"
+      }
+    ],
+    "correctAnswerIds": [
+      "C"
+    ],
+    "explanation": "The literal backslash is represented as \"\\\\\" and will count as only 1 character.",
+    "tags": [
+      "Strings"
+    ]
+  },
+  {
+    "id": "q-68",
+    "block": "Strings",
+    "questionText": "What will be printed in the following code?",
+    "codeSnippet": "spam = \"\"\"\"\"\"\nham = \"\"\"\n\"\"\"\nprint(spam, ham)",
+    "options": [
+      {
+        "id": "A",
+        "text": "Syntax Error"
+      },
+      {
+        "id": "B",
+        "text": "Two empty strings"
+      },
+      {
+        "id": "C",
+        "text": "An empty string and a new line character"
+      },
+      {
+        "id": "D",
+        "text": "Two new line character"
+      }
+    ],
+    "correctAnswerIds": [
+      "C"
+    ],
+    "explanation": "String literals can span multiple lines. One way is using triple-quotes: \"\"\"...\"\"\" or '''...'''. End of lines are automatically included in the string",
+    "tags": [
+      "Strings"
+    ]
+  },
+  {
+    "id": "q-69",
+    "block": "Strings",
+    "questionText": "What is the output of the following code?",
+    "codeSnippet": "spam = chr( 'a' )\nham = ord(spam)\nprint(spam, ham)",
+    "options": [
+      {
+        "id": "A",
+        "text": "97 a"
+      },
+      {
+        "id": "B",
+        "text": "TypeError: an integer is required (got type str)"
+      },
+      {
+        "id": "C",
+        "text": "TypeError: chr() takes exactly two arguments (1 given)"
+      },
+      {
+        "id": "D",
+        "text": "TypeError: ord() takes exactly two arguments (1 given)"
+      },
+      {
+        "id": "E",
+        "text": "Syntax Error"
+      }
+    ],
+    "correctAnswerIds": [
+      "B"
+    ],
+    "explanation": "chr(i) Return the string representing a character whose Unicode code point is the integer i. e.g. chr(97) returns 'a' ; chr('a') results TypeError ord(c) Given a string representing one Unicode character, return an integer representing the Unicode code point of that character. e.g. ord('a') returns 97 ; ord(97) results TypeError",
+    "tags": [
+      "Strings"
+    ]
+  },
+  {
+    "id": "q-70",
+    "block": "Strings",
+    "questionText": "What is the output of the following code? \"spam\" \"ham\" \"eggs\"",
+    "codeSnippet": "print( \"Hello World\" )",
+    "options": [
+      {
+        "id": "A",
+        "text": "spam ham eggs Hello World"
+      },
+      {
+        "id": "B",
+        "text": "Hello World"
+      },
+      {
+        "id": "C",
+        "text": "SyntaxError: invalid syntax"
+      },
+      {
+        "id": "D",
+        "text": "NameError: name 'spam' is not defined"
+      }
+    ],
+    "correctAnswerIds": [
+      "B"
+    ],
+    "explanation": "Literals without any associated actions are ignored.",
+    "tags": [
+      "Strings"
+    ]
+  },
+  {
+    "id": "q-71",
+    "block": "Strings",
+    "questionText": "Which option will print the following output? John said: \"I'm fine!\"",
+    "codeSnippet": "",
+    "options": [
+      {
+        "id": "A",
+        "text": "print('John said: \"I\\'m fine!\"')"
+      },
+      {
+        "id": "B",
+        "text": "print(\"John said: \\\"I'm fine!\\\"\")"
+      },
+      {
+        "id": "C",
+        "text": "print(\"John said: \"\"I'm fine!\"\"\")"
+      },
+      {
+        "id": "D",
+        "text": "print('John said: \"I''m fine!\"')"
+      },
+      {
+        "id": "E",
+        "text": "print('John said: \\\"I\\'m fine!\\\"')"
+      }
+    ],
+    "correctAnswerIds": [
+      "A",
+      "B",
+      "E"
+    ],
+    "explanation": "https://docs.python.org/3/tutorial/introduction.html#strings >>> print('John said: \"I\\'m fine!\"') John said: \"I'm fine!\" >>> print(\"John said: \\\"I'm fine!\\\"\") John said: \"I'm fine!\" >>> print(\"John said: \"\"I'm fine!\"\"\") # double-quote not printed John said: I'm fine! >>> print('John said: \"I''m fine!\"') # single-quote not printed John said: \"Im fine!\" >>> print('John said: \\\"I\\'m fine!\\\"') John said: \"I'm fine!\"",
+    "tags": [
+      "Strings"
+    ]
+  },
+  {
+    "id": "q-72",
+    "block": "Strings",
+    "questionText": "Which option will return a different result given the code below?",
+    "codeSnippet": "s = 'Python'",
+    "options": [
+      {
+        "id": "A",
+        "text": "print(s[0] + s[-1])"
+      },
+      {
+        "id": "B",
+        "text": "print(s[::5])"
+      },
+      {
+        "id": "C",
+        "text": "print(s[::-5])"
+      },
+      {
+        "id": "D",
+        "text": "print(s[::-1][::-5])"
+      }
+    ],
+    "correctAnswerIds": [
+      "C"
+    ],
+    "explanation": "All options will result in Pn except for print(s[::-5]) which results in nP. TIP: Once you have a different result no need to check the remaining option(s)",
+    "tags": [
+      "Strings"
+    ]
+  },
+  {
+    "id": "q-73",
+    "block": "Strings",
+    "questionText": "Which option will return True given the following code?",
+    "codeSnippet": "spam = 'FuBar'\nham = spam[:]",
+    "options": [
+      {
+        "id": "A",
+        "text": "spam == ham"
+      },
+      {
+        "id": "B",
+        "text": "id(spam) == id(ham)"
+      },
+      {
+        "id": "C",
+        "text": "spam.startswith(ham)"
+      },
+      {
+        "id": "D",
+        "text": "spam.endswith(ham)"
+      },
+      {
+        "id": "E",
+        "text": "spam.equals(ham)"
+      }
+    ],
+    "correctAnswerIds": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "explanation": "spam == ham # True id(spam) == id(ham) # True spam.startswith(ham) # True spam.endswith(ham) # True spam.equals(ham) # AttributeError: 'str' object has no attribute 'equals'",
+    "tags": [
+      "Strings"
+    ]
+  },
+  {
+    "id": "q-74",
+    "block": "Strings",
+    "questionText": "Which option(s) will return Ham",
+    "codeSnippet": "",
+    "options": [
+      {
+        "id": "A",
+        "text": "'Spam,Ham,Eggs'[5:8]"
+      },
+      {
+        "id": "B",
+        "text": "'Spam,Ham,Eggs'[-8:-5]"
+      },
+      {
+        "id": "C",
+        "text": "'Spam,Ham,Eggs'[5:-5]"
+      },
+      {
+        "id": "D",
+        "text": "'Spam,Ham,Eggs'[-5:-8]"
+      },
+      {
+        "id": "E",
+        "text": "'Spam,Ham,Eggs'[-5:5]"
+      }
+    ],
+    "correctAnswerIds": [
+      "A",
+      "B",
+      "C"
+    ],
+    "explanation": "'Spam,Ham,Eggs'[5:8] # Ham 'Spam,Ham,Eggs'[-8:-5] # Ham 'Spam,Ham,Eggs'[5:-5] # Ham 'Spam,Ham,Eggs'[-5:-8] # Empty string 'Spam,Ham,Eggs'[-5:5] # Empty string",
+    "tags": [
+      "Strings"
+    ]
+  },
+  {
+    "id": "q-75",
+    "block": "Strings",
+    "questionText": "What is the output of the following code?",
+    "codeSnippet": "spam = 'spam'\nprint(spam[ 0 ], end= ' ' )\nspam[ 0 ]= 'x'\nprint(spam)",
+    "options": [
+      {
+        "id": "A",
+        "text": "No output"
+      },
+      {
+        "id": "B",
+        "text": "s xpam"
+      },
+      {
+        "id": "C",
+        "text": "s spam"
+      },
+      {
+        "id": "D",
+        "text": "s followed by TypeError: 'str' object does not support item assignment"
+      }
+    ],
+    "correctAnswerIds": [
+      "D"
+    ],
+    "explanation": "Python strings cannot be changed — they are immutable. Therefore, assigning to an indexed position in the string results in an error.",
+    "tags": [
+      "Strings"
+    ]
+  },
+  {
+    "id": "q-76",
+    "block": "Strings",
+    "questionText": "What is the output of the following code?",
+    "codeSnippet": ">>> s = 'Hello World'\n>>> for i in len(s):\n... s[i] = s[i].upper()\n>>> s",
+    "options": [
+      {
+        "id": "A",
+        "text": "Hello World"
+      },
+      {
+        "id": "B",
+        "text": "HELLO WORLD"
+      },
+      {
+        "id": "C",
+        "text": "TypeError: 'str' object does not support item assignment"
+      },
+      {
+        "id": "D",
+        "text": "TypeError: 'int' object is not iterable"
+      }
+    ],
+    "correctAnswerIds": [
+      "D"
+    ],
+    "explanation": "https://docs.python.org/3/tutorial/controlflow.html?#for-statements",
+    "tags": [
+      "Strings"
+    ]
+  },
+  {
+    "id": "q-77",
+    "block": "Strings",
+    "questionText": "What is the output of the following code?",
+    "codeSnippet": "s = '0123456789'\nprint(s[:: 2 ], s[: -2 : 2 ], s[ 2 :: 2 ])",
+    "options": [
+      {
+        "id": "A",
+        "text": "01 89 23"
+      },
+      {
+        "id": "B",
+        "text": "01 01 23"
+      },
+      {
+        "id": "C",
+        "text": "02468 0246 2468"
+      },
+      {
+        "id": "D",
+        "text": "02468 8 0"
+      },
+      {
+        "id": "E",
+        "text": "SyntaxError: invalid syntax"
+      }
+    ],
+    "correctAnswerIds": [
+      "C"
+    ],
+    "explanation": "default start= 0 ; default end= 10 (length of the string); default step= 1 s[::2] # start= 0 , end= 10 , step= 2 results 02468 s[:-2:2] # start= 0 , end= 10-2 = 8 , step= 2 results 0246 s[2::2] # start= 2 , end= 10 , step= 2 results 2468",
+    "tags": [
+      "Strings"
+    ]
+  },
+  {
+    "id": "q-78",
+    "block": "Strings",
+    "questionText": "What is the output of the following code if the user enters 1 on the first prompt and 2 on the second prompt?",
+    "codeSnippet": "a = input( \"Enter first number:\" )\nb = input( \"Enter second number:\" )\nprint(a + b)",
+    "options": [
+      {
+        "id": "A",
+        "text": "TypeError: input() takes 0 positional arguments but 1 was given"
+      },
+      {
+        "id": "B",
+        "text": "3"
+      },
+      {
+        "id": "C",
+        "text": "12"
+      },
+      {
+        "id": "D",
+        "text": "TypeError: unsupported operand type(s) for +: 'str' and 'str'"
+      }
+    ],
+    "correctAnswerIds": [
+      "C"
+    ],
+    "explanation": "'1' + '2' == '12' or the concatenation of the strings '1' and '2'",
+    "tags": [
+      "Strings"
+    ]
+  },
+  {
+    "id": "q-79",
+    "block": "Strings",
+    "questionText": "What is the output of the following code?",
+    "codeSnippet": "foo = [\n'Spam' ,\n'Ham'\n'Eggs'\n]\nprint(foo)",
+    "options": [
+      {
+        "id": "A",
+        "text": "['Spam', 'Ham', 'Eggs']"
+      },
+      {
+        "id": "B",
+        "text": "['Spam', 'HamEggs']"
+      },
+      {
+        "id": "C",
+        "text": "['Spam']"
+      },
+      {
+        "id": "D",
+        "text": "SyntaxError: invalid syntax"
+      }
+    ],
+    "correctAnswerIds": [
+      "B"
+    ],
+    "explanation": "https://docs.python.org/3/reference/lexical_analysis.html#string-literal- concatenation",
+    "tags": [
+      "Strings"
+    ]
+  },
+  {
+    "id": "q-80",
+    "block": "Strings",
+    "questionText": "What is the output of the following code?",
+    "codeSnippet": ">>> None * 2",
+    "options": [
+      {
+        "id": "A",
+        "text": "0"
+      },
+      {
+        "id": "B",
+        "text": "None"
+      },
+      {
+        "id": "C",
+        "text": "NoneNone"
+      },
+      {
+        "id": "D",
+        "text": "TypeError: unsupported operand type(s) for *"
+      }
+    ],
+    "correctAnswerIds": [
+      "D"
+    ],
+    "explanation": "The None object has no arithmetic operators defined.",
+    "tags": [
+      "Strings"
+    ]
+  },
+  {
+    "id": "q-81",
+    "block": "Strings",
+    "questionText": "What is the output of the following code?",
+    "codeSnippet": ">>> spam, ham = 1 , \"ham\"\n>>> spam *= 3\n>>> ham *= 3\n>>> spam, ham",
+    "options": [
+      {
+        "id": "A",
+        "text": "SyntaxError: invalid syntax"
+      },
+      {
+        "id": "B",
+        "text": "( 3, hamhamham)"
+      },
+      {
+        "id": "C",
+        "text": "( 3, 0)"
+      },
+      {
+        "id": "D",
+        "text": "TypeError: unsupported operand type(s) for *=: 'str' and 'int'"
+      }
+    ],
+    "correctAnswerIds": [
+      "B"
+    ],
+    "explanation": "s * n or n * s is equivalent to adding s to itself n times >>> \"ham\" * 3 'hamhamham'",
+    "tags": [
+      "Strings"
+    ]
+  },
+  {
+    "id": "q-82",
+    "block": "Strings",
+    "questionText": "What is the output of the following code?",
+    "codeSnippet": ">>> 2 * 'DUN-' + 'DUUUUN!!!'",
+    "options": [
+      {
+        "id": "A",
+        "text": "SyntaxError: invalid syntax"
+      },
+      {
+        "id": "B",
+        "text": "DUN-DUN-DUUUUN!!!"
+      },
+      {
+        "id": "C",
+        "text": "2"
+      },
+      {
+        "id": "D",
+        "text": "TypeError: unsupported operand type(s) for * 'int' and 'str'"
+      }
+    ],
+    "correctAnswerIds": [
+      "B"
+    ],
+    "explanation": "s * n or n * s is equivalent to adding s to itself n times. >>> 2 * 'DUN-' 'DUN-DUN-' >>> 'DUN-DUN-' + 'DUUUUN!!!' 'DUN-DUN-DUUUUN!!!'",
+    "tags": [
+      "Strings"
+    ]
+  },
+  {
+    "id": "q-83",
+    "block": "Strings",
+    "questionText": "What is the output of the following code?",
+    "codeSnippet": ">>> 2 * ( 'Yes' + 3 * '!' )",
+    "options": [
+      {
+        "id": "A",
+        "text": "0"
+      },
+      {
+        "id": "B",
+        "text": "8"
+      },
+      {
+        "id": "C",
+        "text": "SyntaxError: invalid syntax"
+      },
+      {
+        "id": "D",
+        "text": "TypeError: unsupported operand type(s) for *: 'int' and 'str'"
+      },
+      {
+        "id": "E",
+        "text": "'Yes!!!Yes!!!'"
+      }
+    ],
+    "correctAnswerIds": [
+      "E"
+    ],
+    "explanation": ">>> 3*'!' '!!!' >>> 'Yes' + '!!!' 'Yes!!!' >>> 2 * 'Yes!!!' 'Yes!!!Yes!!!'",
+    "tags": [
+      "Strings"
+    ]
+  },
+  {
+    "id": "q-84",
+    "block": "Strings",
+    "questionText": "What is the output of the following code?",
+    "codeSnippet": ">>> sorted([ 5 , \"1\" , 100 , \"34\" ])",
+    "options": [
+      {
+        "id": "A",
+        "text": "[\"1\", 5, \"34\", 100]"
+      },
+      {
+        "id": "B",
+        "text": "[5, \"1\", \"34\", 100]"
+      },
+      {
+        "id": "C",
+        "text": "[\"1\", \"100\", \"34\", \"5\"]"
+      },
+      {
+        "id": "D",
+        "text": "[1, 5, 34, 100]"
+      },
+      {
+        "id": "E",
+        "text": "TypeError: '<' not supported between instances of 'str' and 'int'"
+      }
+    ],
+    "correctAnswerIds": [
+      "E"
+    ],
+    "explanation": "There are data types that can’t be compared to each other using just sorted() because they are too different. Python will return TypeError if you attempt to use sorted() on a list containing non-comparable data.",
+    "tags": [
+      "Strings"
+    ]
+  },
+  {
+    "id": "q-85",
+    "block": "Strings",
+    "questionText": "What is the output of the following code?",
+    "codeSnippet": "x = \"0\"\ny = \"1\"\nz = \"2\"\nx = y < z\nprint(x == 1 , type(x))",
+    "options": [
+      {
+        "id": "A",
+        "text": "False <class 'bool'>"
+      },
+      {
+        "id": "B",
+        "text": "True <class 'bool'>"
+      },
+      {
+        "id": "C",
+        "text": "False <class 'str'>"
+      },
+      {
+        "id": "D",
+        "text": "True <class 'str'>"
+      }
+    ],
+    "correctAnswerIds": [
+      "B"
+    ],
+    "explanation": "y < z results in <class 'bool'> overrides content of the variable x",
+    "tags": [
+      "Strings"
+    ]
+  },
+  {
+    "id": "q-86",
+    "block": "Strings",
+    "questionText": "What is the output of the following code? spam.txt spam ham eggs spam.py",
+    "codeSnippet": "f = open( 'spam.txt' , 'r' )\nif 'eggs' in f:\nprint( 'Eggs found' )\nelse :\nprint( 'Eggs not found' )",
+    "options": [
+      {
+        "id": "A",
+        "text": "Eggs found"
+      },
+      {
+        "id": "B",
+        "text": "Eggs not found"
+      },
+      {
+        "id": "C",
+        "text": "TypeError: argument type TextIOWrapper not iterable"
+      },
+      {
+        "id": "D",
+        "text": "SyntaxError: invalid syntax"
+      }
+    ],
+    "correctAnswerIds": [
+      "B"
+    ],
+    "explanation": "open('spam.txt', 'r') opens the file and returns the file object, not the file content .",
+    "tags": [
+      "Strings"
+    ]
+  },
+  {
+    "id": "q-87",
+    "block": "Strings",
+    "questionText": "Which of the option(s) below are valid given the following code?",
+    "codeSnippet": ">>> '' not in 'spam'",
+    "options": [
+      {
+        "id": "A",
+        "text": "Prints True"
+      },
+      {
+        "id": "B",
+        "text": "Empty string is not in the string 'spam'"
+      },
+      {
+        "id": "C",
+        "text": "Prints False"
+      },
+      {
+        "id": "D",
+        "text": "Empty string is always part of any string no exception"
+      }
+    ],
+    "correctAnswerIds": [
+      "C",
+      "D"
+    ],
+    "explanation": "'' in s is true for every string s: n is zero, so we are checking s[i:i]; and that is the empty string itself for every valid index i: >>> s = 'spam' >>> s[0:0] '' >>> s[1:1] '' >>> s[2:2] '' >>> s[3:3] ''",
+    "tags": [
+      "Strings"
+    ]
+  },
+  {
+    "id": "q-88",
+    "block": "Strings",
+    "questionText": "Which of the calls below are valid String function calls and will return True?",
+    "codeSnippet": "",
+    "options": [
+      {
+        "id": "A",
+        "text": "'abc123'.isalnum()"
+      },
+      {
+        "id": "B",
+        "text": "'abc'.isalpha()"
+      },
+      {
+        "id": "C",
+        "text": "'123abc'.isidentifier()"
+      },
+      {
+        "id": "D",
+        "text": "'123abc'.islower()"
+      },
+      {
+        "id": "E",
+        "text": "'123'.isdigit()"
+      },
+      {
+        "id": "F",
+        "text": "'Abc'.istitle()"
+      }
+    ],
+    "correctAnswerIds": [
+      "A",
+      "B",
+      "D",
+      "E",
+      "F"
+    ],
+    "explanation": "https://docs.python.org/3/library/stdtypes.html?#string-methods >>> 'abc123'.isalnum() True >>> 'abc'.isalpha() True >>> '123abc'.isidentifier() False >>> '123abc'.islower() True >>> '123'.isdigit() True >>> 'Abc'.istitle() True",
+    "tags": [
+      "Strings"
+    ]
+  },
+  {
+    "id": "q-89",
+    "block": "Strings",
+    "questionText": "What is the output of the following code?",
+    "codeSnippet": ">>> \"/\" .join({ \"Month\" : \"12\" , \"Day\" : \"25\" , \"Year\" : \"2021\" })",
+    "options": [
+      {
+        "id": "A",
+        "text": "12/25/2021"
+      },
+      {
+        "id": "B",
+        "text": "Month/Day/Year"
+      },
+      {
+        "id": "C",
+        "text": "Month/12/Day/25/Year/2021"
+      },
+      {
+        "id": "D",
+        "text": "TypeError: can only join an iterable"
+      }
+    ],
+    "correctAnswerIds": [
+      "B"
+    ],
+    "explanation": "https://docs.python.org/3/library/stdtypes.html#str.join Iterating a dictionary calls __iter__() which iterates over the keys of a dictionary.",
+    "tags": [
+      "Strings"
+    ]
+  },
+  {
+    "id": "q-90",
+    "block": "Strings",
+    "questionText": "What is the output of the following code?",
+    "codeSnippet": ">>> \"XYZ\" .join( \"123\" )",
+    "options": [
+      {
+        "id": "A",
+        "text": "XYZ123"
+      },
+      {
+        "id": "B",
+        "text": "123XYZ"
+      },
+      {
+        "id": "C",
+        "text": "1XYZ2XYZ3"
+      },
+      {
+        "id": "D",
+        "text": "X123Y123Z"
+      },
+      {
+        "id": "E",
+        "text": "TypeError: can only join an iterable"
+      }
+    ],
+    "correctAnswerIds": [
+      "C"
+    ],
+    "explanation": "https://docs.python.org/3/library/stdtypes.html#str.join Iterating a string calls __iter__() which iterates over each character of the string.",
+    "tags": [
+      "Strings"
+    ]
+  },
+  {
+    "id": "q-91",
+    "block": "Strings",
+    "questionText": "What is the output of the following code?",
+    "codeSnippet": ">>> \"/spam/ham/eggs/\" .split( \"/\" )",
+    "options": [
+      {
+        "id": "A",
+        "text": "['spam', 'ham', 'eggs']"
+      },
+      {
+        "id": "B",
+        "text": "['', 'spam', 'ham', 'eggs', '']"
+      },
+      {
+        "id": "C",
+        "text": "( 'spam', 'ham', 'eggs')"
+      },
+      {
+        "id": "D",
+        "text": "('', 'spam', 'ham', 'eggs', '')"
+      }
+    ],
+    "correctAnswerIds": [
+      "B"
+    ],
+    "explanation": "https://docs.python.org/3/library/stdtypes.html#str.split >>> \"spam/ham/eggs\".split(\"/\") ['spam', 'ham', 'eggs'] >>> \"/spam\".split(\"/\") ['', 'spam'] >>> \"eggs/\".split(\"/\") ['eggs', '']",
+    "tags": [
+      "Strings"
+    ]
+  },
+  {
+    "id": "q-92",
+    "block": "Strings",
+    "questionText": "What is the output of the following code?",
+    "codeSnippet": ">>> spam = [ 4 *( 3 + 5 ), 4 * 3 + 5 , 4 + 3 * 5 , ( 4 + 3 )* 5 ]\n>>> spam.sort(reverse= True )\n>>> spam",
+    "options": [
+      {
+        "id": "A",
+        "text": "TypeError: 'reverse' is an invalid keyword argument for sort()"
+      },
+      {
+        "id": "B",
+        "text": "[32, 17, 19, 35]"
+      },
+      {
+        "id": "C",
+        "text": "[17, 19, 32, 35]"
+      },
+      {
+        "id": "D",
+        "text": "[35, 32, 19, 17]"
+      },
+      {
+        "id": "E",
+        "text": "[35, 19, 17, 32]"
+      }
+    ],
+    "correctAnswerIds": [
+      "D"
+    ],
+    "explanation": ">>> [4*(3+5), 4*3+5, 4+3*5, (4+3)*5] [32, 17, 19, 35] >>> _.sort(reverse=True) >>> _ [35, 32, 19, 17]",
+    "tags": [
+      "Strings"
+    ]
+  },
+  {
+    "id": "q-93",
+    "block": "Strings",
+    "questionText": "What is the output of the following code?",
+    "codeSnippet": "d = { 'zero' : 0 , 'one' : 1 , 'three' : 3 , 'two' : 2 }\nfor k in sorted(d.keys()):\nprint(d[k], end= ' ' )",
+    "options": [
+      {
+        "id": "A",
+        "text": "TypeError: sorted expected 2 arguments, got 1"
+      },
+      {
+        "id": "B",
+        "text": "0 1 2 3"
+      },
+      {
+        "id": "C",
+        "text": "1 3 2 0"
+      },
+      {
+        "id": "D",
+        "text": "zero one two three"
+      },
+      {
+        "id": "E",
+        "text": "one three two zero"
+      }
+    ],
+    "correctAnswerIds": [
+      "C"
+    ],
+    "explanation": "sorted(d.keys()) will sort the keys alphabetically or \"one\" , \"three\" , \"two\" , \"zero\"",
+    "tags": [
+      "Strings"
+    ]
+  },
+  {
+    "id": "q-94",
+    "block": "Strings",
+    "questionText": "What is the output of the following code?",
+    "codeSnippet": ">>> sorted([ 'banana' , 'pear' , 'grapes' , 'apple' ], key= lambda x: x[::",
+    "options": [
+      {
+        "id": "A",
+        "text": "['apple', 'banana', 'grapes', 'pear']"
+      },
+      {
+        "id": "B",
+        "text": "['banana', 'apple', 'pear', 'grapes']"
+      },
+      {
+        "id": "C",
+        "text": "SyntaxError: invalid syntax"
+      },
+      {
+        "id": "D",
+        "text": "TypeError: 'key' is an invalid keyword argument for sorted()"
+      }
+    ],
+    "correctAnswerIds": [
+      "B"
+    ],
+    "explanation": "key=lambda x: x[::-1] reverses of the text or 'ananab', 'elppa', 'raep', 'separg' to be used as keys for sorting",
+    "tags": [
+      "Strings"
+    ]
+  },
+  {
+    "id": "q-95",
+    "block": "Strings",
+    "questionText": "What is the output of the following code?",
+    "codeSnippet": "def reverse (word):\nreturn word[:: -1 ]\nprint(sorted([ 'banana' , 'pear' , 'grapes' , 'apple' ], key=reverse))",
+    "options": [
+      {
+        "id": "A",
+        "text": "['pear', 'grapes', 'banana', 'apple']"
+      },
+      {
+        "id": "B",
+        "text": "['banana', 'apple', 'pear', 'grapes']"
+      },
+      {
+        "id": "C",
+        "text": "['grapes', 'pear', 'apple', 'banana']"
+      },
+      {
+        "id": "D",
+        "text": "TypeError: 'key' is an invalid keyword argument for sorted()"
+      }
+    ],
+    "correctAnswerIds": [
+      "B"
+    ],
+    "explanation": "word[::-1] reverses the text or 'ananab', 'elppa', 'raep', 'separg' to be used as keys for sorting",
+    "tags": [
+      "Strings"
+    ]
+  },
+  {
+    "id": "q-96",
+    "block": "Strings",
+    "questionText": "What is the output of the following code?",
+    "codeSnippet": "def reverse (word):\nreturn word[:: -1 ]\nprint(sorted([ 'banana' , 'pear' , 'grapes' , 'apple' ],\nkey=reverse, reverse= True ))",
+    "options": [
+      {
+        "id": "A",
+        "text": "['apple', 'banana', 'grapes', 'pear']"
+      },
+      {
+        "id": "B",
+        "text": "['grapes', 'pear', 'apple', 'banana']"
+      },
+      {
+        "id": "C",
+        "text": "['banana', 'apple', 'pear', 'grapes']"
+      },
+      {
+        "id": "D",
+        "text": "TypeError: 'key' is an invalid keyword argument for sorted()"
+      }
+    ],
+    "correctAnswerIds": [
+      "B"
+    ],
+    "explanation": "word[::-1] reverses the text or 'ananab', 'elppa', 'raep', 'separg' to be used as keys for sorting reverse=True reverses the order to descending or 'separg', 'raep', 'elppa', 'ananab'",
+    "tags": [
+      "Strings"
+    ]
+  },
+  {
+    "id": "q-97",
+    "block": "Strings",
+    "questionText": "What is the output of the following code?",
+    "codeSnippet": ">>> \"Spam Ham Eggs\" .index( 'Spam' , 1 )",
+    "options": [
+      {
+        "id": "A",
+        "text": "Spam"
+      },
+      {
+        "id": "B",
+        "text": "0"
+      },
+      {
+        "id": "C",
+        "text": "1"
+      },
+      {
+        "id": "D",
+        "text": "ValueError: substring not found"
+      },
+      {
+        "id": "E",
+        "text": "TypeError: index() takes 1 argument (2 given)"
+      }
+    ],
+    "correctAnswerIds": [
+      "D"
+    ],
+    "explanation": "index('Spam', 1) searches for 'Spam' beginning at 2nd character or index 1 (1st character is index 0). Substring not found and throws ValueError",
+    "tags": [
+      "Strings"
+    ]
+  },
+  {
+    "id": "q-98",
+    "block": "Strings",
+    "questionText": "What is the output of the following code?",
+    "codeSnippet": "t = \"Spam Ham\"\nprint(t.find( \"Ham\" , 0 ) == t.index( \"Ham\" , 0 ))\nprint(t.find( \"Eggs\" , 0 ) == t.index( \"Eggs\" , 0 ))",
+    "options": [
+      {
+        "id": "A",
+        "text": "True True"
+      },
+      {
+        "id": "B",
+        "text": "True False"
+      },
+      {
+        "id": "C",
+        "text": "True will be printed followed by ValueError: substring not found"
+      },
+      {
+        "id": "D",
+        "text": "True will be printed followed by TypeError: find() takes 1 argument (2 given)"
+      }
+    ],
+    "correctAnswerIds": [
+      "C"
+    ],
+    "explanation": "https://docs.python.org/3/library/stdtypes.html#str.find https://docs.python.org/3/library/stdtypes.html#str.index >>> t = \"Spam Ham\" >>> t.find(\"Ham\", 0) 5 >>> t.index(\"Ham\", 0) 5 >>> t.find(\"Eggs\", 0) -1 >>> t.index(\"Eggs\", 0) ValueError: substring not found",
+    "tags": [
+      "Strings"
+    ]
+  },
+  {
+    "id": "q-99",
+    "block": "Strings",
+    "questionText": "What is the output of the following code?",
+    "codeSnippet": "t = \"Spam Ham\"\nprint(t.rfind( \"am\" ) == t.find( \"am\" ))\nprint(t.rfind( \"am\" , 3 ) == t.find( \"am\" , 3 ))\nprint(t.rfind( \"am\" , -3 ) == t.find( \"am\" , -3 ))",
+    "options": [
+      {
+        "id": "A",
+        "text": "False False False"
+      },
+      {
+        "id": "B",
+        "text": "False True True"
+      },
+      {
+        "id": "C",
+        "text": "True True True"
+      },
+      {
+        "id": "D",
+        "text": "True will be printed followed by TypeError: rfind takes 1 argument (2 given)"
+      }
+    ],
+    "correctAnswerIds": [
+      "B"
+    ],
+    "explanation": "https://docs.python.org/3/library/stdtypes.html#str.rfind https://docs.python.org/3/library/stdtypes.html#str.find >>> t = \"Spam Ham\" >>> t.rfind(\"am\"), t.find(\"am\") # Spam H am , Sp am Ham (6, 2) >>> t.rfind(\"am\", 3), t.find(\"am\", 3) # Spam H am , Spam H am (6, 6) >>> t.rfind(\"am\", -3), t.find(\"am\", -3) # Spam H am , Spam H am (6, 6)",
+    "tags": [
+      "Strings"
+    ]
+  },
+  {
+    "id": "q-100",
+    "block": "Object-Oriented Programming",
+    "questionText": "Which of the option(s) is valid given the code below?",
+    "codeSnippet": "class Spam :\n''' This is class Spam '''\npass",
+    "options": [
+      {
+        "id": "A",
+        "text": "The code compiles but will not output anything"
+      },
+      {
+        "id": "B",
+        "text": "This is class Spam will be printed"
+      },
+      {
+        "id": "C",
+        "text": "SyntaxError: invalid syntax"
+      },
+      {
+        "id": "D",
+        "text": "The file should be saved as Spam.py"
+      }
+    ],
+    "correctAnswerIds": [
+      "A"
+    ],
+    "explanation": "This is a minimal class declaration. The triple-quoted string functions as a comment.",
+    "tags": [
+      "Object-Oriented Programming",
+      "OOP"
+    ]
+  },
+  {
+    "id": "q-101",
+    "block": "Object-Oriented Programming",
+    "questionText": "What is the output of the following code?",
+    "codeSnippet": "def spam ():\nclass Ham :\ndef eggs (self):\nprint( 'Hello World' )\nreturn Ham()\nspam().eggs()",
+    "options": [
+      {
+        "id": "A",
+        "text": "No output"
+      },
+      {
+        "id": "B",
+        "text": "Hello World"
+      },
+      {
+        "id": "C",
+        "text": "SyntaxError: invalid syntax"
+      },
+      {
+        "id": "D",
+        "text": "AttributeError: spam() has no attribute 'eggs'"
+      }
+    ],
+    "correctAnswerIds": [
+      "B"
+    ],
+    "explanation": "class can be declared inside function definitions (def statements)",
+    "tags": [
+      "Object-Oriented Programming",
+      "OOP"
+    ]
+  },
+  {
+    "id": "q-102",
+    "block": "Object-Oriented Programming",
+    "questionText": "What is the output of the following code?",
+    "codeSnippet": "def spam ():\nh = Ham()\nh.eggs()\nclass Ham :\ndef eggs (self):\nprint( 'Hello World' )\nreturn\nspam()",
+    "options": [
+      {
+        "id": "A",
+        "text": "No output"
+      },
+      {
+        "id": "B",
+        "text": "Hello World"
+      },
+      {
+        "id": "C",
+        "text": "SyntaxError: invalid syntax"
+      },
+      {
+        "id": "D",
+        "text": "UnboundLocalError: local variable 'Ham' referenced before assignment"
+      }
+    ],
+    "correctAnswerIds": [
+      "D"
+    ],
+    "explanation": "Class definitions, like function definitions (def statements) must be executed before they have any effect.",
+    "tags": [
+      "Object-Oriented Programming",
+      "OOP"
+    ]
+  },
+  {
+    "id": "q-103",
+    "block": "Object-Oriented Programming",
+    "questionText": "What is the output of the following code?",
+    "codeSnippet": "class Foo :\nbar = 'spam'\nf1 = Foo()\nf2 = Foo()\nf2.bar = 'ham'\nFoo.bar = 'eggs'\nprint(f1.bar, f2.bar, Foo.bar)",
+    "options": [
+      {
+        "id": "A",
+        "text": "spam ham eggs"
+      },
+      {
+        "id": "B",
+        "text": "eggs ham eggs"
+      },
+      {
+        "id": "C",
+        "text": "eggs eggs eggs"
+      },
+      {
+        "id": "D",
+        "text": "AttributeError: type object 'Foo' has no attribute 'bar'"
+      }
+    ],
+    "correctAnswerIds": [
+      "B"
+    ],
+    "explanation": "class Foo: bar = 'spam' f1 = Foo() f2 = Foo() >>> id(f1.bar),id(f2.bar),id(Foo.bar) # initial references are the same (58327552, 58327552, 58327552) f2.bar = 'ham' # updating the instance variable updates the instance variable reference >>> id(f1.bar),id(f2.bar),id(Foo.bar) (58327552, 58329472, 58327552) Foo.bar = 'eggs' # updating the class variable updates all variable references not updated >>> id(f1.bar),id(f2.bar),id(Foo.bar) (52210080, 58329472, 52210080) >>> f1.bar, f2.bar, Foo.bar ('eggs', 'ham', 'eggs')",
+    "tags": [
+      "Object-Oriented Programming",
+      "OOP"
+    ]
+  },
+  {
+    "id": "q-104",
+    "block": "Object-Oriented Programming",
+    "questionText": "What is the output of the following code?",
+    "codeSnippet": "class Spam :\nHAM = 1\ndef __init__ (self, v= 2 ):\nself.v = v + Spam.HAM\nSpam.HAM += 1\na = Spam()\nb = Spam( 3 )\nprint(a.v, b.v)",
+    "options": [
+      {
+        "id": "A",
+        "text": "TypeError: __init__() missing 1 required positional argument: 'v'"
+      },
+      {
+        "id": "B",
+        "text": "3 3"
+      },
+      {
+        "id": "C",
+        "text": "3 4"
+      },
+      {
+        "id": "D",
+        "text": "3 5"
+      }
+    ],
+    "correctAnswerIds": [
+      "D"
+    ],
+    "explanation": ">>> Spam() self.v=3 v=2 Spam.HAM=1 >>> # Spam.HAM += 1 accessed as class var and carried over next >>> Spam(3) self.v=5 v=3 Spam.HAM=2",
+    "tags": [
+      "Object-Oriented Programming",
+      "OOP"
+    ]
+  },
+  {
+    "id": "q-105",
+    "block": "Object-Oriented Programming",
+    "questionText": "What is the output of the following code?",
+    "codeSnippet": "class Ham :\ndef __init__ (self):\nself.v1 = 1\nclass Spam (Ham):\ndef __init__ (self):\nself.v2 = 2\ns = Spam()\nprint(s.v1,s.v2)",
+    "options": [
+      {
+        "id": "A",
+        "text": "0 2"
+      },
+      {
+        "id": "B",
+        "text": "1 2"
+      },
+      {
+        "id": "C",
+        "text": "Invalid Syntax"
+      },
+      {
+        "id": "D",
+        "text": "AttributeError: 'Spam' object has no attribute 'v1'"
+      }
+    ],
+    "correctAnswerIds": [
+      "D"
+    ],
+    "explanation": "The parent's __init__ was never called hence v1 was never initialized and will not be visible.",
+    "tags": [
+      "Object-Oriented Programming",
+      "OOP"
+    ]
+  },
+  {
+    "id": "q-106",
+    "block": "Object-Oriented Programming",
+    "questionText": "What is the output of the following code?",
+    "codeSnippet": "class Ham :\nv = 1\ndef v0 (self):\nreturn self.v\nclass Spam (Ham):\nv = 2\ns = Spam()\nh = Ham()\nprint(s.v0(), h.v0())",
+    "options": [
+      {
+        "id": "A",
+        "text": "1 1"
+      },
+      {
+        "id": "B",
+        "text": "2 1"
+      },
+      {
+        "id": "C",
+        "text": "2 2"
+      },
+      {
+        "id": "D",
+        "text": "AttributeError: 'Spam' object has no attribute 'v0'"
+      }
+    ],
+    "correctAnswerIds": [
+      "B"
+    ],
+    "explanation": ">>> class Ham: ... v = 1 ... def v0(self): ... return self.v >>> class Spam(Ham): ... v = 2 >>> s = Spam() >>> h = Ham() >>> Spam.__mro__ # method resolution order (<class '__main__.Spam'>, <class '__main__.Ham'>, <class 'object'>) >>> Ham.__mro__ # method resolution order (<class '__main__.Ham'>, <class 'object'>) >>> s.v0() # returns 2 based on Spam.__mro__ 2 >>> h.v0() # returns 1 based on Ham.__mro__ 1",
+    "tags": [
+      "Object-Oriented Programming",
+      "OOP"
+    ]
+  },
+  {
+    "id": "q-107",
+    "block": "Object-Oriented Programming",
+    "questionText": "What is the output of the following code?",
+    "codeSnippet": ">>> def foo (self, p):\n... print( 'Hello' ,p)\n>>> class Spam :\n... bar = foo\n>>> s = Spam()\n>>> s.bar( 'World' )",
+    "options": [
+      {
+        "id": "A",
+        "text": "No output"
+      },
+      {
+        "id": "B",
+        "text": "Hello World"
+      },
+      {
+        "id": "C",
+        "text": "SyntaxError: invalid syntax"
+      },
+      {
+        "id": "D",
+        "text": "NameError: name 'foo' is not defined"
+      }
+    ],
+    "correctAnswerIds": [
+      "B"
+    ],
+    "explanation": "Any function object that is a class attribute defines a method for instances of that class. It is not necessary that the function definition is textually enclosed in the class definition: assigning a function object to a local variable in the class is also ok.",
+    "tags": [
+      "Object-Oriented Programming",
+      "OOP"
+    ]
+  },
+  {
+    "id": "q-108",
+    "block": "Object-Oriented Programming",
+    "questionText": "What is the output of the following code?",
+    "codeSnippet": "1 class Spam :\n2 def __init__ (self, v):\n3 self.ham = v\n4 self.__ ham = self. ham + 1\n5 s = Spam( 100 )\n6 print(s.ham ,s.__ham)",
+    "options": [
+      {
+        "id": "A",
+        "text": "100 101"
+      },
+      {
+        "id": "B",
+        "text": "Error in Line 3"
+      },
+      {
+        "id": "C",
+        "text": "Error in Line 4"
+      },
+      {
+        "id": "D",
+        "text": "Error in Line 5"
+      },
+      {
+        "id": "E",
+        "text": "Error in Line 6"
+      }
+    ],
+    "correctAnswerIds": [
+      "E"
+    ],
+    "explanation": "Variables prefixed with __ are private and not accessible outside the class.",
+    "tags": [
+      "Object-Oriented Programming",
+      "OOP"
+    ]
+  },
+  {
+    "id": "q-109",
+    "block": "Object-Oriented Programming",
+    "questionText": "What is the output of the following code?",
+    "codeSnippet": "class A :\ndef spam (self):\nreturn 'A.spam'\ndef ham (self):\nreturn self.spam()\nclass B :\ndef spam (self):\nreturn 'B.spam'\nclass C (B, A):\npass\nc = C()\nprint(c.spam(), c.ham())",
+    "options": [
+      {
+        "id": "A",
+        "text": "TypeError: Cannot create a consistent method resolution"
+      },
+      {
+        "id": "B",
+        "text": "B.spam B.spam"
+      },
+      {
+        "id": "C",
+        "text": "B.spam A.spam"
+      },
+      {
+        "id": "D",
+        "text": "A.spam A.spam"
+      }
+    ],
+    "correctAnswerIds": [
+      "B"
+    ],
+    "explanation": "https://docs.python.org/3/library/stdtypes.html#class.__mro__ >>> class A: ... def spam(self): ... return 'A.spam' ... def ham(self): ... return self.spam() >>> class B: ... def spam(self): ... return 'B.spam' >>> class C(B, A): ... pass >>> c = C() >>> C.__mro__ # method resolution order for function execution (<class '__main__.C'>, <class '__main__.B'>, <class '__main__.A'>, <class 'object'>) >>> c.spam.__qualname__ # prints B.spam 'B.spam' >>> c.ham.__qualname__ # calls spam of B based on __mro__ prints B.spam 'A.ham'",
+    "tags": [
+      "Object-Oriented Programming",
+      "OOP"
+    ]
+  },
+  {
+    "id": "q-110",
+    "block": "Object-Oriented Programming",
+    "questionText": "What is the output of the following code?",
+    "codeSnippet": "class Spam :\ndef foo (self):\nprint( 'Super Spam' )\nclass Ham :\ndef foo (self):\nprint( 'Super Ham' )\nclass Eggs (Spam, Ham):\ndef foo (self):\nsuper().foo()\ne = Eggs()\ne.foo()",
+    "options": [
+      {
+        "id": "A",
+        "text": "No output"
+      },
+      {
+        "id": "B",
+        "text": "Super Spam"
+      },
+      {
+        "id": "C",
+        "text": "Super Ham"
+      },
+      {
+        "id": "D",
+        "text": "Super Spam Super Ham"
+      },
+      {
+        "id": "E",
+        "text": "Super Ham Super Spam"
+      }
+    ],
+    "correctAnswerIds": [
+      "B"
+    ],
+    "explanation": "Search for attributes inherited from a parent class are depth-first, left-to-right. Attribute is searched in Eggs, if not found, it is searched in Spam, then (recursively) in the base classes of Spam, if not found, it is searched in Ham, and so on.",
+    "tags": [
+      "Object-Oriented Programming",
+      "OOP"
+    ]
+  },
+  {
+    "id": "q-111",
+    "block": "Object-Oriented Programming",
+    "questionText": "Which option(s) are valid replacements for the marked section below.",
+    "codeSnippet": "class Bar :\ndef __init__ (self):\nself.x = 1\nclass Foo (Bar):\ndef __init__ (self):\n<<< INSERT CODE HERE >>>\nself.y = 2\nf = Foo()\nprint(f.x,f.y)",
+    "options": [
+      {
+        "id": "A",
+        "text": "Blank. Code will work without replacement"
+      },
+      {
+        "id": "B",
+        "text": "super(Spam, self).__init__ ()"
+      },
+      {
+        "id": "C",
+        "text": "Bar.__init__ (self)"
+      },
+      {
+        "id": "D",
+        "text": "None. All results in AttributeError: 'Foo' object has no attribute 'x'"
+      }
+    ],
+    "correctAnswerIds": [
+      "B",
+      "C"
+    ],
+    "explanation": "The Bar's __init__ was never called hence x was never initialized and will not be visible. print(f.x, f.y) results in AttributeError: 'Foo' object has no attribute 'x'",
+    "tags": [
+      "Object-Oriented Programming",
+      "OOP"
+    ]
+  },
+  {
+    "id": "q-112",
+    "block": "Object-Oriented Programming",
+    "questionText": "Select the choices which will return TRUE?",
+    "codeSnippet": "class X :\npass\nclass Y :\npass\nclass Z (X, Y):\npass",
+    "options": [
+      {
+        "id": "A",
+        "text": "issubclass(X, Z) and issubclass(Y, Z)"
+      },
+      {
+        "id": "B",
+        "text": "issubclass(Z, X) and issubclass(Z, Y)"
+      },
+      {
+        "id": "C",
+        "text": "issubclass(Z, (list, X, Y))"
+      },
+      {
+        "id": "D",
+        "text": "issubclass(Z, X, Y))"
+      }
+    ],
+    "correctAnswerIds": [
+      "B",
+      "C"
+    ],
+    "explanation": "https://docs.python.org/3/library/functions.html#issubclass",
+    "tags": [
+      "Object-Oriented Programming",
+      "OOP"
+    ]
+  },
+  {
+    "id": "q-113",
+    "block": "Object-Oriented Programming",
+    "questionText": "What is the output of the following code?",
+    "codeSnippet": "class A (object): pass\nclass C (A,A): pass",
+    "options": [
+      {
+        "id": "A",
+        "text": "No output"
+      },
+      {
+        "id": "B",
+        "text": "SyntaxError: invalid syntax"
+      },
+      {
+        "id": "C",
+        "text": "TypeError: duplicate base class A"
+      },
+      {
+        "id": "D",
+        "text": "NameError: name 'object' is not defined"
+      }
+    ],
+    "correctAnswerIds": [
+      "C"
+    ],
+    "explanation": "Duplicate base class not allowed.",
+    "tags": [
+      "Object-Oriented Programming",
+      "OOP"
+    ]
+  },
+  {
+    "id": "q-114",
+    "block": "Object-Oriented Programming",
+    "questionText": "What is the output of the following code?",
+    "codeSnippet": "class MyClass :\nFOO = 100\ndef __init__ (self):\nself.bar = []\ndef add (self, p):\nself.bar.append(p)\nd, e = MyClass(), MyClass()\nd.add( 'spam' )\ne.add( 'ham' )\ne.FOO = 200\nMyClass.FOO = 300\nprint(d.bar, d.FOO, e.bar, e.FOO)",
+    "options": [
+      {
+        "id": "A",
+        "text": "['spam'] 300 ['ham'] 300"
+      },
+      {
+        "id": "B",
+        "text": "['spam'] 300 ['ham'] 200"
+      },
+      {
+        "id": "C",
+        "text": "['spam'] 100 ['ham'] 200"
+      },
+      {
+        "id": "D",
+        "text": "['spam'] 100 ['ham'] 300"
+      }
+    ],
+    "correctAnswerIds": [
+      "B"
+    ],
+    "explanation": ">>> class MyClass: ... FOO = 100 ... def __init__(self): ... self.bar = [] ... def add(self, p): ... self.bar.append(p) >>> d, e = MyClass(), MyClass() >>> id(d.bar), id(e.bar) (49644232, 6296232) >>> d.add('spam') >>> e.add('ham') >>> e.FOO = 200 >>> id(d.FOO), id(e.FOO), id(MyClass.FOO) (1736748512, 1736750112, 1736748512) >>> MyClass.FOO = 300 >>> d.bar, d.FOO, e.bar, e.FOO (['spam'], 300, ['ham'], 200)",
+    "tags": [
+      "Object-Oriented Programming",
+      "OOP"
+    ]
+  },
+  {
+    "id": "q-115",
+    "block": "Object-Oriented Programming",
+    "questionText": "Which of the following option(s) is valid given the code below?",
+    "codeSnippet": "1 class Spam :\n2 HAM = 100\n3 def __init__ (self):\n4 self.eggs = []\n5 def add (self, p):\n6 self.eggs.append(p)",
+    "options": [
+      {
+        "id": "A",
+        "text": "HAM is an instance variable"
+      },
+      {
+        "id": "B",
+        "text": "eggs is an instance variable"
+      },
+      {
+        "id": "C",
+        "text": "HAM is a class variable"
+      },
+      {
+        "id": "D",
+        "text": "eggs is a class variable"
+      },
+      {
+        "id": "E",
+        "text": "Error in LINE 4"
+      }
+    ],
+    "correctAnswerIds": [
+      "B",
+      "C"
+    ],
+    "explanation": "https://docs.python.org/3/tutorial/classes.html#class-and-instance-variables",
+    "tags": [
+      "Object-Oriented Programming",
+      "OOP"
+    ]
+  },
+  {
+    "id": "q-116",
+    "block": "Object-Oriented Programming",
+    "questionText": "What is the output of the following code?",
+    "codeSnippet": "1 class Spam :\n2 ham = 0\n3 def __init__ (self):\n4 ham = 100\n5\n6 s, t = Spam(), Spam()\n7 s.ham, t.ham = 200 , 300\n8 Spam.ham = 500\n9 print(s.ham, t.ham)",
+    "options": [
+      {
+        "id": "A",
+        "text": "500 500"
+      },
+      {
+        "id": "B",
+        "text": "200 300"
+      },
+      {
+        "id": "C",
+        "text": "Error in Line 2"
+      },
+      {
+        "id": "D",
+        "text": "Error in Line 4"
+      },
+      {
+        "id": "E",
+        "text": "Error in Line 8"
+      }
+    ],
+    "correctAnswerIds": [
+      "B"
+    ],
+    "explanation": ">>> class Spam: ... ham = 0 ... def __init__(self): ... ham = 100 >>> s, t = Spam(), Spam() >>> s.ham, t.ham = 200, 300 >>> id(s.ham), id(t.ham), id(Spam.ham) (1642116128, 52376480, 1642112928) >>> Spam.ham = 500 >>> id(s.ham), id(t.ham), id(Spam.ham) (1642116128, 52376480, 52379568) >>> s.ham, t.ham (200, 300)",
+    "tags": [
+      "Object-Oriented Programming",
+      "OOP"
+    ]
+  },
+  {
+    "id": "q-117",
+    "block": "Object-Oriented Programming",
+    "questionText": "Select the option(s) which will return the dictionary or other mapping object used to store an object's (writable) attributes of the following code",
+    "codeSnippet": "class Person :\nname = \"John\"\nage = 36\ncountry = \"USA\"\np = Person()",
+    "options": [
+      {
+        "id": "A",
+        "text": "vars(Person)"
+      },
+      {
+        "id": "B",
+        "text": "vars(p)"
+      },
+      {
+        "id": "C",
+        "text": "Person.__dict__"
+      },
+      {
+        "id": "D",
+        "text": "p.__dict__"
+      }
+    ],
+    "correctAnswerIds": [
+      "A",
+      "C"
+    ],
+    "explanation": "https://docs.python.org/3/library/functions.html?#vars",
+    "tags": [
+      "Object-Oriented Programming",
+      "OOP"
+    ]
+  },
+  {
+    "id": "q-118",
+    "block": "Object-Oriented Programming",
+    "questionText": "What is the output of the following code?",
+    "codeSnippet": "class Ham :\ndef __init__ (self):\nprint(type(self).__name__ + '.__init__()' , end= ' ' )\nself.__update()\ndef update (self):\nprint(type(self).__name__ + '.update()' )\n__update = update\nHam()",
+    "options": [
+      {
+        "id": "A",
+        "text": "The script will run but will not output anything"
+      },
+      {
+        "id": "B",
+        "text": "Ham.__init__()"
+      },
+      {
+        "id": "C",
+        "text": "Ham.__init__() Ham.update()"
+      },
+      {
+        "id": "D",
+        "text": "AttributeError: 'Ham' object has no attribute '_Ham__update'"
+      }
+    ],
+    "correctAnswerIds": [
+      "C"
+    ],
+    "explanation": ">>> class Ham: ... def __init__(self): #2 initialize Ham ... print(type(self).__name__ + '.__init__()', end=' ') #3 print Ham.__init() ... self.__update() #4 call __update ... def update(self): #6 execute update via reference __update ... print(type(self).__name__ + '.update()') #7 print Ham.update() ... __update = update #5 save reference to __update >>> Ham() #1 call initialize Ham",
+    "tags": [
+      "Object-Oriented Programming",
+      "OOP"
+    ]
+  },
+  {
+    "id": "q-119",
+    "block": "Object-Oriented Programming",
+    "questionText": "Which of the option(s) below are valid calls given the code below?",
+    "codeSnippet": ">>> class Spam :\n... __ham = 0\n... def __eggs (self):\n... __ham = 100\n... return __ham\n... eggs = __eggs\n>>> s = Spam()\n<<< INSERT CODE HERE >>>",
+    "options": [
+      {
+        "id": "A",
+        "text": ">>> s.eggs()"
+      },
+      {
+        "id": "B",
+        "text": ">>> s.__eggs()"
+      },
+      {
+        "id": "C",
+        "text": ">>> s._Spam__eggs()"
+      },
+      {
+        "id": "D",
+        "text": ">>> s.__ham"
+      },
+      {
+        "id": "E",
+        "text": ">>> s._Spam__ham"
+      }
+    ],
+    "correctAnswerIds": [
+      "A",
+      "C",
+      "E"
+    ],
+    "explanation": ">>> class Spam: ... __ham = 0 ... def __eggs(self): ... __ham = 100 ... return __ham ... eggs = __eggs >>> s = Spam() >>> s.eggs() 100 >>> s.__eggs() AttributeError: 'Spam' object has no attribute '__eggs' >>> s._Spam__eggs() 100 >>> s.__ham AttributeError: 'Spam' object has no attribute '__ham' >>> s._Spam__ham 0",
+    "tags": [
+      "Object-Oriented Programming",
+      "OOP"
+    ]
+  },
+  {
+    "id": "q-120",
+    "block": "Object-Oriented Programming",
+    "questionText": "What is the output of the following code?",
+    "codeSnippet": "class Ham :\ndef __init__ (self):\nprint(type(self).__name__ + '.__init__()' , end= ' ' )\nself.update()\ndef update (self):\nprint(type(self).__name__ + '.update()' , end= ' ' )\ndef update (self, param):\nprint(type(self).__name__ + '.update(param)' , end= ' ' )\nHam()",
+    "options": [
+      {
+        "id": "A",
+        "text": "Ham.__init__() Ham.update()"
+      },
+      {
+        "id": "B",
+        "text": "Ham.__init__() Ham.update(param)"
+      },
+      {
+        "id": "C",
+        "text": "SyntaxError: invalid syntax"
+      },
+      {
+        "id": "D",
+        "text": "TypeError: update() missing 1 required positional argument: 'param'"
+      }
+    ],
+    "correctAnswerIds": [
+      "D"
+    ],
+    "explanation": "Python will disregard all except the last defined function with the same name within the same class. >>> help(Ham.update) Help on function update in module __main__: update(self, param)",
+    "tags": [
+      "Object-Oriented Programming",
+      "OOP"
+    ]
+  },
+  {
+    "id": "q-121",
+    "block": "Object-Oriented Programming",
+    "questionText": "What is the output of the following code?",
+    "codeSnippet": "class Ham :\ndef __init__ (self):\nprint(type(self).__name__ + '.__init__()' , end= ' ' )\nself.__update()\ndef update (self):\nprint(type(self).__name__ + '.update()' , end= ' ' )\n__update = update\nclass Spam (Ham):\ndef update (self, param):\nprint(type(self).__name__ + '.update(param)' , end= ' ' )\nHam()\nSpam()",
+    "options": [
+      {
+        "id": "A",
+        "text": "Ham.__init__() Ham.update() Ham.__init__() Ham.update()"
+      },
+      {
+        "id": "B",
+        "text": "Ham.__init__() Ham.update() Spam.__init__() Spam.update()"
+      },
+      {
+        "id": "C",
+        "text": "Ham.__init__() Ham.update() Spam.__init__() Spam.update(param)"
+      },
+      {
+        "id": "D",
+        "text": "TypeError: update() missing 1 required positional argument: 'param'"
+      }
+    ],
+    "correctAnswerIds": [
+      "B"
+    ],
+    "explanation": "Ham will save the reference of the function update to __update. __update() will reference the update defined in Ham for both Ham and Spam.",
+    "tags": [
+      "Object-Oriented Programming",
+      "OOP"
+    ]
+  },
+  {
+    "id": "q-122",
+    "block": "Object-Oriented Programming",
+    "questionText": "What is the output of the following code?",
+    "codeSnippet": "class Ham :\ndef __init__ (self):\nprint(type(self).__name__ + '.__init__()' , end= ' ' )\nself.update()\ndef update (self):\nprint(type(self).__name__ + '.update()' , end= ' ' )\nclass Spam (Ham):\ndef update (self, param):\nprint(type(self).__name__ + '.update(param)' , end= ' ' )\nHam()\nSpam()",
+    "options": [
+      {
+        "id": "A",
+        "text": "Ham.__init__() Ham.update() Ham.__init__() Ham.update()"
+      },
+      {
+        "id": "B",
+        "text": "Ham.__init__() Ham.update() Spam.__init__() Spam.update()"
+      },
+      {
+        "id": "C",
+        "text": "Ham.__init__() Ham.update() Spam.__init__() Spam.update(param)"
+      },
+      {
+        "id": "D",
+        "text": "TypeError: update() missing 1 required positional argument: 'param'"
+      }
+    ],
+    "correctAnswerIds": [
+      "D"
+    ],
+    "explanation": ">>> Ham.__mro__ (<class '__main__.Ham'>, <class 'object'>) >>> Spam.__mro__ (<class '__main__.Spam'>, <class '__main__.Ham'>, <class 'object'>) __init__ for both Ham and Spam will call the update without the parameter. Using __mro__, it will fail on Spam because the update defined in Spam has 1 required positional argument param.",
+    "tags": [
+      "Object-Oriented Programming",
+      "OOP"
+    ]
+  },
+  {
+    "id": "q-123",
+    "block": "Object-Oriented Programming",
+    "questionText": "Which of the statements below is valid?",
+    "codeSnippet": "class A :\ndef __init__ (self):\npass\ndef spam (self):\npass\ndef ham (self):\nreturn <CALL spam>\na = A()\n<CALL ham>",
+    "options": [
+      {
+        "id": "A",
+        "text": "Replace <CALL spam> with self.spam()"
+      },
+      {
+        "id": "B",
+        "text": "Replace <CALL spam> with self.spam(self)"
+      },
+      {
+        "id": "C",
+        "text": "Replace <CALL ham> with a.ham()"
+      },
+      {
+        "id": "D",
+        "text": "Replace <CALL ham> with a.ham(a)"
+      }
+    ],
+    "correctAnswerIds": [
+      "A",
+      "C"
+    ],
+    "explanation": "Often, the first argument of a method is called self. This is nothing more than a convention: the name self has absolutely no special meaning to Python. Note, also, there is no need to supply the self argument with a parameter.",
+    "tags": [
+      "Object-Oriented Programming",
+      "OOP"
+    ]
+  },
+  {
+    "id": "q-124",
+    "block": "Object-Oriented Programming",
+    "questionText": "What is the output of the following code?",
+    "codeSnippet": ">>> class Spam : pass\n>>> hasattr(Spam(), 'ham' )",
+    "options": [
+      {
+        "id": "A",
+        "text": "False"
+      },
+      {
+        "id": "B",
+        "text": "AttributeError: 'Spam' object has no attribute 'ham'"
+      },
+      {
+        "id": "C",
+        "text": "TypeError: hasattr(): attribute must be type"
+      },
+      {
+        "id": "D",
+        "text": "NameError: name 'hasattr' is not defined"
+      },
+      {
+        "id": "E",
+        "text": "SyntaxError: invalid syntax"
+      }
+    ],
+    "correctAnswerIds": [
+      "A"
+    ],
+    "explanation": "https://docs.python.org/3/library/functions.html#hasattr",
+    "tags": [
+      "Object-Oriented Programming",
+      "OOP"
+    ]
+  },
+  {
+    "id": "q-125",
+    "block": "Object-Oriented Programming",
+    "questionText": "Select the choices which will return TRUE?",
+    "codeSnippet": "class Spam :\nham = 36\nspam = Spam()",
+    "options": [
+      {
+        "id": "A",
+        "text": "hasattr(spam, 'ham')"
+      },
+      {
+        "id": "B",
+        "text": "hasattr(Spam, 'ham')"
+      },
+      {
+        "id": "C",
+        "text": "hasattr('Spam', 'ham')"
+      },
+      {
+        "id": "D",
+        "text": "hasattr('spam', 'ham')"
+      },
+      {
+        "id": "E",
+        "text": "spam.hasattr('ham')"
+      }
+    ],
+    "correctAnswerIds": [
+      "A",
+      "B"
+    ],
+    "explanation": ">>> class Spam: ... ham = 36 >>> spam = Spam() >>> hasattr(spam, 'ham') True >>> hasattr(Spam, 'ham') True >>> hasattr('Spam', 'ham') False >>> hasattr('spam', 'ham') False >>> spam.hasattr('ham') AttributeError: 'Spam' object has no attribute 'hasattr'",
+    "tags": [
+      "Object-Oriented Programming",
+      "OOP"
+    ]
+  },
+  {
+    "id": "q-126",
+    "block": "Object-Oriented Programming",
+    "questionText": "Which of the option(s) below is/are valid given the following code?",
+    "codeSnippet": "class Spam :\n__ham, ham = '__ham' , 'ham'\ndef __eggs (self):\npass\neggs = __eggs\ns = Spam()\n<<< INSERT CODE HERE >>>",
+    "options": [
+      {
+        "id": "A",
+        "text": "print(Spam.__name__)"
+      },
+      {
+        "id": "B",
+        "text": "print(s.__name__)"
+      },
+      {
+        "id": "C",
+        "text": "print(s._Spam__eggs.__name__)"
+      },
+      {
+        "id": "D",
+        "text": "print(s._Spam__ham.__name__)"
+      },
+      {
+        "id": "E",
+        "text": "print(s.eggs.__name__)"
+      },
+      {
+        "id": "F",
+        "text": "print(s.ham.__name__)"
+      }
+    ],
+    "correctAnswerIds": [
+      "A",
+      "C",
+      "E"
+    ],
+    "explanation": ">>> class Spam: ... __ham, ham = '__ham', 'ham' ... def __eggs(self): ... pass ... eggs = __eggs >>> s = Spam() >>> print(Spam.__name__) Spam >>> print(s.__name__) AttributeError: 'Spam' object has no attribute '__name__' >>> print(s._Spam__eggs.__name__) __eggs >>> print(s._Spam__ham.__name__) AttributeError: 'str' object has no attribute '__name__' >>> print(s.eggs.__name__) __eggs >>> print(s.ham.__name__) AttributeError: 'str' object has no attribute '__name__'",
+    "tags": [
+      "Object-Oriented Programming",
+      "OOP"
+    ]
+  },
+  {
+    "id": "q-127",
+    "block": "Object-Oriented Programming",
+    "questionText": "Which of the option(s) below are valid given the following code?",
+    "codeSnippet": "class Spam :\n__ham, ham = '__ham' , 'ham'\ndef __eggs (self):\npass\neggs = __eggs\ns = Spam()\n<<< INSERT CODE HERE >>>",
+    "options": [
+      {
+        "id": "A",
+        "text": "print(__module__)"
+      },
+      {
+        "id": "B",
+        "text": "print(Spam.__module__)"
+      },
+      {
+        "id": "C",
+        "text": "print(s._Spam__eggs.__module__)"
+      },
+      {
+        "id": "D",
+        "text": "print(s.eggs.__module__)"
+      },
+      {
+        "id": "E",
+        "text": "print(s.__module__)"
+      },
+      {
+        "id": "F",
+        "text": "print(s.ham.__module__)"
+      }
+    ],
+    "correctAnswerIds": [
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "explanation": ">>> class Spam: ... __ham, ham = '__ham', 'ham' ... def __eggs(self): ... pass ... eggs = __eggs >>> s = Spam() >>> __module__ NameError: name '__module__' is not defined >>> Spam.__module__ '__main__' >>> s._Spam__eggs.__module__ '__main__' >>> s.eggs.__module__ '__main__' >>> s.__module__ '__main__' >>> s.ham.__module__ AttributeError: 'str' object has no attribute '__module__'",
+    "tags": [
+      "Object-Oriented Programming",
+      "OOP"
+    ]
+  },
+  {
+    "id": "q-128",
+    "block": "Object-Oriented Programming",
+    "questionText": "Which of the option(s) below are valid given the following code?",
+    "codeSnippet": "class Spam :\n__ham, ham = '__ham' , 'ham'\ndef __eggs (self):\npass\neggs = __eggs\ns = Spam()\n<<< INSERT CODE HERE >>>",
+    "options": [
+      {
+        "id": "A",
+        "text": "print(__bases__)"
+      },
+      {
+        "id": "B",
+        "text": "print(Spam.__bases__)"
+      },
+      {
+        "id": "C",
+        "text": "print(s._Spam__eggs.__bases__)"
+      },
+      {
+        "id": "D",
+        "text": "print(type(s.eggs).__bases__)"
+      },
+      {
+        "id": "E",
+        "text": "print(type(s).__bases__)"
+      },
+      {
+        "id": "F",
+        "text": "print(s.ham.__bases__)"
+      }
+    ],
+    "correctAnswerIds": [
+      "B",
+      "D",
+      "E"
+    ],
+    "explanation": ">>> class Spam: ... __ham, ham = '__ham', 'ham' ... def __eggs(self): ... pass ... eggs = __eggs >>> s = Spam() >>> __bases__ NameError: name '__bases__' is not defined >>> Spam.__bases__ (<class 'object'>,) >>> s._Spam__eggs.__bases__ AttributeError: 'function' object has no attribute '__bases__' >>> type(s.eggs).__bases__ (<class 'object'>,) >>> type(s).__bases__ (<class 'object'>,) >>> s.ham.__bases__ AttributeError: 'str' object has no attribute '__bases__'",
+    "tags": [
+      "Object-Oriented Programming",
+      "OOP"
+    ]
+  }
+]

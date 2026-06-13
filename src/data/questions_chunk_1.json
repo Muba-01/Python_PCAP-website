@@ -1,0 +1,2142 @@
+[
+  {
+    "id": "q-1",
+    "block": "Modules and Packages",
+    "questionText": "What is the output of the following code if spam.py is run?",
+    "codeSnippet": "# spam.py\nprint( \"spam\" , end= ' ' )\nimport ham\n# ham.py\nimport eggs\nprint( \"ham\" , end= ' ' )\n# eggs.py\nprint( \"eggs\" , end= ' ' )",
+    "options": [
+      {
+        "id": "A",
+        "text": "Syntax Error"
+      },
+      {
+        "id": "B",
+        "text": "spam eggs ham"
+      },
+      {
+        "id": "C",
+        "text": "spam ham"
+      },
+      {
+        "id": "D",
+        "text": "eggs ham spam"
+      },
+      {
+        "id": "E",
+        "text": "spam ham eggs"
+      }
+    ],
+    "correctAnswerIds": [
+      "B"
+    ],
+    "explanation": "# spam.py print(\"spam\", end=' ') #1 print spam import ham #2 go to ham.py # ham.py import eggs #3 go to eggs.py print(\"ham\", end=' ') #5 print ham # eggs.py print(\"eggs\", end=' ') #4 print eggs",
+    "tags": [
+      "Modules and Packages"
+    ]
+  },
+  {
+    "id": "q-2",
+    "block": "Modules and Packages",
+    "questionText": "How do you call the function ham() saved as spam.py below?",
+    "codeSnippet": "def ham ():\nprint( \"Hello World\" )",
+    "options": [
+      {
+        "id": "A",
+        "text": "import spam; ham()"
+      },
+      {
+        "id": "B",
+        "text": "import spam.ham; ham()"
+      },
+      {
+        "id": "C",
+        "text": "import spam; spam.ham()"
+      },
+      {
+        "id": "D",
+        "text": "from spam import ham; ham()"
+      },
+      {
+        "id": "E",
+        "text": "import ham from spam; ham()"
+      }
+    ],
+    "correctAnswerIds": [
+      "C",
+      "D"
+    ],
+    "explanation": "https://docs.python.org/3/tutorial/modules.html",
+    "tags": [
+      "Modules and Packages"
+    ]
+  },
+  {
+    "id": "q-3",
+    "block": "Modules and Packages",
+    "questionText": "Given the following package layout",
+    "codeSnippet": "package/\nsubpackage1/\n__init__.py\nmoduleX.py\nmoduleY.py\nsubpackage2/\nmoduleZ.py\nmoduleA.py\nSelect all option(s) containing valid relative imports called from __init__.py",
+    "options": [
+      {
+        "id": "A",
+        "text": "from .moduleY import spam"
+      },
+      {
+        "id": "B",
+        "text": "from .moduleY import spam as ham"
+      },
+      {
+        "id": "C",
+        "text": "from ..subpackage1 import moduleY"
+      },
+      {
+        "id": "D",
+        "text": "from ..subpackage2.moduleZ import eggs"
+      },
+      {
+        "id": "E",
+        "text": "from ..moduleA import foo"
+      }
+    ],
+    "correctAnswerIds": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "explanation": "https://docs.python.org/3/reference/import.html#package-relative-imports",
+    "tags": [
+      "Modules and Packages"
+    ]
+  },
+  {
+    "id": "q-4",
+    "block": "Modules and Packages",
+    "questionText": "How will you shorten the function call to spam() defined inside packageA.subpackageB.subpackageC.moduleD?",
+    "codeSnippet": "",
+    "options": [
+      {
+        "id": "A",
+        "text": "import packageA.subpackageB.subpackageC.moduleD"
+      },
+      {
+        "id": "B",
+        "text": "import packageA.subpackageB.subpackageC.moduleD as p"
+      },
+      {
+        "id": "C",
+        "text": "import packageA.subpackageB.subpackageC.moduleD alias p"
+      },
+      {
+        "id": "D",
+        "text": "from packageA.subpackageB.subpackageC.moduleD import *"
+      },
+      {
+        "id": "E",
+        "text": "from packageA.subpackageB.subpackageC.moduleD import spam"
+      },
+      {
+        "id": "F",
+        "text": "from packageA.subpackageB.subpackageC.moduleD import spam as s"
+      },
+      {
+        "id": "G",
+        "text": "from packageA.subpackageB.subpackageC.moduleD import spam alias s"
+      }
+    ],
+    "correctAnswerIds": [
+      "B",
+      "D",
+      "E",
+      "F"
+    ],
+    "explanation": "https://docs.python.org/3/tutorial/modules.html#more-on-modules import packageA.subpackageB.subpackageC.moduleD is valid but it will not shorten the function call. alias is not part of the syntax for import.",
+    "tags": [
+      "Modules and Packages"
+    ]
+  },
+  {
+    "id": "q-5",
+    "block": "Modules and Packages",
+    "questionText": "Select all valid parameters to function dir()",
+    "codeSnippet": "",
+    "options": [
+      {
+        "id": "A",
+        "text": "No parameter"
+      },
+      {
+        "id": "B",
+        "text": "Object"
+      },
+      {
+        "id": "C",
+        "text": "0"
+      },
+      {
+        "id": "D",
+        "text": "None"
+      }
+    ],
+    "correctAnswerIds": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "explanation": "https://docs.python.org/3/library/functions.html#dir",
+    "tags": [
+      "Modules and Packages"
+    ]
+  },
+  {
+    "id": "q-6",
+    "block": "Modules and Packages",
+    "questionText": "Select all valid option(s) about the result of dir()",
+    "codeSnippet": "",
+    "options": [
+      {
+        "id": "A",
+        "text": "A list of filenames inside the directory"
+      },
+      {
+        "id": "B",
+        "text": "A list of the module's attribute"
+      },
+      {
+        "id": "C",
+        "text": "A list of names of class attributes"
+      },
+      {
+        "id": "D",
+        "text": "A list of names of object attributes"
+      },
+      {
+        "id": "E",
+        "text": "A list of names of the base class attributes"
+      }
+    ],
+    "correctAnswerIds": [
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "explanation": "https://docs.python.org/3/library/functions.html?#dir",
+    "tags": [
+      "Modules and Packages"
+    ]
+  },
+  {
+    "id": "q-7",
+    "block": "Modules and Packages",
+    "questionText": "Select all valid option(s) about sys.path",
+    "codeSnippet": "",
+    "options": [
+      {
+        "id": "A",
+        "text": "sys.path is a string that specifies the path where Python is installed"
+      },
+      {
+        "id": "B",
+        "text": "sys.path is a string that specifies the path of the compiled Pytho n bytecode"
+      },
+      {
+        "id": "C",
+        "text": "sys.path is a list of strings that specifies the search path for modules"
+      },
+      {
+        "id": "D",
+        "text": "A program is free to modify sys.path for its own purpose."
+      }
+    ],
+    "correctAnswerIds": [
+      "C",
+      "D"
+    ],
+    "explanation": "https://docs.python.org/3/library/sys.html#sys.path",
+    "tags": [
+      "Modules and Packages"
+    ]
+  },
+  {
+    "id": "q-8",
+    "block": "Modules and Packages",
+    "questionText": "What is the output of the following code?",
+    "codeSnippet": ">>> math.ceil( -1.1 )",
+    "options": [
+      {
+        "id": "A",
+        "text": "-1"
+      },
+      {
+        "id": "B",
+        "text": "-1.0"
+      },
+      {
+        "id": "C",
+        "text": "-2"
+      },
+      {
+        "id": "D",
+        "text": "-2.0"
+      }
+    ],
+    "correctAnswerIds": [
+      "A"
+    ],
+    "explanation": "https://docs.python.org/3/library/math.html#math.ceil e.g. math.ceil(-1.1) is -1 because -1 > -1.1 and not -2 because -2 < -1.1.",
+    "tags": [
+      "Modules and Packages"
+    ]
+  },
+  {
+    "id": "q-9",
+    "block": "Modules and Packages",
+    "questionText": "What is the output of the following code?",
+    "codeSnippet": ">>> math.floor( -1.1 )",
+    "options": [
+      {
+        "id": "A",
+        "text": "-1"
+      },
+      {
+        "id": "B",
+        "text": "-1.0"
+      },
+      {
+        "id": "C",
+        "text": "-2"
+      },
+      {
+        "id": "D",
+        "text": "-2.0"
+      }
+    ],
+    "correctAnswerIds": [
+      "C"
+    ],
+    "explanation": "https://docs.python.org/3/library/math.html#math.floor e.g. math.floor(-1.1) is -2 because -2 < -1.1 and not -1 because -1 > -1.1",
+    "tags": [
+      "Modules and Packages"
+    ]
+  },
+  {
+    "id": "q-10",
+    "block": "Modules and Packages",
+    "questionText": "What is the output of the following code?",
+    "codeSnippet": ">>> math.factorial( 3.0 ))",
+    "options": [
+      {
+        "id": "A",
+        "text": "6"
+      },
+      {
+        "id": "B",
+        "text": "6.0"
+      },
+      {
+        "id": "C",
+        "text": "TypeError: type float doesn't define __factorial__ method"
+      },
+      {
+        "id": "D",
+        "text": "TypeError: factorial() takes 2 arguments"
+      }
+    ],
+    "correctAnswerIds": [
+      "A"
+    ],
+    "explanation": "https://docs.python.org/3/library/math.html#math.factorial",
+    "tags": [
+      "Modules and Packages"
+    ]
+  },
+  {
+    "id": "q-11",
+    "block": "Modules and Packages",
+    "questionText": "What is the output of the following code?",
+    "codeSnippet": ">>> math.factorial( -3.0 )",
+    "options": [
+      {
+        "id": "A",
+        "text": "-6"
+      },
+      {
+        "id": "B",
+        "text": "-6.0"
+      },
+      {
+        "id": "C",
+        "text": "TypeError: type float doesn't define __factorial__ method"
+      },
+      {
+        "id": "D",
+        "text": "ValueError: factorial() not defined for negative values"
+      }
+    ],
+    "correctAnswerIds": [
+      "D"
+    ],
+    "explanation": "https://docs.python.org/3/library/math.html#math.factorial",
+    "tags": [
+      "Modules and Packages"
+    ]
+  },
+  {
+    "id": "q-12",
+    "block": "Modules and Packages",
+    "questionText": "What is the output of the following code?",
+    "codeSnippet": ">>> math.hypot( 2 )",
+    "options": [
+      {
+        "id": "A",
+        "text": "3.6055512754639896"
+      },
+      {
+        "id": "B",
+        "text": "2.0"
+      },
+      {
+        "id": "C",
+        "text": "TypeError: type int doesn't define __hypot__ method"
+      },
+      {
+        "id": "D",
+        "text": "TypeError: hypot() takes 2 arguments"
+      }
+    ],
+    "correctAnswerIds": [
+      "B"
+    ],
+    "explanation": "https://docs.python.org/3/library/math.html#math.hypot e.g. math.sqrt(sum([2**2])) == 2.0",
+    "tags": [
+      "Modules and Packages"
+    ]
+  },
+  {
+    "id": "q-13",
+    "block": "Modules and Packages",
+    "questionText": "What is the output of the following code?",
+    "codeSnippet": ">>> math.sqrt( 1 )",
+    "options": [
+      {
+        "id": "A",
+        "text": "0.5"
+      },
+      {
+        "id": "B",
+        "text": "1"
+      },
+      {
+        "id": "C",
+        "text": "1.0"
+      },
+      {
+        "id": "D",
+        "text": "TypeError: type int doesn't define __sqrt__ method"
+      }
+    ],
+    "correctAnswerIds": [
+      "C"
+    ],
+    "explanation": "https://docs.python.org/3/library/math.html#math.sqrt >>> import math >>> type(math.sqrt(1)) <class 'float'>",
+    "tags": [
+      "Modules and Packages"
+    ]
+  },
+  {
+    "id": "q-14",
+    "block": "Modules and Packages",
+    "questionText": "Select all option(s) which returns a random floating number between 0 and 1?",
+    "codeSnippet": "",
+    "options": [
+      {
+        "id": "A",
+        "text": "math.random()"
+      },
+      {
+        "id": "B",
+        "text": "math.random(1.0)"
+      },
+      {
+        "id": "C",
+        "text": "random.random()"
+      },
+      {
+        "id": "D",
+        "text": "random.random(1.0)"
+      }
+    ],
+    "correctAnswerIds": [
+      "C"
+    ],
+    "explanation": "https://docs.python.org/3/library/random.html#random.random",
+    "tags": [
+      "Modules and Packages"
+    ]
+  },
+  {
+    "id": "q-15",
+    "block": "Modules and Packages",
+    "questionText": "Select all option(s) which returns a random number between 0 and 100?",
+    "codeSnippet": "",
+    "options": [
+      {
+        "id": "A",
+        "text": "random.random(100)"
+      },
+      {
+        "id": "B",
+        "text": "random.random(0, 100)"
+      },
+      {
+        "id": "C",
+        "text": "random.random()*100"
+      },
+      {
+        "id": "D",
+        "text": "random.random(100.0)"
+      }
+    ],
+    "correctAnswerIds": [
+      "C"
+    ],
+    "explanation": "https://docs.python.org/3/library/random.html#random.random e.g. random.random()*(100-0)+0 == random number between 0 and 100 random.random()*(95-5)+5 == random number between 5 and 95",
+    "tags": [
+      "Modules and Packages"
+    ]
+  },
+  {
+    "id": "q-16",
+    "block": "Modules and Packages",
+    "questionText": "What can be the possible output of the following code?",
+    "codeSnippet": "print(random.random())",
+    "options": [
+      {
+        "id": "A",
+        "text": "3.6055512754639896"
+      },
+      {
+        "id": "B",
+        "text": "0.5714025946899135"
+      },
+      {
+        "id": "C",
+        "text": "AttributeError: module 'random' has no attribute 'seed'"
+      },
+      {
+        "id": "D",
+        "text": "TypeError: seed() takes 1 argument"
+      }
+    ],
+    "correctAnswerIds": [
+      "B"
+    ],
+    "explanation": "https://docs.python.org/3/library/random.html#random.seed",
+    "tags": [
+      "Modules and Packages"
+    ]
+  },
+  {
+    "id": "q-17",
+    "block": "Modules and Packages",
+    "questionText": "Select all option(s) to properly call the choice() and/or choices() function?",
+    "codeSnippet": "",
+    "options": [
+      {
+        "id": "A",
+        "text": "random.choice(\"spam\", \"ham\", \"eggs\")"
+      },
+      {
+        "id": "B",
+        "text": "random.choice([\"spam\", \"ham\", \"eggs\"])"
+      },
+      {
+        "id": "C",
+        "text": "random.choice({\"spam\", \"ham\", \"eggs\"})"
+      },
+      {
+        "id": "D",
+        "text": "random.choices([\"spam\", \"ham\", \"eggs\"])"
+      },
+      {
+        "id": "E",
+        "text": "random.choices([\"spam\", \"ham\", \"eggs\"], weights = [10, 1, 1], k = 14)"
+      }
+    ],
+    "correctAnswerIds": [
+      "B",
+      "D",
+      "E"
+    ],
+    "explanation": "https://docs.python.org/3/library/random.html#random.choice",
+    "tags": [
+      "Modules and Packages"
+    ]
+  },
+  {
+    "id": "q-18",
+    "block": "Modules and Packages",
+    "questionText": "What can be the possible output of the following code?",
+    "codeSnippet": ">>> random.sample([ \"spam\" , \"ham\" , \"eggs\" ], k = 1 )",
+    "options": [
+      {
+        "id": "A",
+        "text": "spam"
+      },
+      {
+        "id": "B",
+        "text": "[spam]"
+      },
+      {
+        "id": "C",
+        "text": "TypeError: sample() got an unexpected keyword argument 'k'"
+      },
+      {
+        "id": "D",
+        "text": "TypeError: sample() takes 1 argument"
+      }
+    ],
+    "correctAnswerIds": [
+      "B"
+    ],
+    "explanation": "https://docs.python.org/3/library/random.html#random.sample >>> import random >>> type(random.sample([\"spam\", \"ham\", \"eggs\"], k = 1)) <class 'list'>",
+    "tags": [
+      "Modules and Packages"
+    ]
+  },
+  {
+    "id": "q-19",
+    "block": "Modules and Packages",
+    "questionText": "Select all option(s) to properly call the platform() function?",
+    "codeSnippet": "",
+    "options": [
+      {
+        "id": "A",
+        "text": "system.platform()"
+      },
+      {
+        "id": "B",
+        "text": "platform.platform()"
+      },
+      {
+        "id": "C",
+        "text": "system.platform(aliased=0, terse=0)"
+      },
+      {
+        "id": "D",
+        "text": "platform.platform(alias=0, version=0)"
+      },
+      {
+        "id": "E",
+        "text": "platform.platform(aliased=0, terse=0)"
+      }
+    ],
+    "correctAnswerIds": [
+      "B",
+      "E"
+    ],
+    "explanation": "https://docs.python.org/3/library/platform.html#platform.platform",
+    "tags": [
+      "Modules and Packages"
+    ]
+  },
+  {
+    "id": "q-20",
+    "block": "Modules and Packages",
+    "questionText": "Select all option(s) to properly call the machine() function?",
+    "codeSnippet": "",
+    "options": [
+      {
+        "id": "A",
+        "text": "system . machine()"
+      },
+      {
+        "id": "B",
+        "text": "platform . machine()"
+      },
+      {
+        "id": "C",
+        "text": "system . machine(aliased=0)"
+      },
+      {
+        "id": "D",
+        "text": "platform . machin e ( terse=0)"
+      },
+      {
+        "id": "E",
+        "text": "platform . machin e ( None)"
+      }
+    ],
+    "correctAnswerIds": [
+      "B"
+    ],
+    "explanation": "https://docs.python.org/3/library/platform.html#platform.machine",
+    "tags": [
+      "Modules and Packages"
+    ]
+  },
+  {
+    "id": "q-21",
+    "block": "Modules and Packages",
+    "questionText": "Select all option(s) to properly call the processor() function?",
+    "codeSnippet": "",
+    "options": [
+      {
+        "id": "A",
+        "text": "system.processor()"
+      },
+      {
+        "id": "B",
+        "text": "platform.processor()"
+      },
+      {
+        "id": "C",
+        "text": "system.processor(aliased=0)"
+      },
+      {
+        "id": "D",
+        "text": "platform.processor(terse=0)"
+      },
+      {
+        "id": "E",
+        "text": "platform.platform(None)"
+      }
+    ],
+    "correctAnswerIds": [
+      "B"
+    ],
+    "explanation": "https://docs.python.org/3/library/platform.html#platform.processor",
+    "tags": [
+      "Modules and Packages"
+    ]
+  },
+  {
+    "id": "q-22",
+    "block": "Modules and Packages",
+    "questionText": "Select all option(s) to properly call the system() function?",
+    "codeSnippet": "",
+    "options": [
+      {
+        "id": "A",
+        "text": "system.system()"
+      },
+      {
+        "id": "B",
+        "text": "platform.system()"
+      },
+      {
+        "id": "C",
+        "text": "system.system(aliased=0)"
+      },
+      {
+        "id": "D",
+        "text": "platform.system(terse=0)"
+      },
+      {
+        "id": "E",
+        "text": "platform.system(None)"
+      }
+    ],
+    "correctAnswerIds": [
+      "B"
+    ],
+    "explanation": "https://docs.python.org/3/library/platform.html#platform.system",
+    "tags": [
+      "Modules and Packages"
+    ]
+  },
+  {
+    "id": "q-23",
+    "block": "Modules and Packages",
+    "questionText": "Select all valid option(s) about system() function",
+    "codeSnippet": "",
+    "options": [
+      {
+        "id": "A",
+        "text": "system() returns the OS hosting Python"
+      },
+      {
+        "id": "B",
+        "text": "system() returns the execution environment of Python"
+      },
+      {
+        "id": "C",
+        "text": "Possible return values are Linux , Darwin , Java , Windows or an empty string if it can ' t be determined."
+      },
+      {
+        "id": "D",
+        "text": "Possible return values are CPython , IronPython , Jython , PyPy ."
+      }
+    ],
+    "correctAnswerIds": [
+      "A",
+      "C"
+    ],
+    "explanation": "https://docs.python.org/3/library/platform.html#platform.system",
+    "tags": [
+      "Modules and Packages"
+    ]
+  },
+  {
+    "id": "q-24",
+    "block": "Modules and Packages",
+    "questionText": "Select all option(s) to properly call the version() function?",
+    "codeSnippet": "",
+    "options": [
+      {
+        "id": "A",
+        "text": "system.version()"
+      },
+      {
+        "id": "B",
+        "text": "platform.version()"
+      },
+      {
+        "id": "C",
+        "text": "system.version(aliased=0)"
+      },
+      {
+        "id": "D",
+        "text": "platform.version(terse=0)"
+      },
+      {
+        "id": "E",
+        "text": "platform.version(None)"
+      }
+    ],
+    "correctAnswerIds": [
+      "B"
+    ],
+    "explanation": "https://docs.python.org/3/library/platform.html#platform.version",
+    "tags": [
+      "Modules and Packages"
+    ]
+  },
+  {
+    "id": "q-25",
+    "block": "Modules and Packages",
+    "questionText": "What is the datatype of the return value of the function platform.version()?",
+    "codeSnippet": "",
+    "options": [
+      {
+        "id": "A",
+        "text": "int"
+      },
+      {
+        "id": "B",
+        "text": "float"
+      },
+      {
+        "id": "C",
+        "text": "str"
+      },
+      {
+        "id": "D",
+        "text": "array"
+      }
+    ],
+    "correctAnswerIds": [
+      "C"
+    ],
+    "explanation": "https://docs.python.org/3/library/platform.html#platform.version >>> from platform import version >>> type(version()) <class 'str'>",
+    "tags": [
+      "Modules and Packages"
+    ]
+  },
+  {
+    "id": "q-26",
+    "block": "Modules and Packages",
+    "questionText": "Select all option(s) to properly call the python_implementation() function?",
+    "codeSnippet": "",
+    "options": [
+      {
+        "id": "A",
+        "text": "system.python_implementation()"
+      },
+      {
+        "id": "B",
+        "text": "platform.python_implementation()"
+      },
+      {
+        "id": "C",
+        "text": "system.python_implementation(aliased=0)"
+      },
+      {
+        "id": "D",
+        "text": "platform.python_implementation(terse=0)"
+      },
+      {
+        "id": "E",
+        "text": "platform.python_implementation(None)"
+      }
+    ],
+    "correctAnswerIds": [
+      "A"
+    ],
+    "explanation": "https://docs.python.org/3/library/platform.html#platform.python_implementation",
+    "tags": [
+      "Modules and Packages"
+    ]
+  },
+  {
+    "id": "q-27",
+    "block": "Modules and Packages",
+    "questionText": "Select all option(s) about the python_implementation() that is TRUE?",
+    "codeSnippet": "",
+    "options": [
+      {
+        "id": "A",
+        "text": "python_implementation() returns the OS hosting Python"
+      },
+      {
+        "id": "B",
+        "text": "python_implementation() returns the execution environment of Python"
+      },
+      {
+        "id": "C",
+        "text": "Possible return values are Linux , Darwin , Java , Windows or an empty string if it can ' t be determined."
+      },
+      {
+        "id": "D",
+        "text": "Possible return values are CPython , IronPython , Jython , PyPy ."
+      }
+    ],
+    "correctAnswerIds": [
+      "B",
+      "D"
+    ],
+    "explanation": "https://docs.python.org/3/library/platform.html#platform.python_implementation",
+    "tags": [
+      "Modules and Packages"
+    ]
+  },
+  {
+    "id": "q-28",
+    "block": "Modules and Packages",
+    "questionText": "Select all option(s) to properly call the python_version_tuple() function?",
+    "codeSnippet": "",
+    "options": [
+      {
+        "id": "A",
+        "text": "system.python_version_tuple()"
+      },
+      {
+        "id": "B",
+        "text": "platform.python_version_tuple()"
+      },
+      {
+        "id": "C",
+        "text": "system.python_version_tuple(aliased=0)"
+      },
+      {
+        "id": "D",
+        "text": "platform.python_version_tuple(terse=0)"
+      },
+      {
+        "id": "E",
+        "text": "platform.python_version_tuple(None)"
+      }
+    ],
+    "correctAnswerIds": [
+      "B"
+    ],
+    "explanation": "https://docs.python.org/3/library/platform.html#platform.python_version_tuple",
+    "tags": [
+      "Modules and Packages"
+    ]
+  },
+  {
+    "id": "q-29",
+    "block": "Modules and Packages",
+    "questionText": "Which of the statements below is valid?",
+    "codeSnippet": "",
+    "options": [
+      {
+        "id": "A",
+        "text": "Python is interpreted therefore it never compiles the py files."
+      },
+      {
+        "id": "B",
+        "text": "Python is interpreted however it compiles the py file into pyc file."
+      },
+      {
+        "id": "C",
+        "text": "Compiled Python files is stored inside the __pyc__ folder"
+      },
+      {
+        "id": "D",
+        "text": "Compiled Python files is stored inside the __pycache__ folder"
+      },
+      {
+        "id": "E",
+        "text": "Compiled Python files is stored inside the __cache__ folder"
+      }
+    ],
+    "correctAnswerIds": [
+      "B",
+      "D"
+    ],
+    "explanation": "Python caches the compiled version of each module in the __pycache__ directory under the name module. version .pyc .",
+    "tags": [
+      "Modules and Packages"
+    ]
+  },
+  {
+    "id": "q-30",
+    "block": "Modules and Packages",
+    "questionText": "The extension of a compiled bytecode of the Python source file is",
+    "codeSnippet": "",
+    "options": [
+      {
+        "id": "A",
+        "text": ".py"
+      },
+      {
+        "id": "B",
+        "text": ".pyc"
+      },
+      {
+        "id": "C",
+        "text": ".__pycache__"
+      },
+      {
+        "id": "D",
+        "text": "Python is an interpreted language hence it does not compile the source file"
+      }
+    ],
+    "correctAnswerIds": [
+      "B"
+    ],
+    "explanation": "Python caches the compiled version of each module in the __pycache__ directory under the name module. version .pyc .",
+    "tags": [
+      "Modules and Packages"
+    ]
+  },
+  {
+    "id": "q-31",
+    "block": "Modules and Packages",
+    "questionText": "Select all valid option(s) about __name__",
+    "codeSnippet": "",
+    "options": [
+      {
+        "id": "A",
+        "text": "The __name__ is a built-in constant and can't be modified"
+      },
+      {
+        "id": "B",
+        "text": "The __name__ is a built-in variable and can be modified"
+      },
+      {
+        "id": "C",
+        "text": "The __name__ by default is None and must be set"
+      },
+      {
+        "id": "D",
+        "text": "If the source is the main program, the interpreter sets __name__ to \"__main__\""
+      },
+      {
+        "id": "E",
+        "text": "If the file is imported from another module, __name__ will be set with the module's name."
+      }
+    ],
+    "correctAnswerIds": [
+      "B",
+      "D",
+      "E"
+    ],
+    "explanation": "https://docs.python.org/3/reference/import.html#__name__",
+    "tags": [
+      "Modules and Packages"
+    ]
+  },
+  {
+    "id": "q-32",
+    "block": "Modules and Packages",
+    "questionText": "How should you write the variable spam to inform a module user that it should not be accessed directly?",
+    "codeSnippet": "",
+    "options": [
+      {
+        "id": "A",
+        "text": "spam since all variables in modules are considered private"
+      },
+      {
+        "id": "B",
+        "text": "_spam"
+      },
+      {
+        "id": "C",
+        "text": "__spam"
+      },
+      {
+        "id": "D",
+        "text": "SPAM"
+      }
+    ],
+    "correctAnswerIds": [
+      "B",
+      "C"
+    ],
+    "explanation": "https://docs.python.org/3/tutorial/classes.html#private-variables",
+    "tags": [
+      "Modules and Packages"
+    ]
+  },
+  {
+    "id": "q-33",
+    "block": "Modules and Packages",
+    "questionText": "Select all valid option(s) about __init__.py",
+    "codeSnippet": "",
+    "options": [
+      {
+        "id": "A",
+        "text": "__init__.py is contained in regular packages"
+      },
+      {
+        "id": "B",
+        "text": "__init__.py is contained in namespace packages"
+      },
+      {
+        "id": "C",
+        "text": "__init__.py is automatically executed when the regular package is imported."
+      },
+      {
+        "id": "D",
+        "text": "__init__.py is automatically executed when the namespace package is imported"
+      }
+    ],
+    "correctAnswerIds": [
+      "A",
+      "C"
+    ],
+    "explanation": "https://docs.python.org/3/reference/import.html#regular-packages",
+    "tags": [
+      "Modules and Packages"
+    ]
+  },
+  {
+    "id": "q-34",
+    "block": "Modules and Packages",
+    "questionText": "What directories are searched by the interpreter for spam.py given the code below?",
+    "codeSnippet": "import spam\nprint(spam.ham)\nprint(spam.eggs)",
+    "options": [
+      {
+        "id": "A",
+        "text": "Directory where spam.py was run"
+      },
+      {
+        "id": "B",
+        "text": "Current directory if the interpreter is run interactively"
+      },
+      {
+        "id": "C",
+        "text": "List of directories contained in PATH environment variable"
+      },
+      {
+        "id": "D",
+        "text": "List of directories contained in PYTHONPATH environment variable"
+      },
+      {
+        "id": "E",
+        "text": "Python installation-dependent directories configured during installation"
+      },
+      {
+        "id": "F",
+        "text": "List of directories in sys.path"
+      }
+    ],
+    "correctAnswerIds": [
+      "A",
+      "B",
+      "D",
+      "E",
+      "F"
+    ],
+    "explanation": "When a module named spam is imported, the interpreter first searches for a built- in module with that name. If not found, it then searches for a file named spam.py in a list of directories given by the variable sys.path . sys.path is initialized from these locations: ● The directory containing the input script (or the current directory when no file is specified). ● PYTHONPATH (a list of directory names, with the same syntax as the shell variable PATH). ● The installation-dependent default.",
+    "tags": [
+      "Modules and Packages"
+    ]
+  },
+  {
+    "id": "q-35",
+    "block": "Exceptions",
+    "questionText": "What is the output of the following code?",
+    "codeSnippet": "try :\nabcd\nefgh\nexcept :\npass",
+    "options": [
+      {
+        "id": "A",
+        "text": "No output"
+      },
+      {
+        "id": "B",
+        "text": "SyntaxError: invalid syntax"
+      },
+      {
+        "id": "C",
+        "text": "NameError: name 'UndefinedException' is not defined"
+      },
+      {
+        "id": "D",
+        "text": "Add () on Line 2 and 3 to fix the syntax error"
+      }
+    ],
+    "correctAnswerIds": [
+      "A"
+    ],
+    "explanation": "try: abcd #1 raises NameError except: efgh except: #2 execute next line pass #3 do nothing",
+    "tags": [
+      "Exceptions"
+    ]
+  },
+  {
+    "id": "q-36",
+    "block": "Exceptions",
+    "questionText": "What is the output of the following code?",
+    "codeSnippet": ">>> try :\n... raise OSError\n... finally :\n... pass",
+    "options": [
+      {
+        "id": "A",
+        "text": "No output"
+      },
+      {
+        "id": "B",
+        "text": "OSError"
+      },
+      {
+        "id": "C",
+        "text": "NameError: name 'OSError' is not defined"
+      },
+      {
+        "id": "D",
+        "text": "SyntaxError: invalid syntax"
+      }
+    ],
+    "correctAnswerIds": [
+      "B"
+    ],
+    "explanation": "https://docs.python.org/3/tutorial/errors.html?#defining-clean-up-actions",
+    "tags": [
+      "Exceptions"
+    ]
+  },
+  {
+    "id": "q-37",
+    "block": "Exceptions",
+    "questionText": "What is the output of the following code?",
+    "codeSnippet": "try :\nraise ValueError\nexcept TypeError, ValueError:\nraise",
+    "options": [
+      {
+        "id": "A",
+        "text": "No output"
+      },
+      {
+        "id": "B",
+        "text": "TypeError"
+      },
+      {
+        "id": "C",
+        "text": "ValueError"
+      },
+      {
+        "id": "D",
+        "text": "SyntaxError: invalid syntax"
+      }
+    ],
+    "correctAnswerIds": [
+      "D"
+    ],
+    "explanation": "The correct code specifies a tuple of exceptions. e.g. ... except (TypeError, ValueError): …",
+    "tags": [
+      "Exceptions"
+    ]
+  },
+  {
+    "id": "q-38",
+    "block": "Exceptions",
+    "questionText": "What will happen if spam.py is run?",
+    "codeSnippet": "# spam.py\ntry :\nprint(x)\nexcept :\nprint( \"An exception occurred\" )",
+    "options": [
+      {
+        "id": "A",
+        "text": "the script will run but will not print anything"
+      },
+      {
+        "id": "B",
+        "text": "None will be printed"
+      },
+      {
+        "id": "C",
+        "text": "An exception occurred will printed"
+      },
+      {
+        "id": "D",
+        "text": "Compile time error"
+      }
+    ],
+    "correctAnswerIds": [
+      "C"
+    ],
+    "explanation": ">>> try: ... print(x) #1 raise NameError: name 'x' is not defined go to except: >>> except: #2 execute next line ... print(\"An exception occurred\") #3 prints An exception occurred",
+    "tags": [
+      "Exceptions"
+    ]
+  },
+  {
+    "id": "q-39",
+    "block": "Exceptions",
+    "questionText": "What is the output of the following code?",
+    "codeSnippet": ">>> def this_fails ():\n... x = 1 / 0\n>>> try :\n... this_fails()\n... except ZeroDivisionError:\n... pass",
+    "options": [
+      {
+        "id": "A",
+        "text": "No output"
+      },
+      {
+        "id": "B",
+        "text": "SyntaxError: invalid syntax"
+      },
+      {
+        "id": "C",
+        "text": "ZeroDivisionError: division by zero"
+      },
+      {
+        "id": "D",
+        "text": "NameError: name 'ZeroDivisionError' is not defined"
+      }
+    ],
+    "correctAnswerIds": [
+      "A"
+    ],
+    "explanation": "https://docs.python.org/3/tutorial/errors.html#handling-exceptions",
+    "tags": [
+      "Exceptions"
+    ]
+  },
+  {
+    "id": "q-40",
+    "block": "Exceptions",
+    "questionText": "Which option(s) will print ELSE given the following code?",
+    "codeSnippet": "try :\n<<< INSERT CODE HERE >>>\nexcept ZeroDivisionError:\nprint( 'ZeroDivisionError' )\nexcept TypeError:\nprint( 'TypeError' )\nelse :\nprint( 'ELSE' )",
+    "options": [
+      {
+        "id": "A",
+        "text": "raise Exception"
+      },
+      {
+        "id": "B",
+        "text": "raise ZeroDivisionError"
+      },
+      {
+        "id": "C",
+        "text": "raise TypeError"
+      },
+      {
+        "id": "D",
+        "text": "raise"
+      },
+      {
+        "id": "E",
+        "text": "pass"
+      },
+      {
+        "id": "F",
+        "text": "replace <<< INSERT CODE HERE >>> with blank"
+      }
+    ],
+    "correctAnswerIds": [
+      "E"
+    ],
+    "explanation": "ELSE will only be printed if raise is not called. Replacing <<< INSERT CODE HERE >>> with blank results in error because the try: block is not optional.",
+    "tags": [
+      "Exceptions"
+    ]
+  },
+  {
+    "id": "q-41",
+    "block": "Exceptions",
+    "questionText": "What is the output of the following code?",
+    "codeSnippet": "try :\nprint( \"1\" , end= '' )\nraise Exception\nprint( \"2\" , end= '' )\nexcept BaseException:\nprint( \"3\" , end= '' )\nelse :\nprint( \"4\" , end= '' )\nfinally :\nprint( \"5\" )",
+    "options": [
+      {
+        "id": "A",
+        "text": "NameError: name 'BaseException' is not defined"
+      },
+      {
+        "id": "B",
+        "text": "1235"
+      },
+      {
+        "id": "C",
+        "text": "1245"
+      },
+      {
+        "id": "D",
+        "text": "135"
+      },
+      {
+        "id": "E",
+        "text": "145"
+      }
+    ],
+    "correctAnswerIds": [
+      "D"
+    ],
+    "explanation": "try: print(\"1\", end='') #1 Print 1 raise Exception #2 raise Exception go to except BaseException: print(\"2\", end='') except BaseException: #3 execute next print(\"3\", end='') #4 Print 3 go to finally: else: print(\"4\", end='') finally: #5 execute next print(\"5\") #6 Print 5",
+    "tags": [
+      "Exceptions"
+    ]
+  },
+  {
+    "id": "q-42",
+    "block": "Exceptions",
+    "questionText": "What is the output of the following code?",
+    "codeSnippet": "class E (Exception):\ndef __init__ (self, message):\nself.message = message\ndef __str__ (self):\nreturn \"Surprise\"\ntry :\nraise Exception( \"Stop\" )\nexcept E as e:\nprint(e)\nelse :\nprint( \"Goodbye\" )",
+    "options": [
+      {
+        "id": "A",
+        "text": "Unhandled Exception"
+      },
+      {
+        "id": "B",
+        "text": "Surprise"
+      },
+      {
+        "id": "C",
+        "text": "Stop"
+      },
+      {
+        "id": "D",
+        "text": "Goodbye"
+      }
+    ],
+    "correctAnswerIds": [
+      "A"
+    ],
+    "explanation": "https://docs.python.org/3/tutorial/errors.html#handling-exceptions",
+    "tags": [
+      "Exceptions"
+    ]
+  },
+  {
+    "id": "q-43",
+    "block": "Exceptions",
+    "questionText": "What is the output of the following code?",
+    "codeSnippet": "try :\nraise Exception\nexcept :\nprint( \"Spam\" , end= '' )\nexcept BaseException:\nprint( \"Ham\" , end= '' )\nexcept Exception:\nprint( \"Eggs\" )",
+    "options": [
+      {
+        "id": "A",
+        "text": "Eggs"
+      },
+      {
+        "id": "B",
+        "text": "Spam Eggs"
+      },
+      {
+        "id": "C",
+        "text": "Spam Ham Eggs"
+      },
+      {
+        "id": "D",
+        "text": "Syntax Error"
+      }
+    ],
+    "correctAnswerIds": [
+      "D"
+    ],
+    "explanation": "SyntaxError because default 'except:' clause must be last defined.",
+    "tags": [
+      "Exceptions"
+    ]
+  },
+  {
+    "id": "q-44",
+    "block": "Exceptions",
+    "questionText": "If there are more than 1 except clause, what happens after a try clause executes?",
+    "codeSnippet": "",
+    "options": [
+      {
+        "id": "A",
+        "text": "None of the except is executed"
+      },
+      {
+        "id": "B",
+        "text": "At least 1 except is executed"
+      },
+      {
+        "id": "C",
+        "text": "Not more than 1 except is executed"
+      },
+      {
+        "id": "D",
+        "text": "Exactly 1 of the except is executed"
+      }
+    ],
+    "correctAnswerIds": [
+      "A",
+      "C"
+    ],
+    "explanation": "https://docs.python.org/3/tutorial/errors.html?#handling-exceptions",
+    "tags": [
+      "Exceptions"
+    ]
+  },
+  {
+    "id": "q-45",
+    "block": "Exceptions",
+    "questionText": "Which of the statements below is valid?",
+    "codeSnippet": "",
+    "options": [
+      {
+        "id": "A",
+        "text": "The finally branch in a try block is always executed."
+      },
+      {
+        "id": "B",
+        "text": "The finally branch in a try block will only be executed if an exception occurs."
+      },
+      {
+        "id": "C",
+        "text": "The finally branch in a try block will only be executed if the exception did not occur"
+      },
+      {
+        "id": "D",
+        "text": "The finally branch in a try block is optional"
+      },
+      {
+        "id": "E",
+        "text": "The finally branch in a try block is required because it is always executed."
+      }
+    ],
+    "correctAnswerIds": [
+      "A",
+      "D"
+    ],
+    "explanation": "https://docs.python.org/3/reference/compound_stmts.html#finally",
+    "tags": [
+      "Exceptions"
+    ]
+  },
+  {
+    "id": "q-46",
+    "block": "Exceptions",
+    "questionText": "What is the output of the following code?",
+    "codeSnippet": "class Spam (Exception):\npass\nclass Ham (Spam):\npass\nfor cls in [Spam, Ham]:\ntry :\nraise cls()\nexcept Spam:\nprint( \"Spam\" , end= \" \" )\nexcept Ham:\nprint( \"Ham\" , end= \" \" )",
+    "options": [
+      {
+        "id": "A",
+        "text": "Spam Ham"
+      },
+      {
+        "id": "B",
+        "text": "Spam Spam"
+      },
+      {
+        "id": "C",
+        "text": "Spam Ham Spam Ham"
+      },
+      {
+        "id": "D",
+        "text": "Invalid Syntax"
+      }
+    ],
+    "correctAnswerIds": [
+      "B"
+    ],
+    "explanation": "A class in the except clause is compatible with an exception if it is the same class or a base class thereof. The raised Spam and Ham exceptions will both go to except Spam: since both classes are compatible with Spam.",
+    "tags": [
+      "Exceptions"
+    ]
+  },
+  {
+    "id": "q-47",
+    "block": "Exceptions",
+    "questionText": "Which option are valid replacements for the marker in the given code?",
+    "codeSnippet": ">>> try :\n... x = 1 / 0\n... <<< INSERT CODE HERE >>>\n... pass",
+    "options": [
+      {
+        "id": "A",
+        "text": "except BaseException:"
+      },
+      {
+        "id": "B",
+        "text": "except Exception:"
+      },
+      {
+        "id": "C",
+        "text": "except MathError:"
+      },
+      {
+        "id": "D",
+        "text": "except ArithmeticException:"
+      },
+      {
+        "id": "E",
+        "text": "except ArithmeticError:"
+      },
+      {
+        "id": "F",
+        "text": "except DivisionZeroError:"
+      },
+      {
+        "id": "G",
+        "text": "except ZeroDivisionError:"
+      }
+    ],
+    "correctAnswerIds": [
+      "A",
+      "B",
+      "E",
+      "G"
+    ],
+    "explanation": "https://docs.python.org/3/library/exceptions.html#exception-hierarchy",
+    "tags": [
+      "Exceptions"
+    ]
+  },
+  {
+    "id": "q-48",
+    "block": "Exceptions",
+    "questionText": "What is the output of the following code if spam.txt does not exist?",
+    "codeSnippet": "import sys\ntry :\nf = open( 'spam.txt' )\ns = f.readline()\nexcept :\nraise",
+    "options": [
+      {
+        "id": "A",
+        "text": "the script will run but will not print anything"
+      },
+      {
+        "id": "B",
+        "text": "\"None\" will be printed"
+      },
+      {
+        "id": "C",
+        "text": "FileNotFoundError: [Errno 2] No such file or directory: 'spam.txt'"
+      },
+      {
+        "id": "D",
+        "text": "Compile time error"
+      }
+    ],
+    "correctAnswerIds": [
+      "C"
+    ],
+    "explanation": "import sys try: f = open('spam.txt') #1 raise FileNotFound go to except: s = f.readline() except: #2 execute next raise #3 raise FileNotFound",
+    "tags": [
+      "Exceptions"
+    ]
+  },
+  {
+    "id": "q-49",
+    "block": "Exceptions",
+    "questionText": "Select which option will call the __init__ method of Exception based on the code below.",
+    "codeSnippet": "class SpamException (Exception):\ndef __init__ (self, message):\n<<< INSERT CODE HERE >>>\nself.message = message\nraise SpamException( \"Spam\" )",
+    "options": [
+      {
+        "id": "A",
+        "text": "super().__init__(message)"
+      },
+      {
+        "id": "B",
+        "text": "Exception.__init__(self, message)"
+      },
+      {
+        "id": "C",
+        "text": "super(SpamException, self).__init__(message)"
+      },
+      {
+        "id": "D",
+        "text": "super.__init__(message)"
+      }
+    ],
+    "correctAnswerIds": [
+      "A",
+      "C"
+    ],
+    "explanation": "https://docs.python.org/3/library/functions.html#super",
+    "tags": [
+      "Exceptions"
+    ]
+  },
+  {
+    "id": "q-50",
+    "block": "Exceptions",
+    "questionText": "What is the output of the following code?",
+    "codeSnippet": "try :\nraise UndefinedException\nexcept :\npass",
+    "options": [
+      {
+        "id": "A",
+        "text": "No output"
+      },
+      {
+        "id": "B",
+        "text": "SyntaxError: invalid syntax"
+      },
+      {
+        "id": "C",
+        "text": "NameError: name 'UndefinedException' is not defined"
+      },
+      {
+        "id": "D",
+        "text": "Add () on Line 2 to fix the syntax error"
+      }
+    ],
+    "correctAnswerIds": [
+      "A"
+    ],
+    "explanation": "try: raise UndefinedException #1 raise NameError: name 'UndefinedException' is not defined except: #2 execute next pass #3 do nothing",
+    "tags": [
+      "Exceptions"
+    ]
+  },
+  {
+    "id": "q-51",
+    "block": "Exceptions",
+    "questionText": "What is the output of the following code?",
+    "codeSnippet": "try :\nraise UndefinedException\nexcept NameError:\nprint( 'NameError' )\nexcept UndefinedException:\nprint( 'UndefinedException' )\nexcept :\npass",
+    "options": [
+      {
+        "id": "A",
+        "text": "No output"
+      },
+      {
+        "id": "B",
+        "text": "NameError"
+      },
+      {
+        "id": "C",
+        "text": "UndefineException"
+      },
+      {
+        "id": "D",
+        "text": "SyntaxError: invalid syntax"
+      }
+    ],
+    "correctAnswerIds": [
+      "B"
+    ],
+    "explanation": "try: raise UndefinedException #1 raise NameError: name 'UndefinedException' is not defined except NameError: #2 execute next print('NameError') #3 print NameError except UndefinedException: print('UndefinedException') except: pass",
+    "tags": [
+      "Exceptions"
+    ]
+  },
+  {
+    "id": "q-52",
+    "block": "Exceptions",
+    "questionText": "What is the output of the following code?",
+    "codeSnippet": "try :\nraise IOError\nexcept IOError:\nraise RuntimeError from None",
+    "options": [
+      {
+        "id": "A",
+        "text": "No output"
+      },
+      {
+        "id": "B",
+        "text": "IOError"
+      },
+      {
+        "id": "C",
+        "text": "RuntimeError"
+      },
+      {
+        "id": "D",
+        "text": "SyntaxError: invalid syntax"
+      }
+    ],
+    "correctAnswerIds": [
+      "C"
+    ],
+    "explanation": "try: raise IOError #1 raise IOError except IOError: #2 execute next raise RuntimeError from None #3 raise RuntimeError",
+    "tags": [
+      "Exceptions"
+    ]
+  },
+  {
+    "id": "q-53",
+    "block": "Exceptions",
+    "questionText": "What is the output of the following code?",
+    "codeSnippet": "try :\nraise IOError\nexcept IOError as e:\nraise RuntimeError from e",
+    "options": [
+      {
+        "id": "A",
+        "text": "No output"
+      },
+      {
+        "id": "B",
+        "text": "IOError"
+      },
+      {
+        "id": "C",
+        "text": "RuntimeError"
+      },
+      {
+        "id": "D",
+        "text": "SyntaxError: invalid syntax"
+      }
+    ],
+    "correctAnswerIds": [
+      "C"
+    ],
+    "explanation": "try: raise IOError #1 raise IOError except IOError as e: #2 execute next raise RuntimeError from e #3 raise RuntimeError",
+    "tags": [
+      "Exceptions"
+    ]
+  },
+  {
+    "id": "q-54",
+    "block": "Exceptions",
+    "questionText": "Which of the statements below is valid?",
+    "codeSnippet": "spam = 0\nassert spam == 0",
+    "options": [
+      {
+        "id": "A",
+        "text": "AssertionError will be triggered because the expression is True"
+      },
+      {
+        "id": "B",
+        "text": "No AssertionError will be triggered since the expression is True"
+      },
+      {
+        "id": "C",
+        "text": "Missing parentheses in call to assert error will be displayed"
+      },
+      {
+        "id": "D",
+        "text": "The word True will be printed on screen"
+      }
+    ],
+    "correctAnswerIds": [
+      "B"
+    ],
+    "explanation": "AssertionError is raised when False not True",
+    "tags": [
+      "Exceptions"
+    ]
+  },
+  {
+    "id": "q-55",
+    "block": "Exceptions",
+    "questionText": "What is the result of the following code?",
+    "codeSnippet": ">>> assert ( False , 'Trigger Assertion' )",
+    "options": [
+      {
+        "id": "A",
+        "text": "No output"
+      },
+      {
+        "id": "B",
+        "text": "Trigger Assertion"
+      },
+      {
+        "id": "C",
+        "text": "SyntaxError: invalid syntax"
+      },
+      {
+        "id": "D",
+        "text": "Assertion is always true"
+      }
+    ],
+    "correctAnswerIds": [
+      "A",
+      "D"
+    ],
+    "explanation": "The assertion is always True because of the parentheses. Python treats (False, 'Trigger Assertion') as a non-empty tuple which it evaluates to True.",
+    "tags": [
+      "Exceptions"
+    ]
+  },
+  {
+    "id": "q-56",
+    "block": "Exceptions",
+    "questionText": "Which option(s) are valid except clause for ZeroDivisionError to be accessed as variable e?",
+    "codeSnippet": "",
+    "options": [
+      {
+        "id": "A",
+        "text": "except ZeroDivisionError as e:"
+      },
+      {
+        "id": "B",
+        "text": "except ZeroDivisionError(e):"
+      },
+      {
+        "id": "C",
+        "text": "except (ZeroDivisionError) as e:"
+      },
+      {
+        "id": "D",
+        "text": "except ZeroDivisionError e:"
+      },
+      {
+        "id": "E",
+        "text": "except (ZeroDivisionError as e):"
+      }
+    ],
+    "correctAnswerIds": [
+      "A",
+      "C"
+    ],
+    "explanation": "https://docs.python.org/3/tutorial/errors.html#handling-exceptions",
+    "tags": [
+      "Exceptions"
+    ]
+  },
+  {
+    "id": "q-57",
+    "block": "Exceptions",
+    "questionText": "What is the output of the following code?",
+    "codeSnippet": "try :\na = 1 / '0'\nexcept (ZeroDivisionError, TypeError) as e:\nprint(type(e))",
+    "options": [
+      {
+        "id": "A",
+        "text": "The script will run but will not print anything"
+      },
+      {
+        "id": "B",
+        "text": "<class 'ZeroDivisionError'>"
+      },
+      {
+        "id": "C",
+        "text": "<class 'TypeError'>"
+      },
+      {
+        "id": "D",
+        "text": "Invalid Syntax"
+      }
+    ],
+    "correctAnswerIds": [
+      "C"
+    ],
+    "explanation": "'0' is a string not a number. 1/'0' results TypeError",
+    "tags": [
+      "Exceptions"
+    ]
+  },
+  {
+    "id": "q-58",
+    "block": "Exceptions",
+    "questionText": "Which option will print ('spam', 'eggs') based on the following code?",
+    "codeSnippet": "try :\nraise Exception( 'spam' , 'eggs' )\nexcept Exception as exception:\n<<< INSERT CODE HERE >>>",
+    "options": [
+      {
+        "id": "A",
+        "text": "print(exception.params)"
+      },
+      {
+        "id": "B",
+        "text": "print(exception)"
+      },
+      {
+        "id": "C",
+        "text": "print(exception.args)"
+      },
+      {
+        "id": "D",
+        "text": "print(exception.iterable[:])"
+      }
+    ],
+    "correctAnswerIds": [
+      "B",
+      "C"
+    ],
+    "explanation": "print(exception) # prints .args via __str__() e.g. ('spam', 'eggs') print(exception.args) # prints .args e.g. ('spam', 'eggs')",
+    "tags": [
+      "Exceptions"
+    ]
+  },
+  {
+    "id": "q-59",
+    "block": "Exceptions",
+    "questionText": "What is the output of the following code?",
+    "codeSnippet": ">>> type(Exception().args)",
+    "options": [
+      {
+        "id": "A",
+        "text": "<class 'str'>"
+      },
+      {
+        "id": "B",
+        "text": "<class 'list'>"
+      },
+      {
+        "id": "C",
+        "text": "<class 'tuple'>"
+      },
+      {
+        "id": "D",
+        "text": "<class 'dict'>"
+      }
+    ],
+    "correctAnswerIds": [
+      "C"
+    ],
+    "explanation": "args is a tuple of arguments given to the exception constructor.",
+    "tags": [
+      "Exceptions"
+    ]
+  },
+  {
+    "id": "q-60",
+    "block": "Exceptions",
+    "questionText": "What is the output of the following code?",
+    "codeSnippet": ">>> try :\n... raise Exception( 'spam' , 'eggs' )\n... except Exception as inst:\n... x, y = inst.args\n>>> x, y",
+    "options": [
+      {
+        "id": "A",
+        "text": "('spam', 'eggs')"
+      },
+      {
+        "id": "B",
+        "text": "ValueError: too many values to unpack (expected 2)"
+      },
+      {
+        "id": "C",
+        "text": "TypeError: 'tuple' object does not support item assignment"
+      },
+      {
+        "id": "D",
+        "text": "SyntaxError: invalid syntax"
+      }
+    ],
+    "correctAnswerIds": [
+      "A"
+    ],
+    "explanation": "https://docs.python.org/3/library/exceptions.html#BaseException.args",
+    "tags": [
+      "Exceptions"
+    ]
+  },
+  {
+    "id": "q-61",
+    "block": "Exceptions",
+    "questionText": "What is the output of the following code?",
+    "codeSnippet": "class AgeException (Exception):\ndef __init__ (self, age):\nsuper(AgeException, self).__init__( \"AgeException\" )\ntry :\nraise AgeException(16)\nexcept AgeException as e:\nprint(e)",
+    "options": [
+      {
+        "id": "A",
+        "text": "The script will run but will not print anything"
+      },
+      {
+        "id": "B",
+        "text": "AgeException will be printed"
+      },
+      {
+        "id": "C",
+        "text": "TypeError: super() argument 1 must be type"
+      },
+      {
+        "id": "D",
+        "text": "TypeError:__init__() argument 1 must be type"
+      }
+    ],
+    "correctAnswerIds": [
+      "B"
+    ],
+    "explanation": ">>> class AgeException(Exception): ... def __init__(self, age): #2 initialize ArgException ... super(AgeException, self).__init__(\"AgeException\") >>> try: ... raise AgeException(16) #1 raise AgeException >>> except AgeException as e: #3 execute next ... print(e) #4 print AgeException",
+    "tags": [
+      "Exceptions"
+    ]
+  },
+  {
+    "id": "q-62",
+    "block": "Exceptions",
+    "questionText": "What is the output of the following code?",
+    "codeSnippet": "class MyException (Exception):\npass\ntry :\nraise MyException( \"spam\" , \"ham\" , \"eggs\" )\nexcept MyException as s:\nprint(s)",
+    "options": [
+      {
+        "id": "A",
+        "text": "The script will run but will not print anything"
+      },
+      {
+        "id": "B",
+        "text": "spam ham eggs"
+      },
+      {
+        "id": "C",
+        "text": "('spam', 'ham', 'eggs')"
+      },
+      {
+        "id": "D",
+        "text": "TypeError: expected Exception not type"
+      }
+    ],
+    "correctAnswerIds": [
+      "C"
+    ],
+    "explanation": "print(s) # prints .args via s.__str__() e.g. (\"spam\", \"ham\", \"eggs\")",
+    "tags": [
+      "Exceptions"
+    ]
+  },
+  {
+    "id": "q-63",
+    "block": "Strings",
+    "questionText": "Select all valid option(s) below about string",
+    "codeSnippet": "",
+    "options": [
+      {
+        "id": "A",
+        "text": "string.ascii_letters is a concatenation of ascii_lowercase and ascii_uppercase"
+      },
+      {
+        "id": "B",
+        "text": "string.ascii_letters is a concatenation of ascii_lowercase, ascii_uppercase and digits"
+      },
+      {
+        "id": "C",
+        "text": "string.ascii_letters are all printable characters found in the keyboard"
+      },
+      {
+        "id": "D",
+        "text": "string.ascii_lowercase contains 'abcdefghijklmnopqrstuvwxyz'"
+      },
+      {
+        "id": "E",
+        "text": "string.ascii_uppercase contains 'ABCDEFGHIJKLMNOPQRSTUVWXYZ'"
+      }
+    ],
+    "correctAnswerIds": [
+      "A",
+      "D",
+      "E"
+    ],
+    "explanation": "https://docs.python.org/3/library/string.html#module-string",
+    "tags": [
+      "Strings"
+    ]
+  },
+  {
+    "id": "q-64",
+    "block": "Strings",
+    "questionText": "What is the output of the following code?",
+    "codeSnippet": "print( \"\\\\\\\\\" )",
+    "options": [
+      {
+        "id": "A",
+        "text": "Syntax Error"
+      },
+      {
+        "id": "B",
+        "text": "\\\\\\\\"
+      },
+      {
+        "id": "C",
+        "text": "\\\\\\"
+      },
+      {
+        "id": "D",
+        "text": "\\\\"
+      },
+      {
+        "id": "E",
+        "text": "\\"
+      }
+    ],
+    "correctAnswerIds": [
+      "D"
+    ],
+    "explanation": "\"\\\\\" is 1 literal backslash and should come in pairs. e.g. \"\\\\\\\\\" are 2 literal backslashes",
+    "tags": [
+      "Strings"
+    ]
+  }
+]
